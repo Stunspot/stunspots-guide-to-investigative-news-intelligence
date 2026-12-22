@@ -18,14 +18,14 @@ The canon is built for AI/RAG ingestion first and human navigation second. It gi
 
 ## What the Canon Is For
 
-Use it when a model or analyst needs to reason about contested public information without collapsing into either naïve literalism or conspiracy-patterning. The core work is disciplined reconstruction: recovering probable underlying reality from traces, omissions, documents, source topology, actor incentives, temporal shifts, adversarial narratives, and bounded inference.
+Use it when a model or analyst needs to reason about contested public information without collapsing into either naive literalism or conspiracy-patterning. The core work is disciplined reconstruction: recovering probable underlying reality from traces, omissions, documents, source topology, actor incentives, temporal shifts, adversarial narratives, bounded inference, legal/fairness gates, and auditable research artifacts.
 
 ## Corpus Snapshot
 
 | Layer | Count | Repository Location | Role |
 |---|---:|---|---|
-| Source reports | 10 | `knowledge-packs/by-report/` | Individual A–J source-report units for granular retrieval and citation. |
-| Compiled packs | 4 | `knowledge-packs/compiled-packs/` | Recommended default upload format; includes the full A–M sequence grouped by volume. |
+| Source reports | 13 | `knowledge-packs/by-report/` | Individual A–M source-report units for granular retrieval and citation. |
+| Compiled packs | 4 | `knowledge-packs/compiled-packs/` | Recommended default upload format; deterministically compiled from all 13 A–M reports grouped by volume. |
 | Omnibus | 1 | `knowledge-packs/omnibus/` | Full-corpus single-file bundle for archive, long context, or strong RAG systems. |
 
 The `docs/` directory intentionally contains navigation and usage guidance only. It is not the source-report corpus, and this repo does not use `docs/reports/`.
