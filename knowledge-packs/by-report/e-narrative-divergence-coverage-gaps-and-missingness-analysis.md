@@ -193,9 +193,9 @@ Report E turns the **negative space and fracture lines of the media ecosystem** 
 - Entman, R. M. (1993). "Framing: Toward Clarification of a Fractured Paradigm." *Journal of Communication*, 43(4), 51–58.
 - Martin, G. J., & McCrain, J. (2019). "Local News and National Politics." *American Political Science Review*, 113(2), 372–384.
 - Abernathy, P. M. (2023). *The State of Local News 2023*. Medill Local News Initiative, Northwestern University.
-- U.S. Government Accountability Office (GAO) (2022). *Local Journalism: Innovative Business Approaches and Targeted Policies May Help Local News Media Adapt to Digital Transformation (GAO-22-105405)*. U.S. Government Accountability Office.
+- U.S. Government Accountability Office (GAO) (2023). *Local Journalism: Innovative Business Approaches and Targeted Policies May Help Local News Media Adapt to Digital Transformation (GAO-22-105405)*. U.S. Government Accountability Office.
 - Donovan, J., & boyd, d. (2021). "Stop the Presses? Moving From Strategic Silence to Strategic Amplification in a Networked Media Ecosystem." *American Behavioral Scientist*, 65(2), 333–350.
 - Sommers, Z. (2016). "Missing White Woman Syndrome: An Empirical Analysis of Race and Gender Disparities in Online News Coverage of Missing Persons." *Journal of Criminal Law and Criminology*, 106(2), 275–314.
-- Chan, A.-W., Hróbjartsson, A., Haahr, M. T., Gøtzsche, P. C., & Altman, D. G. (2004). "Empirical Evidence for Selective Reporting of Outcomes in Randomized Trials." *JAMA*, 291(20), 2457–2465.
+- Chan, A.-W., Hróbjartsson, A., Haahr, M. T., Gøtzsche, P. C., & Altman, D. G. (2004). "Empirical Evidence for Selective Reporting of Outcomes in Randomized Trials: Comparison of Protocols to Published Articles." *JAMA*, 291(20), 2457–2465.
 - Dwan, K., et al. (2008). "Systematic Review of the Empirical Evidence of Study Publication Bias and Outcome Reporting Bias." *PLOS ONE*, 3(8), e3081.
 - Rubin, D. B. (1976). "Inference and Missing Data." *Biometrika*, 63(3), 581–592.

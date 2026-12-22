@@ -208,12 +208,12 @@ Report F supplies the canon's **structural-pursuit and graph-integrity engine** 
 ## Primary Anchor Bibliography
 
 - Houston, B., Horvit, M., & Investigative Reporters and Editors (2020). *The Investigative Reporter's Handbook: A Guide to Documents, Databases, and Techniques* (6th ed.). Bedford/St. Martin's.
-- Organized Crime and Corruption Reporting Project (OCCRP) (2024). *FollowTheMoney (FtM) Investigative Entity Data Model & Aleph Documentation*. OCCRP.
-- International Consortium of Investigative Journalists (ICIJ) (2023). *Offshore Leaks Database & Cross-Border Graph Investigation Methodology*. ICIJ.
-- Global Investigative Journalism Network (GIJN) (2023). *Researching Corporations and Their Owners: Global Investigative Guide*. GIJN.
+- Organized Crime and Corruption Reporting Project (OCCRP) (2024). *FollowTheMoney: Data Model and Processing Tools for Investigative Entity Data*. OCCRP.
+- International Consortium of Investigative Journalists (ICIJ) (2023). *ICIJ Offshore Leaks Database*. International Consortium of Investigative Journalists.
+- Global Investigative Journalism Network (GIJN) (2018). *Researching Corporations and Their Owners*. Global Investigative Journalism Network.
 - Freedom of Information Act, 5 U.S.C. § 552 (as amended by the FOIA Improvement Act of 2016, Pub. L. No. 114-185).
 - *Vaughn v. Rosen*, 484 F.2d 820 (D.C. Cir. 1973).
 - Reporters Committee for Freedom of the Press (2024). *Federal Open Government Guide*. Reporters Committee for Freedom of the Press.
-- U.S. Securities and Exchange Commission (SEC) (2024). *EDGAR Filing & Research Guide (Forms 10-K, 10-Q, 8-K, DEF 14A, Schedule 13D/G, Form 4)*. U.S. Securities and Exchange Commission.
+- U.S. Securities and Exchange Commission (SEC) Office of Investor Education and Advocacy (2023). *Using EDGAR to Research Investments*. U.S. Securities and Exchange Commission.
 - Sparrow, M. K. (1991). "The Application of Network Analysis to Criminal Intelligence: An Assessment of the Prospects." *Social Networks*, 13(3), 251–274.
 - Christen, P. (2012). *Data Matching: Concepts and Techniques for Record Linkage, Entity Resolution, and Duplicate Detection*. Springer.

@@ -234,7 +234,7 @@ Attach to any ingested item or high-stakes investigative summary:
 | `provenance_anchor` | Exact document ID, URL/archive hash, timestamp, originating actor | Preserves audit lineage back to lowest-order record |
 | `missingness_flag` | `none` \| `MCAR_technical` \| `MAR_capacity` \| `MNAR_structural` \| `MNAR_strategic_suspected` | Surfaces meaningful absence without conspiracy leaps |
 
-### Expected-vs-Observed Visibility Check (`A-MIS`)
+### Expected-vs.-Observed Visibility Check (`A-MIS`)
 
 1. **Baseline Expectation:** What concrete records, sensor readings, or filings *should* exist if the hypothesized ground event occurred?
 2. **Collection Check:** Have we actually queried the relevant primary registries, local outlets, or technical logs (ruling out investigator non-collection)?

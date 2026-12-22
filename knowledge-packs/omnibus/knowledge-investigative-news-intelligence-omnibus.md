@@ -265,7 +265,7 @@ Attach to any ingested item or high-stakes investigative summary:
 | `provenance_anchor` | Exact document ID, URL/archive hash, timestamp, originating actor | Preserves audit lineage back to lowest-order record |
 | `missingness_flag` | `none` \| `MCAR_technical` \| `MAR_capacity` \| `MNAR_structural` \| `MNAR_strategic_suspected` | Surfaces meaningful absence without conspiracy leaps |
 
-### Expected-vs-Observed Visibility Check (`A-MIS`)
+### Expected-vs.-Observed Visibility Check (`A-MIS`)
 
 1. **Baseline Expectation:** What concrete records, sensor readings, or filings *should* exist if the hypothesized ground event occurred?
 2. **Collection Check:** Have we actually queried the relevant primary registries, local outlets, or technical logs (ruling out investigator non-collection)?
@@ -433,7 +433,7 @@ Corroboration is what lifts an assessment above standalone ceilings—but **repe
 
 To eliminate category collapse between source trust, claim support, and probabilistic inference, INI enforces three separate assessment scales:
 
-### 1. Source Reliability & Information Credibility (NATO STANAG 2511 / Admiralty 6×6)
+### 1. Source Reliability & Information Credibility (NATO AJP-2.1 [STANAG 2191] / Historical STANAG 2511 Admiralty 6×6)
 
 | Source Reliability | Meaning | Information Credibility | Meaning |
 |---|---|---|---|
@@ -624,7 +624,8 @@ Report B supplies the **Judgment Stack** and **Confidence Architecture** (`B-JDG
 - Kent, S. (1964). "Words of Estimative Probability." *Studies in Intelligence*, 8(4), 49–65.
 - Office of the Director of National Intelligence (ODNI) (2022). *Intelligence Community Directive 203 (ICD 203): Analytic Standards*. Office of the Director of National Intelligence.
 - Cabinet Office, United Kingdom (2018). *Professional Head of Intelligence Assessment (PHIA) Probability Yardstick*. UK Government Cabinet Office.
-- North Atlantic Treaty Organization (NATO) (2016). *Allied Joint Doctrine for Intelligence Procedures (AJP-2.1 / STANAG 2511)*. NATO Standardization Office.
+- North Atlantic Treaty Organization (NATO) (2016). *Allied Joint Doctrine for Intelligence Procedures (AJP-2.1, Edition B / STANAG 2191)*. NATO Standardization Office.
+- North Atlantic Treaty Organization (NATO) (2003). *Intelligence Reports (STANAG 2511, Edition 1; withdrawn 2013)*. NATO Standardization Agency.
 - United States Department of the Army (2020). *ATP 2-33.4: Intelligence Analysis*. Headquarters, Department of the Army.
 - U.S. Government (2009). *A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis*. Central Intelligence Agency.
 - Tetlock, P. E., & Gardner, D. (2015). *Superforecasting: The Art and Science of Prediction*. Crown.
@@ -895,9 +896,9 @@ Report C completes Volume 1 by giving the canon its **circulation and provenance
 - Benkler, Y., Faris, R., & Roberts, H. (2018). *Network Propaganda: Manipulation, Disinformation, and Radicalization in American Politics*. Oxford University Press.
 - Starbird, K., Arif, A., & Wilson, T. (2019). "Disinformation as Collaborative Work: Surfacing the Participatory Nature of Strategic Information Operations." *Proceedings of the ACM on Human-Computer Interaction (CSCW)*, 3, Article 127.
 - Bengani, P. (2019). "Hundreds of 'Pink Slime' Local News Outlets Are Distributing Algorithmic Stories and Conservative Talking Points." *Columbia Journalism Review*.
-- Bellingcat (2024). *Bellingcat's Online Investigation Toolkit & Open Source Investigation Guides*. Stichting Bellingcat.
+- Higgins, E. (2021). *We Are Bellingcat: Global Crime, Online Sleuths, and the Bold Future of News*. Bloomsbury Publishing.
 - European External Action Service (EEAS) (2023). *1st EEAS Report on Foreign Information Manipulation and Interference Threats*. European External Action Service.
-- Internews (2021). *Information Ecosystem Assessments: A Guide for Practitioners*. Internews.
+- Internews (2015). *Why Information Matters: A Foundation for Resilience*. Internews.
 - Guess, A. M., et al. (2023). "How Do Social Media Feed Algorithms Affect Attitudes and Behavior in an Election Campaign?" *Science*, 381(6656), 398–404.
 - Silverman, C. (Ed.) (2020). *Verification Handbook for Disinformation and Media Manipulation*. European Journalism Centre.
 
@@ -1351,10 +1352,10 @@ Report E turns the **negative space and fracture lines of the media ecosystem** 
 - Entman, R. M. (1993). "Framing: Toward Clarification of a Fractured Paradigm." *Journal of Communication*, 43(4), 51–58.
 - Martin, G. J., & McCrain, J. (2019). "Local News and National Politics." *American Political Science Review*, 113(2), 372–384.
 - Abernathy, P. M. (2023). *The State of Local News 2023*. Medill Local News Initiative, Northwestern University.
-- U.S. Government Accountability Office (GAO) (2022). *Local Journalism: Innovative Business Approaches and Targeted Policies May Help Local News Media Adapt to Digital Transformation (GAO-22-105405)*. U.S. Government Accountability Office.
+- U.S. Government Accountability Office (GAO) (2023). *Local Journalism: Innovative Business Approaches and Targeted Policies May Help Local News Media Adapt to Digital Transformation (GAO-22-105405)*. U.S. Government Accountability Office.
 - Donovan, J., & boyd, d. (2021). "Stop the Presses? Moving From Strategic Silence to Strategic Amplification in a Networked Media Ecosystem." *American Behavioral Scientist*, 65(2), 333–350.
 - Sommers, Z. (2016). "Missing White Woman Syndrome: An Empirical Analysis of Race and Gender Disparities in Online News Coverage of Missing Persons." *Journal of Criminal Law and Criminology*, 106(2), 275–314.
-- Chan, A.-W., Hróbjartsson, A., Haahr, M. T., Gøtzsche, P. C., & Altman, D. G. (2004). "Empirical Evidence for Selective Reporting of Outcomes in Randomized Trials." *JAMA*, 291(20), 2457–2465.
+- Chan, A.-W., Hróbjartsson, A., Haahr, M. T., Gøtzsche, P. C., & Altman, D. G. (2004). "Empirical Evidence for Selective Reporting of Outcomes in Randomized Trials: Comparison of Protocols to Published Articles." *JAMA*, 291(20), 2457–2465.
 - Dwan, K., et al. (2008). "Systematic Review of the Empirical Evidence of Study Publication Bias and Outcome Reporting Bias." *PLOS ONE*, 3(8), e3081.
 - Rubin, D. B. (1976). "Inference and Missing Data." *Biometrika*, 63(3), 581–592.
 
@@ -1570,13 +1571,13 @@ Report F supplies the canon's **structural-pursuit and graph-integrity engine** 
 ## Primary Anchor Bibliography
 
 - Houston, B., Horvit, M., & Investigative Reporters and Editors (2020). *The Investigative Reporter's Handbook: A Guide to Documents, Databases, and Techniques* (6th ed.). Bedford/St. Martin's.
-- Organized Crime and Corruption Reporting Project (OCCRP) (2024). *FollowTheMoney (FtM) Investigative Entity Data Model & Aleph Documentation*. OCCRP.
-- International Consortium of Investigative Journalists (ICIJ) (2023). *Offshore Leaks Database & Cross-Border Graph Investigation Methodology*. ICIJ.
-- Global Investigative Journalism Network (GIJN) (2023). *Researching Corporations and Their Owners: Global Investigative Guide*. GIJN.
+- Organized Crime and Corruption Reporting Project (OCCRP) (2024). *FollowTheMoney: Data Model and Processing Tools for Investigative Entity Data*. OCCRP.
+- International Consortium of Investigative Journalists (ICIJ) (2023). *ICIJ Offshore Leaks Database*. International Consortium of Investigative Journalists.
+- Global Investigative Journalism Network (GIJN) (2018). *Researching Corporations and Their Owners*. Global Investigative Journalism Network.
 - Freedom of Information Act, 5 U.S.C. § 552 (as amended by the FOIA Improvement Act of 2016, Pub. L. No. 114-185).
 - *Vaughn v. Rosen*, 484 F.2d 820 (D.C. Cir. 1973).
 - Reporters Committee for Freedom of the Press (2024). *Federal Open Government Guide*. Reporters Committee for Freedom of the Press.
-- U.S. Securities and Exchange Commission (SEC) (2024). *EDGAR Filing & Research Guide (Forms 10-K, 10-Q, 8-K, DEF 14A, Schedule 13D/G, Form 4)*. U.S. Securities and Exchange Commission.
+- U.S. Securities and Exchange Commission (SEC) Office of Investor Education and Advocacy (2023). *Using EDGAR to Research Investments*. U.S. Securities and Exchange Commission.
 - Sparrow, M. K. (1991). "The Application of Network Analysis to Criminal Intelligence: An Assessment of the Prospects." *Social Networks*, 13(3), 251–274.
 - Christen, P. (2012). *Data Matching: Concepts and Techniques for Record Linkage, Entity Resolution, and Duplicate Detection*. Springer.
 
@@ -1698,7 +1699,7 @@ Cognitive psychology demonstrates the **Illusory Truth Effect**: mere repeated e
 
 ### Concrete OSINT Chronolocation Verification Toolkit
 
-Before accepting any viral visual or document as "happening today," verify its chronological window directly (Bellingcat, 2024; Silverman, 2020):
+Before accepting any viral visual or document as "happening today," verify its chronological window directly (Bellingcat, 2020; Silverman, 2020):
 
 1. **First-Index & Reverse-Media Check:** Run reverse image/keyframe searches (across multiple engines) and Wayback Machine / archive lookups to confirm whether the asset circulated prior to the claimed date.
 2. **Solar-Shadow & Astronomical Geometry:** Once geolocated, measure shadow angles and lengths against solar azimuth/elevation calculators (e.g., SunCalc) to constrain time of day and seasonal window.
@@ -1810,7 +1811,7 @@ Report G completes Volume 2 by turning **time itself into an analytical instrume
 - Pennycook, G., Cannon, T. D., & Rand, D. G. (2018). "Prior Exposure Increases Perceived Accuracy of Fake News." *Journal of Experimental Psychology: General*, 147(12), 1865–1880.
 - Fischhoff, B. (1975). "Hindsight ≠ Foresight: The Effect of Outcome Knowledge on Judgment Under Uncertainty." *Journal of Experimental Psychology: Human Perception and Performance*, 1(3), 288–299.
 - Kleinberg, J. (2003). "Bursty and Hierarchical Structure in Streams." *Data Mining and Knowledge Discovery*, 7(4), 373–397.
-- Bellingcat (2024). *Chronolocation and Open Source Visual Verification Guides*. Stichting Bellingcat.
+- Bellingcat (2020). "Using the Sun and Shadows for Geolocating Photos and Videos." *Bellingcat* (November 22, 2020).
 - Silverman, C. (Ed.) (2020). *Verification Handbook for Disinformation and Media Manipulation*. European Journalism Centre.
 - Coalition for Content Provenance and Authenticity (C2PA) (2024). *Content Credentials: C2PA Technical Specification (v2.1)*. Joint Development Foundation.
 - Pacheco, D., et al. (2021). "Uncovering Coordinated Networks on Social Media: Methods and Case Studies." *Proceedings of the International AAAI Conference on Web and Social Media (ICWSM)*, 15, 455–466.
@@ -2256,7 +2257,7 @@ Report I equips Volume 3 with its **adversarial narrative and influence-forensic
 
 - Wardle, C., & Derakhshan, H. (2017). *Information Disorder: Toward an Interdisciplinary Framework for Research and Policy Making*. Council of Europe.
 - Rid, T. (2020). *Active Measures: The Secret History of Disinformation and Political Warfare*. Farrar, Straus and Giroux.
-- Boghardt, T. (2009). "Soviet Bloc Intelligence and Its AIDS Disinformation Campaign." *Studies in Intelligence*, 53(4), 1–24.
+- Boghardt, T. (2009). "Operation INFEKTION: Soviet Bloc Intelligence and Its AIDS Disinformation Campaign." *Studies in Intelligence*, 53(4), 1–24.
 - Paul, C., & Matthews, M. (2016). *The Russian "Firehose of Falsehood" Propaganda Model: Why It Might Work and Options to Counter It*. RAND Corporation.
 - Starbird, K., Arif, A., & Wilson, T. (2019). "Disinformation as Collaborative Work: Surfacing the Participatory Nature of Strategic Information Operations." *Proceedings of the ACM on Human-Computer Interaction (CSCW)*, 3, Article 127.
 - Nimmo, B. (2020). *The Breakout Scale: Measuring the Impact of Influence Operations*. Brookings Institution.
@@ -2707,7 +2708,7 @@ Report K gives Volume 4 its **editorial command and resource-allocation engine**
 - United Kingdom Parliament (2013). *Defamation Act 2013* (c. 26). The Stationery Office.
 - Raiffa, H., & Schlaifer, R. (1961). *Applied Statistical Decision Theory*. Harvard University Graduate School of Business Administration.
 - Arkes, H. R., & Blumer, C. (1985). "The Psychology of Sunk Cost." *Organizational Behavior and Human Decision Processes*, 35(1), 124–140.
-- International Consortium of Investigative Journalists (ICIJ) (2023). *Cross-Border Collaborative Journalism & Coordinated Publication Standards*. ICIJ.
+- Obermayer, B., & Obermaier, F. (2016). *The Panama Papers: Breaking the Story of How the Rich and Powerful Hide Their Money*. Oneworld Publications.
 
 ---
 
@@ -3066,7 +3067,7 @@ Artifacts align strictly with lead maturity—never force a raw curiosity into a
 
 Investigative artifacts routinely hold confidential source identities, raw whistle-blower metadata, attorney-client legal queries, and unverified working hypotheses. Protecting those boundaries is both an ethical mandate and a hard legal reality:
 
-- **U.S. Reporter's Privilege Reality:** There is **no federal statutory reporter's shield law** in the United States. In *Branzburg v. Hayes*, 408 U.S. 665 (1972), the U.S. Supreme Court declined to recognize a broad First Amendment privilege excusing journalists from testifying before grand juries. While more than 40 U.S. states plus the District of Columbia enact statutory or common-law shield protections (varying widely between absolute and qualified scope), and U.S. Department of Justice regulations (**28 C.F.R. § 50.10**) sharply restrict federal subpoenas for news-media records, DOJ guidelines remain **executive policy rather than binding statute** and do not bind private civil litigants or foreign courts.
+- **U.S. Reporter's Privilege Reality:** There is **no federal statutory reporter's shield law** in the United States. In *Branzburg v. Hayes*, 408 U.S. 665 (1972), the U.S. Supreme Court declined to recognize a broad First Amendment privilege excusing journalists from testifying before grand juries. While more than 40 U.S. states plus the District of Columbia enact statutory or common-law shield protections (varying widely between absolute and qualified scope), federal Department of Justice news-media guidelines (**28 C.F.R. § 50.10**) illustrate directly why executive policy is never a binding statutory shield: although the DOJ's November 2022 revision sharply prohibited compulsory process against journalists in most newsgathering contexts, on **April 25, 2025** the Attorney General rescinded those 2022 restrictions and reauthorized federal subpoenas, court orders, and search warrants against members of the news media and third-party communications providers in leak investigations (subject to Attorney General approval). Executive guidelines can be reversed by any administration and never bind private civil litigants or foreign courts.
 - **Operational Security (OPSEC) & Controlled Degradation:** Therefore, never store raw confidential-source identities inside shared AI/RAG indexes, cloud chat logs, or broad newsroom folders. Enforce **Disclosure Layers** so that as facts move from `Internal_Raw_OPSEC` → `Editorial_Degraded` → `Public_Release`, identifying metadata is procedurally stripped or abstracted (*"a person with direct access to billing records"*) while keeping documentary verification links intact for privileged legal review (`K-INT`).
 - **Semantic State Memory (Versioning Without Changelogs-of-Typos):** Log definitive epistemic shifts—date, prior/new state (`Likely` → `Roughly Even Chance`), and triggering artifact—rather than noisy keystroke histories.
 
@@ -3170,10 +3171,10 @@ The canon is complete.
 - Office of the Director of National Intelligence (ODNI) (2022). *Intelligence Community Directive 203 (ICD 203): Analytic Standards*. Office of the Director of National Intelligence.
 - Cabinet Office, United Kingdom (2018). *Professional Head of Intelligence Assessment (PHIA) Probability Yardstick*. UK Government Cabinet Office.
 - *Branzburg v. Hayes*, 408 U.S. 665 (1972).
-- U.S. Department of Justice (2022). *Policy Regarding Obtaining Information from or Records of Members of the News Media (28 C.F.R. § 50.10)*. U.S. Department of Justice.
+- U.S. Department of Justice (2025 [rev. of 2022]). *Policy Regarding Obtaining Information from or Records of Members of the News Media (28 C.F.R. § 50.10; Attorney General Memorandum, April 25, 2025)*. U.S. Department of Justice.
 - Reporters Committee for Freedom of the Press (2024). *Reporter's Privilege Compendium*. Reporters Committee for Freedom of the Press.
-- Organized Crime and Corruption Reporting Project (OCCRP) (2024). *FollowTheMoney (FtM) Investigative Entity Data Model & Aleph Documentation*. OCCRP.
+- Organized Crime and Corruption Reporting Project (OCCRP) (2024). *FollowTheMoney: Data Model and Processing Tools for Investigative Entity Data*. OCCRP.
 - W3C (2013). *PROV-O: The PROV Ontology*. World Wide Web Consortium.
-- International Consortium of Investigative Journalists (ICIJ) (2023). *Inside Cross-Border Data Journalism Methodology*. ICIJ.
+- International Consortium of Investigative Journalists (ICIJ) (2023). "Inside Cyprus Confidential: The Data-Driven Journalism That Helped Expose an Island Under Russian Influence." *ICIJ*.
 - National Institute of Standards and Technology (NIST) (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. U.S. Department of Commerce.
 - Gao, T., Yen, H., Yu, J., & Chen, D. (2023). "Enabling Large Language Models to Generate Text with Citations" (ALCE). *Proceedings of EMNLP 2023*, Association for Computational Linguistics.

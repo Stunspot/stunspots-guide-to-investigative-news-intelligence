@@ -260,8 +260,8 @@ Report C completes Volume 1 by giving the canon its **circulation and provenance
 - Benkler, Y., Faris, R., & Roberts, H. (2018). *Network Propaganda: Manipulation, Disinformation, and Radicalization in American Politics*. Oxford University Press.
 - Starbird, K., Arif, A., & Wilson, T. (2019). "Disinformation as Collaborative Work: Surfacing the Participatory Nature of Strategic Information Operations." *Proceedings of the ACM on Human-Computer Interaction (CSCW)*, 3, Article 127.
 - Bengani, P. (2019). "Hundreds of 'Pink Slime' Local News Outlets Are Distributing Algorithmic Stories and Conservative Talking Points." *Columbia Journalism Review*.
-- Bellingcat (2024). *Bellingcat's Online Investigation Toolkit & Open Source Investigation Guides*. Stichting Bellingcat.
+- Higgins, E. (2021). *We Are Bellingcat: Global Crime, Online Sleuths, and the Bold Future of News*. Bloomsbury Publishing.
 - European External Action Service (EEAS) (2023). *1st EEAS Report on Foreign Information Manipulation and Interference Threats*. European External Action Service.
-- Internews (2021). *Information Ecosystem Assessments: A Guide for Practitioners*. Internews.
+- Internews (2015). *Why Information Matters: A Foundation for Resilience*. Internews.
 - Guess, A. M., et al. (2023). "How Do Social Media Feed Algorithms Affect Attitudes and Behavior in an Election Campaign?" *Science*, 381(6656), 398–404.
 - Silverman, C. (Ed.) (2020). *Verification Handbook for Disinformation and Media Manipulation*. European Journalism Centre.

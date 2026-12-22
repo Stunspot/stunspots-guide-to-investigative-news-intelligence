@@ -453,10 +453,10 @@ Report E turns the **negative space and fracture lines of the media ecosystem** 
 - Entman, R. M. (1993). "Framing: Toward Clarification of a Fractured Paradigm." *Journal of Communication*, 43(4), 51–58.
 - Martin, G. J., & McCrain, J. (2019). "Local News and National Politics." *American Political Science Review*, 113(2), 372–384.
 - Abernathy, P. M. (2023). *The State of Local News 2023*. Medill Local News Initiative, Northwestern University.
-- U.S. Government Accountability Office (GAO) (2022). *Local Journalism: Innovative Business Approaches and Targeted Policies May Help Local News Media Adapt to Digital Transformation (GAO-22-105405)*. U.S. Government Accountability Office.
+- U.S. Government Accountability Office (GAO) (2023). *Local Journalism: Innovative Business Approaches and Targeted Policies May Help Local News Media Adapt to Digital Transformation (GAO-22-105405)*. U.S. Government Accountability Office.
 - Donovan, J., & boyd, d. (2021). "Stop the Presses? Moving From Strategic Silence to Strategic Amplification in a Networked Media Ecosystem." *American Behavioral Scientist*, 65(2), 333–350.
 - Sommers, Z. (2016). "Missing White Woman Syndrome: An Empirical Analysis of Race and Gender Disparities in Online News Coverage of Missing Persons." *Journal of Criminal Law and Criminology*, 106(2), 275–314.
-- Chan, A.-W., Hróbjartsson, A., Haahr, M. T., Gøtzsche, P. C., & Altman, D. G. (2004). "Empirical Evidence for Selective Reporting of Outcomes in Randomized Trials." *JAMA*, 291(20), 2457–2465.
+- Chan, A.-W., Hróbjartsson, A., Haahr, M. T., Gøtzsche, P. C., & Altman, D. G. (2004). "Empirical Evidence for Selective Reporting of Outcomes in Randomized Trials: Comparison of Protocols to Published Articles." *JAMA*, 291(20), 2457–2465.
 - Dwan, K., et al. (2008). "Systematic Review of the Empirical Evidence of Study Publication Bias and Outcome Reporting Bias." *PLOS ONE*, 3(8), e3081.
 - Rubin, D. B. (1976). "Inference and Missing Data." *Biometrika*, 63(3), 581–592.
 
@@ -672,13 +672,13 @@ Report F supplies the canon's **structural-pursuit and graph-integrity engine** 
 ## Primary Anchor Bibliography
 
 - Houston, B., Horvit, M., & Investigative Reporters and Editors (2020). *The Investigative Reporter's Handbook: A Guide to Documents, Databases, and Techniques* (6th ed.). Bedford/St. Martin's.
-- Organized Crime and Corruption Reporting Project (OCCRP) (2024). *FollowTheMoney (FtM) Investigative Entity Data Model & Aleph Documentation*. OCCRP.
-- International Consortium of Investigative Journalists (ICIJ) (2023). *Offshore Leaks Database & Cross-Border Graph Investigation Methodology*. ICIJ.
-- Global Investigative Journalism Network (GIJN) (2023). *Researching Corporations and Their Owners: Global Investigative Guide*. GIJN.
+- Organized Crime and Corruption Reporting Project (OCCRP) (2024). *FollowTheMoney: Data Model and Processing Tools for Investigative Entity Data*. OCCRP.
+- International Consortium of Investigative Journalists (ICIJ) (2023). *ICIJ Offshore Leaks Database*. International Consortium of Investigative Journalists.
+- Global Investigative Journalism Network (GIJN) (2018). *Researching Corporations and Their Owners*. Global Investigative Journalism Network.
 - Freedom of Information Act, 5 U.S.C. § 552 (as amended by the FOIA Improvement Act of 2016, Pub. L. No. 114-185).
 - *Vaughn v. Rosen*, 484 F.2d 820 (D.C. Cir. 1973).
 - Reporters Committee for Freedom of the Press (2024). *Federal Open Government Guide*. Reporters Committee for Freedom of the Press.
-- U.S. Securities and Exchange Commission (SEC) (2024). *EDGAR Filing & Research Guide (Forms 10-K, 10-Q, 8-K, DEF 14A, Schedule 13D/G, Form 4)*. U.S. Securities and Exchange Commission.
+- U.S. Securities and Exchange Commission (SEC) Office of Investor Education and Advocacy (2023). *Using EDGAR to Research Investments*. U.S. Securities and Exchange Commission.
 - Sparrow, M. K. (1991). "The Application of Network Analysis to Criminal Intelligence: An Assessment of the Prospects." *Social Networks*, 13(3), 251–274.
 - Christen, P. (2012). *Data Matching: Concepts and Techniques for Record Linkage, Entity Resolution, and Duplicate Detection*. Springer.
 
@@ -800,7 +800,7 @@ Cognitive psychology demonstrates the **Illusory Truth Effect**: mere repeated e
 
 ### Concrete OSINT Chronolocation Verification Toolkit
 
-Before accepting any viral visual or document as "happening today," verify its chronological window directly (Bellingcat, 2024; Silverman, 2020):
+Before accepting any viral visual or document as "happening today," verify its chronological window directly (Bellingcat, 2020; Silverman, 2020):
 
 1. **First-Index & Reverse-Media Check:** Run reverse image/keyframe searches (across multiple engines) and Wayback Machine / archive lookups to confirm whether the asset circulated prior to the claimed date.
 2. **Solar-Shadow & Astronomical Geometry:** Once geolocated, measure shadow angles and lengths against solar azimuth/elevation calculators (e.g., SunCalc) to constrain time of day and seasonal window.
@@ -912,7 +912,7 @@ Report G completes Volume 2 by turning **time itself into an analytical instrume
 - Pennycook, G., Cannon, T. D., & Rand, D. G. (2018). "Prior Exposure Increases Perceived Accuracy of Fake News." *Journal of Experimental Psychology: General*, 147(12), 1865–1880.
 - Fischhoff, B. (1975). "Hindsight ≠ Foresight: The Effect of Outcome Knowledge on Judgment Under Uncertainty." *Journal of Experimental Psychology: Human Perception and Performance*, 1(3), 288–299.
 - Kleinberg, J. (2003). "Bursty and Hierarchical Structure in Streams." *Data Mining and Knowledge Discovery*, 7(4), 373–397.
-- Bellingcat (2024). *Chronolocation and Open Source Visual Verification Guides*. Stichting Bellingcat.
+- Bellingcat (2020). "Using the Sun and Shadows for Geolocating Photos and Videos." *Bellingcat* (November 22, 2020).
 - Silverman, C. (Ed.) (2020). *Verification Handbook for Disinformation and Media Manipulation*. European Journalism Centre.
 - Coalition for Content Provenance and Authenticity (C2PA) (2024). *Content Credentials: C2PA Technical Specification (v2.1)*. Joint Development Foundation.
 - Pacheco, D., et al. (2021). "Uncovering Coordinated Networks on Social Media: Methods and Case Studies." *Proceedings of the International AAAI Conference on Web and Social Media (ICWSM)*, 15, 455–466.

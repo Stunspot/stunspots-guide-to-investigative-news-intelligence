@@ -443,7 +443,7 @@ Report I equips Volume 3 with its **adversarial narrative and influence-forensic
 
 - Wardle, C., & Derakhshan, H. (2017). *Information Disorder: Toward an Interdisciplinary Framework for Research and Policy Making*. Council of Europe.
 - Rid, T. (2020). *Active Measures: The Secret History of Disinformation and Political Warfare*. Farrar, Straus and Giroux.
-- Boghardt, T. (2009). "Soviet Bloc Intelligence and Its AIDS Disinformation Campaign." *Studies in Intelligence*, 53(4), 1–24.
+- Boghardt, T. (2009). "Operation INFEKTION: Soviet Bloc Intelligence and Its AIDS Disinformation Campaign." *Studies in Intelligence*, 53(4), 1–24.
 - Paul, C., & Matthews, M. (2016). *The Russian "Firehose of Falsehood" Propaganda Model: Why It Might Work and Options to Counter It*. RAND Corporation.
 - Starbird, K., Arif, A., & Wilson, T. (2019). "Disinformation as Collaborative Work: Surfacing the Participatory Nature of Strategic Information Operations." *Proceedings of the ACM on Human-Computer Interaction (CSCW)*, 3, Article 127.
 - Nimmo, B. (2020). *The Breakout Scale: Measuring the Impact of Influence Operations*. Brookings Institution.

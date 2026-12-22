@@ -231,7 +231,7 @@ Report K gives Volume 4 its **editorial command and resource-allocation engine**
 - United Kingdom Parliament (2013). *Defamation Act 2013* (c. 26). The Stationery Office.
 - Raiffa, H., & Schlaifer, R. (1961). *Applied Statistical Decision Theory*. Harvard University Graduate School of Business Administration.
 - Arkes, H. R., & Blumer, C. (1985). "The Psychology of Sunk Cost." *Organizational Behavior and Human Decision Processes*, 35(1), 124–140.
-- International Consortium of Investigative Journalists (ICIJ) (2023). *Cross-Border Collaborative Journalism & Coordinated Publication Standards*. ICIJ.
+- Obermayer, B., & Obermaier, F. (2016). *The Panama Papers: Breaking the Story of How the Rich and Powerful Hide Their Money*. Oneworld Publications.
 
 ---
 
@@ -590,7 +590,7 @@ Artifacts align strictly with lead maturity—never force a raw curiosity into a
 
 Investigative artifacts routinely hold confidential source identities, raw whistle-blower metadata, attorney-client legal queries, and unverified working hypotheses. Protecting those boundaries is both an ethical mandate and a hard legal reality:
 
-- **U.S. Reporter's Privilege Reality:** There is **no federal statutory reporter's shield law** in the United States. In *Branzburg v. Hayes*, 408 U.S. 665 (1972), the U.S. Supreme Court declined to recognize a broad First Amendment privilege excusing journalists from testifying before grand juries. While more than 40 U.S. states plus the District of Columbia enact statutory or common-law shield protections (varying widely between absolute and qualified scope), and U.S. Department of Justice regulations (**28 C.F.R. § 50.10**) sharply restrict federal subpoenas for news-media records, DOJ guidelines remain **executive policy rather than binding statute** and do not bind private civil litigants or foreign courts.
+- **U.S. Reporter's Privilege Reality:** There is **no federal statutory reporter's shield law** in the United States. In *Branzburg v. Hayes*, 408 U.S. 665 (1972), the U.S. Supreme Court declined to recognize a broad First Amendment privilege excusing journalists from testifying before grand juries. While more than 40 U.S. states plus the District of Columbia enact statutory or common-law shield protections (varying widely between absolute and qualified scope), federal Department of Justice news-media guidelines (**28 C.F.R. § 50.10**) illustrate directly why executive policy is never a binding statutory shield: although the DOJ's November 2022 revision sharply prohibited compulsory process against journalists in most newsgathering contexts, on **April 25, 2025** the Attorney General rescinded those 2022 restrictions and reauthorized federal subpoenas, court orders, and search warrants against members of the news media and third-party communications providers in leak investigations (subject to Attorney General approval). Executive guidelines can be reversed by any administration and never bind private civil litigants or foreign courts.
 - **Operational Security (OPSEC) & Controlled Degradation:** Therefore, never store raw confidential-source identities inside shared AI/RAG indexes, cloud chat logs, or broad newsroom folders. Enforce **Disclosure Layers** so that as facts move from `Internal_Raw_OPSEC` → `Editorial_Degraded` → `Public_Release`, identifying metadata is procedurally stripped or abstracted (*"a person with direct access to billing records"*) while keeping documentary verification links intact for privileged legal review (`K-INT`).
 - **Semantic State Memory (Versioning Without Changelogs-of-Typos):** Log definitive epistemic shifts—date, prior/new state (`Likely` → `Roughly Even Chance`), and triggering artifact—rather than noisy keystroke histories.
 
@@ -694,10 +694,10 @@ The canon is complete.
 - Office of the Director of National Intelligence (ODNI) (2022). *Intelligence Community Directive 203 (ICD 203): Analytic Standards*. Office of the Director of National Intelligence.
 - Cabinet Office, United Kingdom (2018). *Professional Head of Intelligence Assessment (PHIA) Probability Yardstick*. UK Government Cabinet Office.
 - *Branzburg v. Hayes*, 408 U.S. 665 (1972).
-- U.S. Department of Justice (2022). *Policy Regarding Obtaining Information from or Records of Members of the News Media (28 C.F.R. § 50.10)*. U.S. Department of Justice.
+- U.S. Department of Justice (2025 [rev. of 2022]). *Policy Regarding Obtaining Information from or Records of Members of the News Media (28 C.F.R. § 50.10; Attorney General Memorandum, April 25, 2025)*. U.S. Department of Justice.
 - Reporters Committee for Freedom of the Press (2024). *Reporter's Privilege Compendium*. Reporters Committee for Freedom of the Press.
-- Organized Crime and Corruption Reporting Project (OCCRP) (2024). *FollowTheMoney (FtM) Investigative Entity Data Model & Aleph Documentation*. OCCRP.
+- Organized Crime and Corruption Reporting Project (OCCRP) (2024). *FollowTheMoney: Data Model and Processing Tools for Investigative Entity Data*. OCCRP.
 - W3C (2013). *PROV-O: The PROV Ontology*. World Wide Web Consortium.
-- International Consortium of Investigative Journalists (ICIJ) (2023). *Inside Cross-Border Data Journalism Methodology*. ICIJ.
+- International Consortium of Investigative Journalists (ICIJ) (2023). "Inside Cyprus Confidential: The Data-Driven Journalism That Helped Expose an Island Under Russian Influence." *ICIJ*.
 - National Institute of Standards and Technology (NIST) (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. U.S. Department of Commerce.
 - Gao, T., Yen, H., Yu, J., & Chen, D. (2023). "Enabling Large Language Models to Generate Text with Citations" (ALCE). *Proceedings of EMNLP 2023*, Association for Computational Linguistics.

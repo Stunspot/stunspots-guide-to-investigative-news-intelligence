@@ -114,7 +114,7 @@ Cognitive psychology demonstrates the **Illusory Truth Effect**: mere repeated e
 
 ### Concrete OSINT Chronolocation Verification Toolkit
 
-Before accepting any viral visual or document as "happening today," verify its chronological window directly (Bellingcat, 2024; Silverman, 2020):
+Before accepting any viral visual or document as "happening today," verify its chronological window directly (Bellingcat, 2020; Silverman, 2020):
 
 1. **First-Index & Reverse-Media Check:** Run reverse image/keyframe searches (across multiple engines) and Wayback Machine / archive lookups to confirm whether the asset circulated prior to the claimed date.
 2. **Solar-Shadow & Astronomical Geometry:** Once geolocated, measure shadow angles and lengths against solar azimuth/elevation calculators (e.g., SunCalc) to constrain time of day and seasonal window.
@@ -226,7 +226,7 @@ Report G completes Volume 2 by turning **time itself into an analytical instrume
 - Pennycook, G., Cannon, T. D., & Rand, D. G. (2018). "Prior Exposure Increases Perceived Accuracy of Fake News." *Journal of Experimental Psychology: General*, 147(12), 1865–1880.
 - Fischhoff, B. (1975). "Hindsight ≠ Foresight: The Effect of Outcome Knowledge on Judgment Under Uncertainty." *Journal of Experimental Psychology: Human Perception and Performance*, 1(3), 288–299.
 - Kleinberg, J. (2003). "Bursty and Hierarchical Structure in Streams." *Data Mining and Knowledge Discovery*, 7(4), 373–397.
-- Bellingcat (2024). *Chronolocation and Open Source Visual Verification Guides*. Stichting Bellingcat.
+- Bellingcat (2020). "Using the Sun and Shadows for Geolocating Photos and Videos." *Bellingcat* (November 22, 2020).
 - Silverman, C. (Ed.) (2020). *Verification Handbook for Disinformation and Media Manipulation*. European Journalism Centre.
 - Coalition for Content Provenance and Authenticity (C2PA) (2024). *Content Credentials: C2PA Technical Specification (v2.1)*. Joint Development Foundation.
 - Pacheco, D., et al. (2021). "Uncovering Coordinated Networks on Social Media: Methods and Case Studies." *Proceedings of the International AAAI Conference on Web and Social Media (ICWSM)*, 15, 455–466.

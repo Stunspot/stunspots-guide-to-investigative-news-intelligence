@@ -223,4 +223,4 @@ Report K gives Volume 4 its **editorial command and resource-allocation engine**
 - United Kingdom Parliament (2013). *Defamation Act 2013* (c. 26). The Stationery Office.
 - Raiffa, H., & Schlaifer, R. (1961). *Applied Statistical Decision Theory*. Harvard University Graduate School of Business Administration.
 - Arkes, H. R., & Blumer, C. (1985). "The Psychology of Sunk Cost." *Organizational Behavior and Human Decision Processes*, 35(1), 124–140.
-- International Consortium of Investigative Journalists (ICIJ) (2023). *Cross-Border Collaborative Journalism & Coordinated Publication Standards*. ICIJ.
+- Obermayer, B., & Obermaier, F. (2016). *The Panama Papers: Breaking the Story of How the Rich and Powerful Hide Their Money*. Oneworld Publications.

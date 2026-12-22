@@ -242,7 +242,7 @@ Attach to any ingested item or high-stakes investigative summary:
 | `provenance_anchor` | Exact document ID, URL/archive hash, timestamp, originating actor | Preserves audit lineage back to lowest-order record |
 | `missingness_flag` | `none` \| `MCAR_technical` \| `MAR_capacity` \| `MNAR_structural` \| `MNAR_strategic_suspected` | Surfaces meaningful absence without conspiracy leaps |
 
-### Expected-vs-Observed Visibility Check (`A-MIS`)
+### Expected-vs.-Observed Visibility Check (`A-MIS`)
 
 1. **Baseline Expectation:** What concrete records, sensor readings, or filings *should* exist if the hypothesized ground event occurred?
 2. **Collection Check:** Have we actually queried the relevant primary registries, local outlets, or technical logs (ruling out investigator non-collection)?
@@ -410,7 +410,7 @@ Corroboration is what lifts an assessment above standalone ceilings—but **repe
 
 To eliminate category collapse between source trust, claim support, and probabilistic inference, INI enforces three separate assessment scales:
 
-### 1. Source Reliability & Information Credibility (NATO STANAG 2511 / Admiralty 6×6)
+### 1. Source Reliability & Information Credibility (NATO AJP-2.1 [STANAG 2191] / Historical STANAG 2511 Admiralty 6×6)
 
 | Source Reliability | Meaning | Information Credibility | Meaning |
 |---|---|---|---|
@@ -601,7 +601,8 @@ Report B supplies the **Judgment Stack** and **Confidence Architecture** (`B-JDG
 - Kent, S. (1964). "Words of Estimative Probability." *Studies in Intelligence*, 8(4), 49–65.
 - Office of the Director of National Intelligence (ODNI) (2022). *Intelligence Community Directive 203 (ICD 203): Analytic Standards*. Office of the Director of National Intelligence.
 - Cabinet Office, United Kingdom (2018). *Professional Head of Intelligence Assessment (PHIA) Probability Yardstick*. UK Government Cabinet Office.
-- North Atlantic Treaty Organization (NATO) (2016). *Allied Joint Doctrine for Intelligence Procedures (AJP-2.1 / STANAG 2511)*. NATO Standardization Office.
+- North Atlantic Treaty Organization (NATO) (2016). *Allied Joint Doctrine for Intelligence Procedures (AJP-2.1, Edition B / STANAG 2191)*. NATO Standardization Office.
+- North Atlantic Treaty Organization (NATO) (2003). *Intelligence Reports (STANAG 2511, Edition 1; withdrawn 2013)*. NATO Standardization Agency.
 - United States Department of the Army (2020). *ATP 2-33.4: Intelligence Analysis*. Headquarters, Department of the Army.
 - U.S. Government (2009). *A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis*. Central Intelligence Agency.
 - Tetlock, P. E., & Gardner, D. (2015). *Superforecasting: The Art and Science of Prediction*. Crown.
@@ -872,8 +873,8 @@ Report C completes Volume 1 by giving the canon its **circulation and provenance
 - Benkler, Y., Faris, R., & Roberts, H. (2018). *Network Propaganda: Manipulation, Disinformation, and Radicalization in American Politics*. Oxford University Press.
 - Starbird, K., Arif, A., & Wilson, T. (2019). "Disinformation as Collaborative Work: Surfacing the Participatory Nature of Strategic Information Operations." *Proceedings of the ACM on Human-Computer Interaction (CSCW)*, 3, Article 127.
 - Bengani, P. (2019). "Hundreds of 'Pink Slime' Local News Outlets Are Distributing Algorithmic Stories and Conservative Talking Points." *Columbia Journalism Review*.
-- Bellingcat (2024). *Bellingcat's Online Investigation Toolkit & Open Source Investigation Guides*. Stichting Bellingcat.
+- Higgins, E. (2021). *We Are Bellingcat: Global Crime, Online Sleuths, and the Bold Future of News*. Bloomsbury Publishing.
 - European External Action Service (EEAS) (2023). *1st EEAS Report on Foreign Information Manipulation and Interference Threats*. European External Action Service.
-- Internews (2021). *Information Ecosystem Assessments: A Guide for Practitioners*. Internews.
+- Internews (2015). *Why Information Matters: A Foundation for Resilience*. Internews.
 - Guess, A. M., et al. (2023). "How Do Social Media Feed Algorithms Affect Attitudes and Behavior in an Election Campaign?" *Science*, 381(6656), 398–404.
 - Silverman, C. (Ed.) (2020). *Verification Handbook for Disinformation and Media Manipulation*. European Journalism Centre.

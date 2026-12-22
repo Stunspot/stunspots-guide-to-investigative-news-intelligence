@@ -67,7 +67,7 @@ The canon is organized across **4 volumes** and **13 reports** (**A** through **
 It covers:
 
 - ground reality versus public reality, event/claim/trace ontology, and statistical missingness
-- signal detection, Admiralty `A–F`/`1–6` source/credibility ratings, ODNI ICD 203 & UK PHIA likelihood yardsticks decoupled from analytic confidence, corroboration, and false convergence
+- signal detection, Admiralty `A–F`/`1–6` source/credibility ratings (NATO AJP-2.1 [STANAG 2191] / historical STANAG 2511), ODNI ICD 203 & UK PHIA likelihood yardsticks decoupled from analytic confidence, corroboration, and false convergence
 - source topology, origin nodes, bridge nodes, platform affordances, upstream recovery, and false-positive-gated laundering detection
 - weak-signal detection, emergence archetypes, maturation windows, and automated kill criteria
 - narrative divergence, coverage gaps, expected-versus-observed visibility, news deserts, and follow-up decay
