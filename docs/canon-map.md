@@ -1,3 +1,8 @@
+---
+title: "Canon Map"
+description: "Four-volume report sequence (A–M) and unified Canon Artifact IDs (A-ONT through L-CAL) for Stunspot's Guide to Investigative News Intelligence."
+---
+
 # Canon Map — Stunspot's Guide to Investigative News Intelligence
 
 This map explains the conceptual sequence of the investigative news intelligence canon. It is not merely a file list; it is the dependency structure a model should use when reasoning across the corpus.

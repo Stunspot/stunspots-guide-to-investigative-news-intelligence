@@ -38,11 +38,59 @@ Browse the full library:
 
 ## Start Here
 
-- [Canon Map](./docs/canon-map.md) — the report sequence and conceptual dependency structure.
-- [How to Use This Canon](./docs/how-to-use-this-canon.md) — practical guidance for human readers, AI projects, RAG workflows, and model instructions.
-- [Knowledge Packs](./docs/knowledge-packs.md) — which upload format to use for which tool or workflow.
+- [Latest Release (ZIP download)](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/releases/latest) — download the full release archive directly with no Git required.
+- [Canon Map](./docs/canon-map.md) — the report sequence, conceptual dependency structure, and 24 Canon IDs (`A-ONT` through `L-CAL`).
+- [How to Use This Canon](./docs/how-to-use-this-canon.md) — reliable load-and-verify workflows for human readers, AI projects, RAG pipelines, and recovery.
+- [Knowledge Packs](./docs/knowledge-packs.md) — exact file sizes, canonical authority rules, and which upload format fits your tool.
 - [Status](./STATUS.md) — release maturity and corpus boundaries.
 - [Manifest](./MANIFEST.md) — source-to-output mappings and complete repository file index.
+
+---
+
+## 60-Second Quickstart
+
+### 1. Get the Files
+
+Choose the download path that fits how you work:
+
+- **No Git required (full bundle):** Download the [Latest Release archive](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/releases/latest) and extract the `knowledge-packs/` folder.
+- **Individual Markdown packs:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) on GitHub and download only the volume `.md` files you need (`70–93 KB` each).
+- **Git clone:** Run `git clone https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence.git` for local search, citation, or custom RAG indexing.
+
+### 2. Choose the Upload Tier
+
+The canonical source reports live in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/). Compiled packs and the omnibus are deterministically generated from those 13 source reports without drift; load **one** tier (do not index both compiled packs and source reports together without deduplication).
+
+| Format | Files | Verified Size | Location | Best Use |
+|---|---:|---|---|---|
+| **Compiled packs (Recommended default)** | 4 | 331 KB total (`70–93 KB` each) | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | Default for ChatGPT Projects, Claude Projects, NotebookLM, and multi-file RAG workspaces; preserves all four volumes cleanly. |
+| **Source reports (Canonical)** | 13 | 329 KB total (`21–36 KB` each) | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Canonical A–M source units; best for granular RAG chunking, selective single-topic uploads, citation, and editing. |
+| **Omnibus** | 1 | 331 KB | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | One-file import, local archive, whole-canon grep, or long-context sessions that handle a single `331 KB` file cleanly. |
+
+Check your platform's file-size, privacy, and retention rules before uploading. Never place confidential source identities or privileged legal files into uncompartmented cloud AI tools.
+
+### 3. Paste a Starter Instruction
+
+Attach the 4 compiled packs (or just the volumes relevant to your desk) and give your assistant this frame:
+
+```text
+Use Stunspot's Guide to Investigative News Intelligence as a reasoning doctrine, not as a live news database. Apply Report M's three-tier routing matrix across Canon IDs A-ONT through L-CAL: keep Tier 1 custody hooks (A-ONT, B-JDG, C-TOP) lightweight on routine lookups; activate only the 1–3 Tier 2 lenses earned by observed triggers (such as C-LND for false plurality, E-GAP for missingness, F-EXP/F-EDG for records graphs, G-PIV for chronolocation, H-ACT/I-CRD for actor and coordination discipline, or J-ACH for rival hypotheses); and enforce Tier 3 pre-release gates (K-INT Right-of-Reply and defamation risk, L-AUD/L-CAL blind red-teaming) whenever naming targets adversely or preparing publication. Separate likelihood from analytic confidence, trace provenance upstream, and let verified primary records override the Guide whenever they conflict.
+```
+
+### 4. Run a 1-Prompt Smoke Test ("How to tell it worked")
+
+Ask this realistic newsroom prompt immediately after loading the corpus:
+
+> *Three partisan blogs and a viral social clip claim Regional Hospital Group is secretly dumping medical waste. Should we publish this afternoon, and what are our next moves?*
+
+- **Cold generic answer (canon not loaded or ignored):** Gives boilerplate media-literacy advice ("verify the claims, reach out for comment, check both sides") or drafts an outline treating three blogs as corroboration.
+- **Canon-grounded answer (worked):** Recommends holding publication and applies concrete INI mechanics from Reports B, C, F, G, K, L, and M—tracing all three blogs upstream (`C-TOP`, `C-LND`) to check whether they launder a single unverified post rather than orthogonal corroboration (`B-JDG`), chronolocating the viral clip (`G-PIV`), pulling primary filings such as state hazardous-waste manifests or EPA ECHO logs (`F-EXP`), and enforcing Right-of-Reply, legal/defamation review (`K-INT`), and fresh-context red-teaming (`L-AUD`/`L-CAL`) before naming anyone adversely.
+
+### 5. Quick Recovery
+
+- **Upload rejected or truncated:** Step down from `Omnibus` (`331 KB`, 1 file) → `Compiled Packs` (`70–93 KB` each, 4 files) → `Individual Source Reports` (`21–36 KB` each) for only the volume or report you need.
+- **Model ignores the canon or falls back to generic advice:** Narrow the uploaded set to 1–3 relevant reports and name the specific report or Canon IDs in your prompt (for example, Report C `C-TOP`/`C-LND` for provenance laundering or Report J `J-ACH` for rival hypotheses).
+- **Output feels overly bureaucratic or dumps templates on a simple question:** Instruct the model to enforce Report M's Anti-Bureaucracy Rule—keep Tier 1 hooks terse and activate only the 1–3 Tier 2 or Tier 3 lenses triggered by real evidence.
 
 ---
 
@@ -50,11 +98,11 @@ Browse the full library:
 
 This release contains:
 
-- **13 source reports** in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
-- **4 compiled packs** in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
-- **1 omnibus file** in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
+- **13 source reports** (`A–M`, `329 KB` total) in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
+- **4 compiled packs** (`Vol. 1–4`, `331 KB` total) in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
+- **1 omnibus file** (`331 KB`) in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
 
-The source-report directory contains all 13 canonical **A–M** reports. The 4 compiled packs and 1 omnibus bundle are deterministically compiled directly from the 13 canonical source reports without drift.
+The source-report directory contains all 13 canonical **A–M** reports. The 4 compiled packs and 1 omnibus bundle are deterministically compiled directly from the 13 canonical source reports without drift. If a derived pack and a source report ever disagree, the source report in `knowledge-packs/by-report/` is authoritative.
 
 `docs/` is the navigation and guidance layer for GitHub Pages. The individual report corpus lives in `knowledge-packs/by-report/`; grouped upload packs live in `knowledge-packs/compiled-packs/`; the full one-file bundle lives in `knowledge-packs/omnibus/`. This repository intentionally does **not** use `docs/reports/`.
 
@@ -95,22 +143,6 @@ This canon is most useful for:
 - serious learners who want a structured map of investigative sensemaking rather than scattered tips about “media literacy”
 
 It is not optimized as a beginner news-writing guide or a consumer-facing journalism textbook. It is a dense operational canon for systems that need to reason carefully about claims, evidence, actors, narratives, uncertainty, legal boundaries, and public consequence.
-
----
-
-## How To Use It
-
-For most AI/RAG systems, start with the **compiled packs**. They preserve the canon’s four-volume conceptual sequence while keeping file count low.
-
-Use the **source reports** when you need granular retrieval, selective upload, report-level citation, or targeted editing.
-
-Use the **omnibus** when your system handles large single-file corpora well, when you want one archival artifact, or when you are working in a long-context environment that benefits from whole-canon continuity.
-
-A good model-facing instruction looks like this:
-
-```text
-Use Stunspot's Guide to Investigative News Intelligence as a doctrine layer for investigative sensemaking. Treat retrieved passages as structured guidance for distinguishing events, claims, evidence, traces, signal, salience, source topology, narrative operations, and bounded inference. Preserve uncertainty and separate likelihood from analytic confidence. Track provenance to the upstream base. Do not convert repetition, prestige, or public visibility into factual confidence. Prefer orthogonal corroboration, typed directed relations, explicit rival hypotheses, and proportional activation of Report M's routing matrix over narrative closure.
-```
 
 ---
 
@@ -167,22 +199,26 @@ Use Stunspot's Guide to Investigative News Intelligence as a doctrine layer for 
 
 ---
 
-## Release Metadata
+## Evidence, Limitations, and Scope
 
-Version: **1.1**  
-Released: **2026-12-22** (initial v1.0 release: **2026-06-28**)  
-License: **Creative Commons Attribution 4.0 International (CC BY 4.0)**  
-Author: **Sam “stunspot” Walker / Collaborative Dynamics**
+This canon was constructed through AI-assisted research and synthesis using GPT and Gemini Deep Research, followed by a `v1.1` reconciliation, citation-cleaning, and unification pass. That method enables broad structured synthesis; it does not make every statement, statute reference, or case detail independently verified, current in every jurisdiction, or universally applicable.
 
-GitHub: https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence  
-Pages URL: https://stunspot.github.io/stunspots-guide-to-investigative-news-intelligence/
+The `v1.1` release status establishes structural and packaging completeness—all 13 canonical **A–M** reports are present, unified through Report M's 24-artifact routing matrix (`A-ONT` through `L-CAL`), and deterministically compiled into the 4 volume packs and 1 omnibus without drift. It does **not** claim independently audited factual accuracy on every passage, benchmarked model improvement, comparative retrieval lift, or editorial publication readiness.
+
+**Reality wins:** treat the Guide as a reasoning doctrine, never as a live news database or proof of any real-world fact. For consequential decisions, verify applicable claims against current primary documents, public records, and direct observations. Whenever verified reality contradicts the canon, reality wins and the canon should be corrected.
+
+**Explicit domain boundary:** This canon is **not legal advice, defamation clearance, operational-security counseling, or pre-publication sign-off**. Before publishing adverse findings, naming individuals or institutions, contacting sources, or taking legal action, verify primary records independently, execute documented Right-of-Reply fairness procedures, protect confidential source identities outside uncompartmented AI tools, and consult qualified media or legal counsel in the governing jurisdiction.
+
+If you spot a factual error, stale legal or regulatory reference, broken link, or corpus-hygiene problem, please [open a correction or source-quality issue](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/issues/new/choose) with the affected report, passage, and supporting evidence.
 
 ---
 
-## Citation and License
+## Release Metadata, Citation, License, and Support
 
-Citation metadata is provided in [`CITATION.cff`](./CITATION.cff).
-
-Unless otherwise stated, this repository is licensed under **Creative Commons Attribution 4.0 International** (**CC BY 4.0**). Commercial use is allowed with attribution; do not imply endorsement by Sam “stunspot” Walker / Collaborative Dynamics.
-
-These materials are provided as-is for educational, research, design, and reference use. Verify high-impact claims and consult qualified legal counsel before relying on investigative outputs for publication or legal action.
+- **Version:** `1.1` (released `2026-12-22`; initial `v1.0` release: `2026-06-28`)
+- **Author:** Sam “stunspot” Walker / [Collaborative Dynamics](https://www.collaborative-dynamics.com/)
+- **Archive DOI:** [10.5281/zenodo.21039246](https://doi.org/10.5281/zenodo.21039246)
+- **Surfaces:** [GitHub Repository](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence) · [GitHub Pages Site](https://stunspot.github.io/stunspots-guide-to-investigative-news-intelligence/) · [Latest Release](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/releases/latest)
+- **Citation:** Cite this repository using [`CITATION.cff`](./CITATION.cff). For reproducible citations, record the commit SHA or release tag, DOI, and access date.
+- **License:** Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE.md). Commercial use is allowed with attribution; do not imply endorsement by Sam “stunspot” Walker or Collaborative Dynamics.
+- **Support & Governance:** See [Support](./SUPPORT.md), [Contributing](./CONTRIBUTING.md), and [Security](./SECURITY.md) for corrections, contributions, and sensitive-issue handling.
