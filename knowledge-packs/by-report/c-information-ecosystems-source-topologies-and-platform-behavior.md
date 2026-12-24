@@ -1,3 +1,42 @@
+---
+type: Reference
+title: "C. Information Ecosystems, Source Topologies & Platform Behavior"
+description: "Report C closes Volume 1 (Foundations of Reality, Signal, and Judgment) by establishing the transmission-ecology layer of the Investigative News Intelligence canon."
+tags:
+  - investigative-intelligence
+  - osint
+  - information
+  - ecosystems
+  - source
+  - topologies
+  - c-lnd
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mis
+    resource: "/a-reality-models-event-ontology-and-public-reality-mapping.md"
+    title: "A. Reality Models, Event Ontology & Public-Reality Mapping"
+  - id: canon-b-jdg
+    resource: "/b-signal-evidence-and-confidence-architecture.md"
+    title: "B. Signal, Evidence & Confidence Architecture"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039246"
+    title: "Stunspot's Guide to Investigative News Intelligence (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report C (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Investigative News Intelligence"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "C"
+x-cd-artifact-id: "C-LND"
+x-cd-volume: "Volume 1. A-C — Foundations of Reality, Signal, and Judgment"
+---
 # C. Information Ecosystems, Source Topologies & Platform Behavior
 
 ## 1. Abstract
@@ -8,8 +47,8 @@ Report C closes **Volume 1 (Foundations of Reality, Signal, and Judgment)** by e
 
 ## 2. Inherited Foundations from Reports A–B
 
-- **From Report A (`A-ONT`, `A-MIS`):** Public reality is a filtered projection; visibility is a structured output distinct from material significance.
-- **From Report B (`B-JDG`, `B-CLS`):** Corroboration requires source, incentive, and methodological independence; repetition across downstream outlets equals zero new confirmation if all outlets trace to a single upstream origin.
+- **From [Report A](./a-reality-models-event-ontology-and-public-reality-mapping.md) (`A-ONT`, `A-MIS`):** Public reality is a filtered projection; visibility is a structured output distinct from material significance.
+- **From [Report B](./b-signal-evidence-and-confidence-architecture.md) (`B-JDG`, `B-CLS`):** Corroboration requires source, incentive, and methodological independence; repetition across downstream outlets equals zero new confirmation if all outlets trace to a single upstream origin.
 
 ---
 
@@ -217,13 +256,13 @@ Whenever a claim achieves high visibility, reverse-walk the Flow Stack before re
 | `effective_independent_origins` | Number remaining after wire/relay/infrastructure collapse | True corroboration denominator |
 | `tier_indicators_observed` | Specific Tier 1 / Tier 2 / Tier 3 findings | Grounds assessment in concrete artifacts |
 | `false_positive_gate` | `passed_cdn_wire_excluded` \| `failed_shared_hosting_only` \| `failed_wire_syndication` | Blocks false coordination accusations |
-| `plurality_verdict` | `genuine_multi_origin` \| `dependent_syndication` \| `incentivized_aggregation` \| `suspected_laundromat` | Governs confidence capping in Report B & Report I |
+| `plurality_verdict` | `genuine_multi_origin` \| `dependent_syndication` \| `incentivized_aggregation` \| `suspected_laundromat` | Governs confidence capping in [Report B](./b-signal-evidence-and-confidence-architecture.md) & [Report I](./i-propaganda-narrative-laundering-and-information-operations.md) |
 
 ---
 
 ## 13. Boundary Discipline: Closing Volume 1
 
-Report C closes **Volume 1 (Foundations of Reality, Signal, and Judgment)**. With Report A's epistemic constitution (`A-ONT`, `A-MIS`), Report B's judgment stack and confidence calibration (`B-JDG`, `B-CLS`), and Report C's transmission topology and upstream recovery (`C-TOP`, `C-LND`), the canon hands a fully grounded epistemic foundation to **Volume 2 (Reports D–G)**, which operationalizes pre-narrative emergence detection, comparative coverage-gap analysis, typed graph expansion, and temporal evolution.
+Report C closes **Volume 1 (Foundations of Reality, Signal, and Judgment)**. With [Report A](./a-reality-models-event-ontology-and-public-reality-mapping.md)'s epistemic constitution (`A-ONT`, `A-MIS`), [Report B](./b-signal-evidence-and-confidence-architecture.md)'s judgment stack and confidence calibration (`B-JDG`, `B-CLS`), and Report C's transmission topology and upstream recovery (`C-TOP`, `C-LND`), the canon hands a fully grounded epistemic foundation to **Volume 2 (Reports D–G)**, which operationalizes pre-narrative emergence detection, comparative coverage-gap analysis, typed graph expansion, and temporal evolution.
 
 ---
 

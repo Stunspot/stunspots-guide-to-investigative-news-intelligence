@@ -1,3 +1,57 @@
+---
+type: Reference
+title: "H. Power, Incentives & Strategic Actor Analysis"
+description: "Report H opens Volume 3 (Interpretation and Adversarial Sensemaking) by establishing the strategic-actor and incentive-geometry layer of the Investigative News Intelligence canon."
+tags:
+  - investigative-intelligence
+  - osint
+  - power
+  - incentives
+  - strategic
+  - actor
+  - h-act
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mis
+    resource: "/a-reality-models-event-ontology-and-public-reality-mapping.md"
+    title: "A. Reality Models, Event Ontology & Public-Reality Mapping"
+  - id: canon-b-jdg
+    resource: "/b-signal-evidence-and-confidence-architecture.md"
+    title: "B. Signal, Evidence & Confidence Architecture"
+  - id: canon-c-lnd
+    resource: "/c-information-ecosystems-source-topologies-and-platform-behavior.md"
+    title: "C. Information Ecosystems, Source Topologies & Platform Behavior"
+  - id: canon-d-kil
+    resource: "/d-topic-discovery-weak-signal-detection-and-story-emergence.md"
+    title: "D. Topic Discovery, Weak-Signal Detection & Story Emergence"
+  - id: canon-e-div
+    resource: "/e-narrative-divergence-coverage-gaps-and-missingness-analysis.md"
+    title: "E. Narrative Divergence, Coverage Gaps & Missingness Analysis"
+  - id: canon-f-edg
+    resource: "/f-thread-following-link-expansion-and-investigative-graph-construction.md"
+    title: "F. Thread Following, Link Expansion, and Investigative Graph Construction"
+  - id: canon-g-clk
+    resource: "/g-temporal-dynamics-trend-formation-and-story-evolution.md"
+    title: "G. Temporal Dynamics, Trend Formation, and Story Evolution"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039246"
+    title: "Stunspot's Guide to Investigative News Intelligence (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report H (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Investigative News Intelligence"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "H"
+x-cd-artifact-id: "H-ACT"
+x-cd-volume: "Volume 3. H-J — Interpretation and Adversarial Sensemaking"
+---
 # H. Power, Incentives & Strategic Actor Analysis
 
 ## 1. Abstract
@@ -176,7 +230,7 @@ Evaluate every public threat or pledge across three independent tests: **Capabil
 
 ## 12. Boundary Discipline: What Report H Owns vs. Later Reports
 
-Report H owns **strategic actor modeling, non-unitary principal-agent dynamics, power/dependency mapping, incentive stacks, risk transfer, and alignment-vs.-coordination firewalls** (`H-ACT`, `H-RSK`). It hands directly into **Report I** (which examines deliberate adversarial narrative operations, credibility laundering, and memetic warfare) and **Report J** (which uses incentive geometry and structural constraints as causal-inference engines for unstated truths).
+Report H owns **strategic actor modeling, non-unitary principal-agent dynamics, power/dependency mapping, incentive stacks, risk transfer, and alignment-vs.-coordination firewalls** (`H-ACT`, `H-RSK`). It hands directly into **[Report I](./i-propaganda-narrative-laundering-and-information-operations.md)** (which examines deliberate adversarial narrative operations, credibility laundering, and memetic warfare) and **[Report J](./j-implied-reality-causal-inference-and-unstated-truth-extraction.md)** (which uses incentive geometry and structural constraints as causal-inference engines for unstated truths).
 
 ---
 

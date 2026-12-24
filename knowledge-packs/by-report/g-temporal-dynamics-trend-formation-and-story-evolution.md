@@ -1,3 +1,54 @@
+---
+type: Reference
+title: "G. Temporal Dynamics, Trend Formation, and Story Evolution"
+description: "Report G closes Volume 2 (Discovery and Thread Expansion Domains) by establishing the temporal-significance layer of the Investigative News Intelligence canon."
+tags:
+  - investigative-intelligence
+  - osint
+  - temporal
+  - dynamics
+  - trend
+  - formation
+  - g-clk
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mis
+    resource: "/a-reality-models-event-ontology-and-public-reality-mapping.md"
+    title: "A. Reality Models, Event Ontology & Public-Reality Mapping"
+  - id: canon-b-jdg
+    resource: "/b-signal-evidence-and-confidence-architecture.md"
+    title: "B. Signal, Evidence & Confidence Architecture"
+  - id: canon-c-lnd
+    resource: "/c-information-ecosystems-source-topologies-and-platform-behavior.md"
+    title: "C. Information Ecosystems, Source Topologies & Platform Behavior"
+  - id: canon-d-kil
+    resource: "/d-topic-discovery-weak-signal-detection-and-story-emergence.md"
+    title: "D. Topic Discovery, Weak-Signal Detection & Story Emergence"
+  - id: canon-e-div
+    resource: "/e-narrative-divergence-coverage-gaps-and-missingness-analysis.md"
+    title: "E. Narrative Divergence, Coverage Gaps & Missingness Analysis"
+  - id: canon-f-edg
+    resource: "/f-thread-following-link-expansion-and-investigative-graph-construction.md"
+    title: "F. Thread Following, Link Expansion, and Investigative Graph Construction"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039246"
+    title: "Stunspot's Guide to Investigative News Intelligence (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report G (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Investigative News Intelligence"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "G"
+x-cd-artifact-id: "G-CLK"
+x-cd-volume: "Volume 2. D-G — Discovery and Thread Expansion Domains"
+---
 # G. Temporal Dynamics, Trend Formation, and Story Evolution
 
 ## 1. Abstract
@@ -9,9 +60,9 @@ Report G closes **Volume 2 (Discovery and Thread Expansion Domains)** by establi
 ## 2. Inherited Foundations from Reports A–F
 
 - **From Reports A & B (`A-ONT`, `B-JDG`):** Ground events unfold continuously while public visibility arrives in punctuated bursts; lagging records routinely overwrite early high-salience guesses.
-- **From Report C (`C-TOP`):** Propagation moves through origin, pickup, amplification, stabilization, decay, and archival resurfacing.
+- **From [Report C](./c-information-ecosystems-source-topologies-and-platform-behavior.md) (`C-TOP`):** Propagation moves through origin, pickup, amplification, stabilization, decay, and archival resurfacing.
 - **From Reports D & E (`D-EMR`, `E-GAP`):** Maturation windows test whether emerging leads are tethered to reality; suspicious follow-up failure and retrospective missingness expose unresolved harms after media attention fades.
-- **From Report F (`F-EXP`, `F-EDG`):** Investigative graphs evolve over time, preserving superseded edges and parked branches rather than back-dating hypotheses.
+- **From [Report F](./f-thread-following-link-expansion-and-investigative-graph-construction.md) (`F-EXP`, `F-EDG`):** Investigative graphs evolve over time, preserving superseded edges and parked branches rather than back-dating hypotheses.
 
 ---
 

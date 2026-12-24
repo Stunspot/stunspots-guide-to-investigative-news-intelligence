@@ -17,9 +17,9 @@ Report D opens **Volume 2 (Discovery and Thread Expansion Domains)** by establis
 
 ## 2. Inherited Foundations from Volume 1 (Reports A–C)
 
-- **From Report A (`A-ONT`, `A-MIS`):** Weak signals are low-visibility traces and baseline absences, never settled events; silence must pass capacity and collection checks before indicating concealment.
-- **From Report B (`B-JDG`, `B-CLS`):** Emergence is not confirmation; early clusters stay below standalone confidence ceilings until orthogonal evidence classes converge.
-- **From Report C (`C-TOP`, `C-LND`):** High early discourse volume often reflects dependent plurality or a single upstream origin echoed across aggregators—every early cluster must pass provenance independence testing.
+- **From [Report A](../by-report/a-reality-models-event-ontology-and-public-reality-mapping.md) (`A-ONT`, `A-MIS`):** Weak signals are low-visibility traces and baseline absences, never settled events; silence must pass capacity and collection checks before indicating concealment.
+- **From [Report B](../by-report/b-signal-evidence-and-confidence-architecture.md) (`B-JDG`, `B-CLS`):** Emergence is not confirmation; early clusters stay below standalone confidence ceilings until orthogonal evidence classes converge.
+- **From [Report C](../by-report/c-information-ecosystems-source-topologies-and-platform-behavior.md) (`C-TOP`, `C-LND`):** High early discourse volume often reflects dependent plurality or a single upstream origin echoed across aggregators—every early cluster must pass provenance independence testing.
 
 ---
 
@@ -65,12 +65,12 @@ Emergence detection flips the posture: instead of asking *"what is everyone talk
 
 ## 6. The Emergence Stack and Weak-Signal Typology
 
-The **Emergence Stack** sits above raw ingestion and feeds directly into Report B's Judgment Stack:
+The **Emergence Stack** sits above raw ingestion and feeds directly into [Report B](../by-report/b-signal-evidence-and-confidence-architecture.md)'s Judgment Stack:
 
 1. **Baseline Modeling:** Establish normal operational cadences across target agencies, firms, registries, and media ecologies (expected filings, seasonal volumes, routine communications).
 2. **Fragment Isolation:** Log baseline-deviating traces independently of existing narrative labels.
 3. **Cross-Node Matrixing:** Scan for unusual co-occurrences linking disconnected domains (e.g., local complaints + industrial procurement + technical telemetry).
-4. **Independence Testing:** Run Report C's provenance checks (`C-TOP`, `C-LND`) to separate semi-independent clustering from dependent relay echoes.
+4. **Independence Testing:** Run [Report C](../by-report/c-information-ecosystems-source-topologies-and-platform-behavior.md)'s provenance checks (`C-TOP`, `C-LND`) to separate semi-independent clustering from dependent relay echoes.
 5. **Latent Story Object Formulation:** Articulate the narrowest testable hypothesis explaining the surviving cluster alongside at least one benign rival explanation.
 6. **Maturation & PIR Assignment:** Place the object in an explicit monitoring state with a domain-appropriate Maturation Window and exact missing traces required to confirm or falsify it.
 7. **Terminal Routing (`Candidate Lead` or `Kill Note`):** Escalate only when orthogonal traces arrive; execute `D-KIL` automatically when windows expire or dependency collapses.
@@ -99,7 +99,7 @@ Under **Signal Detection Theory** (Green & Swets, 1966), operating near the dete
 | **2. Monitored Anomaly** | Fragment recurs or exhibits sharp baseline departure (e.g., temporal compression, unusual entity pairing). | Marginal automated sensor watch around origin node. |
 | **3. Weak Cluster** | Multiple fragments align temporally or semantically, *but* within a single platform, subculture, or dependent relay chain. | Capped below lead status; run `C-LND` independence check; barred from escalation. |
 | **4. Structured Cluster** | Semi-independent convergence across at least two **distinct evidence classes** (e.g., local observation + documentary/procurement/physical trace). | Formulate Latent Story Object + benign rival; attach Maturation Window and PIR. |
-| **5. Candidate Lead** | Crosses predefined Escalation Threshold (orthogonality, contradiction pressure, or asymmetric consequence). | Emit `D-EMR`; route to Report F for typed thread expansion and Report K for editorial triage. |
+| **5. Candidate Lead** | Crosses predefined Escalation Threshold (orthogonality, contradiction pressure, or asymmetric consequence). | Emit `D-EMR`; route to [Report F](#f-thread-following-link-expansion-and-investigative-graph-construction) for typed thread expansion and [Report K](../by-report/k-editorial-prioritization-escalation-logic-and-intervention-strategy.md) for editorial triage. |
 
 ### Seven Recurring Emergence Archetypes
 
@@ -214,7 +214,7 @@ Human teams and persistent monitoring agents systematically suffer **sunk-cost e
 
 ## 13. Boundary Discipline: What Report D Owns vs. Later Reports
 
-Report D owns **pre-narrative sensing, anomaly baselines, early clustering, maturation windows, and lead kill logic** (`D-EMR`, `D-KIL`). It hands directly into **Report E** (analyzing *why* coverage diverges or stays missing across different media ecologies) and **Report F** (expanding surviving Candidate Leads into typed, directional investigative graphs).
+Report D owns **pre-narrative sensing, anomaly baselines, early clustering, maturation windows, and lead kill logic** (`D-EMR`, `D-KIL`). It hands directly into **[Report E](#e-narrative-divergence-coverage-gaps--missingness-analysis)** (analyzing *why* coverage diverges or stays missing across different media ecologies) and **[Report F](#f-thread-following-link-expansion-and-investigative-graph-construction)** (expanding surviving Candidate Leads into typed, directional investigative graphs).
 
 ---
 
@@ -268,10 +268,10 @@ Report E establishes the **comparative-rendering and missingness-diagnostic laye
 
 ## 2. Inherited Foundations from Reports A–D
 
-- **From Report A (`A-ONT`, `A-MIS`):** Missing data divides into MCAR technical drops, MAR capacity gaps, and MNAR structural/strategic absences; silence directs investigation without serving as standalone proof.
-- **From Report B (`B-JDG`):** Contradictory accounts are diagnostic artifacts requiring vector analysis across access, incentives, time window, and methodology.
-- **From Report C (`C-TOP`):** Local, trade, national, and partisan ecosystems occupy different topological positions and obey distinct commercial and algorithmic affordances.
-- **From Report D (`D-EMR`):** Unusual silence or steep coverage asymmetry around an active baseline deviation is itself an emergence indicator.
+- **From [Report A](../by-report/a-reality-models-event-ontology-and-public-reality-mapping.md) (`A-ONT`, `A-MIS`):** Missing data divides into MCAR technical drops, MAR capacity gaps, and MNAR structural/strategic absences; silence directs investigation without serving as standalone proof.
+- **From [Report B](../by-report/b-signal-evidence-and-confidence-architecture.md) (`B-JDG`):** Contradictory accounts are diagnostic artifacts requiring vector analysis across access, incentives, time window, and methodology.
+- **From [Report C](../by-report/c-information-ecosystems-source-topologies-and-platform-behavior.md) (`C-TOP`):** Local, trade, national, and partisan ecosystems occupy different topological positions and obey distinct commercial and algorithmic affordances.
+- **From [Report D](#d-topic-discovery-weak-signal-detection--story-emergence) (`D-EMR`):** Unusual silence or steep coverage asymmetry around an active baseline deviation is itself an emergence indicator.
 
 ---
 
@@ -417,14 +417,14 @@ When two ecologies both cover an event yet render incompatible realities, quanti
 
 ## 12. Boundary Discipline: What Report E Owns vs. Later Reports
 
-Report E owns **comparative rendering across ecosystems, expected-vs.-observed visibility baselines, benign-vs.-strategic missingness triage, and follow-up decay tracking** (`E-DIV`, `E-GAP`). It hands directly into **Report F** (which turns an *Absence Entrypoint* or *Trade-vs.-Mainstream Contradiction* into disciplined graph and document-trail pursuit) and **Report G** (which models multi-clock temporal evolution and delayed records-layer legibility).
+Report E owns **comparative rendering across ecosystems, expected-vs.-observed visibility baselines, benign-vs.-strategic missingness triage, and follow-up decay tracking** (`E-DIV`, `E-GAP`). It hands directly into **[Report F](#f-thread-following-link-expansion-and-investigative-graph-construction)** (which turns an *Absence Entrypoint* or *Trade-vs.-Mainstream Contradiction* into disciplined graph and document-trail pursuit) and **[Report G](#g-temporal-dynamics-trend-formation-and-story-evolution)** (which models multi-clock temporal evolution and delayed records-layer legibility).
 
 ---
 
 ## 13. Source Conflict and Debate Map
 
 - **Quantitative Media-Bias Scores vs. Structural Comparative Rendering:** Commercial outlet-rating charts reduce entire publications to single left/right scalar scores, collapsing topic-specific proximity and hiding when a partisan or trade outlet breaks an authentic records-backed story. **INI Integration:** Evaluate *specific rendering behavior on specific events* across framing axes, source proximity, and primary-record fidelity rather than relying on static outlet bias labels.
-- **Public-Right-to-Know Maximalism vs. Ethical Strategic Silence:** Radical transparency advocates argue every verifiable fact should be amplified immediately; disinformation researchers (Donovan & boyd, 2021) show uncritical amplification of extremist stunts or unverified smears serves adversary goals. **INI Integration:** Log all verifiable facts inside internal investigative records while applying Report K's editorial harm-and-value gate before public amplification.
+- **Public-Right-to-Know Maximalism vs. Ethical Strategic Silence:** Radical transparency advocates argue every verifiable fact should be amplified immediately; disinformation researchers (Donovan & boyd, 2021) show uncritical amplification of extremist stunts or unverified smears serves adversary goals. **INI Integration:** Log all verifiable facts inside internal investigative records while applying [Report K](../by-report/k-editorial-prioritization-escalation-logic-and-intervention-strategy.md)'s editorial harm-and-value gate before public amplification.
 
 ---
 
@@ -472,9 +472,9 @@ Report F establishes the **structural-pursuit and investigative-graph layer** of
 
 ## 2. Inherited Foundations from Reports A–E
 
-- **From Report A (`A-ONT`):** Ground entities, informational documents, technical traces, and narrative frames occupy distinct graph layers.
-- **From Report B (`B-JDG`, `B-CLS`):** Every relationship added to a graph carries its own provenance, confidence ceiling, and lifecycle status; hypothesized links never masquerade as documented proof.
-- **From Report C (`C-TOP`, `C-LND`):** Shared multi-tenant hosting/CDNs and syndicated rewrites create false network proximity and must pass false-positive gates.
+- **From [Report A](../by-report/a-reality-models-event-ontology-and-public-reality-mapping.md) (`A-ONT`):** Ground entities, informational documents, technical traces, and narrative frames occupy distinct graph layers.
+- **From [Report B](../by-report/b-signal-evidence-and-confidence-architecture.md) (`B-JDG`, `B-CLS`):** Every relationship added to a graph carries its own provenance, confidence ceiling, and lifecycle status; hypothesized links never masquerade as documented proof.
+- **From [Report C](../by-report/c-information-ecosystems-source-topologies-and-platform-behavior.md) (`C-TOP`, `C-LND`):** Shared multi-tenant hosting/CDNs and syndicated rewrites create false network proximity and must pass false-positive gates.
 - **From Reports D & E (`D-EMR`, `E-DIV`, `E-GAP`):** Pursuit begins from validated Candidate Leads, coverage asymmetries, or high-baseline absences—not random browsing.
 
 ---
@@ -639,7 +639,7 @@ Every graph can expand infinitely via six degrees of separation; an investigatio
 
 ## 12. Boundary Discipline: What Report F Owns vs. Later Reports
 
-Report F owns **structured thread pursuit, public-records expansion, typed directed graph construction, entity-resolution hygiene, and branch stopping logic** (`F-EXP`, `F-EDG`). It hands directly into **Report G**, which animates the investigative graph across time—separating underlying event clocks, trigger events, substrates, narrative pivots, and archival chronolocation.
+Report F owns **structured thread pursuit, public-records expansion, typed directed graph construction, entity-resolution hygiene, and branch stopping logic** (`F-EXP`, `F-EDG`). It hands directly into **[Report G](#g-temporal-dynamics-trend-formation-and-story-evolution)**, which animates the investigative graph across time—separating underlying event clocks, trigger events, substrates, narrative pivots, and archival chronolocation.
 
 ---
 
@@ -695,9 +695,9 @@ Report G closes **Volume 2 (Discovery and Thread Expansion Domains)** by establi
 ## 2. Inherited Foundations from Reports A–F
 
 - **From Reports A & B (`A-ONT`, `B-JDG`):** Ground events unfold continuously while public visibility arrives in punctuated bursts; lagging records routinely overwrite early high-salience guesses.
-- **From Report C (`C-TOP`):** Propagation moves through origin, pickup, amplification, stabilization, decay, and archival resurfacing.
+- **From [Report C](../by-report/c-information-ecosystems-source-topologies-and-platform-behavior.md) (`C-TOP`):** Propagation moves through origin, pickup, amplification, stabilization, decay, and archival resurfacing.
 - **From Reports D & E (`D-EMR`, `E-GAP`):** Maturation windows test whether emerging leads are tethered to reality; suspicious follow-up failure and retrospective missingness expose unresolved harms after media attention fades.
-- **From Report F (`F-EXP`, `F-EDG`):** Investigative graphs evolve over time, preserving superseded edges and parked branches rather than back-dating hypotheses.
+- **From [Report F](#f-thread-following-link-expansion-and-investigative-graph-construction) (`F-EXP`, `F-EDG`):** Investigative graphs evolve over time, preserving superseded edges and parked branches rather than back-dating hypotheses.
 
 ---
 

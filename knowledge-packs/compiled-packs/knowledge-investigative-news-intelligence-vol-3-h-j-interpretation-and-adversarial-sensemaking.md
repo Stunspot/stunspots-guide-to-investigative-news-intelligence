@@ -184,7 +184,7 @@ Evaluate every public threat or pledge across three independent tests: **Capabil
 
 ## 12. Boundary Discipline: What Report H Owns vs. Later Reports
 
-Report H owns **strategic actor modeling, non-unitary principal-agent dynamics, power/dependency mapping, incentive stacks, risk transfer, and alignment-vs.-coordination firewalls** (`H-ACT`, `H-RSK`). It hands directly into **Report I** (which examines deliberate adversarial narrative operations, credibility laundering, and memetic warfare) and **Report J** (which uses incentive geometry and structural constraints as causal-inference engines for unstated truths).
+Report H owns **strategic actor modeling, non-unitary principal-agent dynamics, power/dependency mapping, incentive stacks, risk transfer, and alignment-vs.-coordination firewalls** (`H-ACT`, `H-RSK`). It hands directly into **[Report I](#i-propaganda-narrative-laundering--information-operations)** (which examines deliberate adversarial narrative operations, credibility laundering, and memetic warfare) and **[Report J](#j-implied-reality-causal-inference-and-unstated-truth-extraction)** (which uses incentive geometry and structural constraints as causal-inference engines for unstated truths).
 
 ---
 
@@ -240,7 +240,7 @@ Report I establishes the **adversarial narrative-systems layer** of Volume 3. Co
 ## 2. Inherited Foundations from Reports A–H
 
 - **From Reports A & B (`A-ONT`, `B-JDG`):** Propaganda frequently weaponizes *partial truths* and out-of-context verified traces rather than pure fabrications; apparent volume never equals orthogonal corroboration.
-- **From Report C (`C-TOP`, `C-LND`):** Bridge nodes, cross-platform migration, and infrastructure false-positive gates govern whether apparent plurality is genuine or laundered.
+- **From [Report C](../by-report/c-information-ecosystems-source-topologies-and-platform-behavior.md) (`C-TOP`, `C-LND`):** Bridge nodes, cross-platform migration, and infrastructure false-positive gates govern whether apparent plurality is genuine or laundered.
 - **From Reports G & H (`G-PIV`, `H-ACT`):** Operations exploit temporal ambiguity windows, archival resurfacing, audience segmentation, and the Alignment-vs.-Coordination firewall.
 
 ---
@@ -409,13 +409,13 @@ Over-attributing organic outrage or algorithmically rewarded partisan piling-on 
 
 ## 12. Boundary Discipline: What Report I Owns vs. Later Reports
 
-Report I owns **adversarial narrative systems, operation analysis, credibility laundering, agenda manipulation, memetic insulation, and coordination-vs.-swarm attribution safeguards** (`I-OPS`, `I-CRD`). It hands directly into **Report J**, which closes Volume 3 by formalizing **disciplined abductive inference, Analysis of Competing Hypotheses (ACH), causal directionality, knowledge-state extraction, and second-order falsifiable predictions** from incomplete evidence.
+Report I owns **adversarial narrative systems, operation analysis, credibility laundering, agenda manipulation, memetic insulation, and coordination-vs.-swarm attribution safeguards** (`I-OPS`, `I-CRD`). It hands directly into **[Report J](#j-implied-reality-causal-inference-and-unstated-truth-extraction)**, which closes Volume 3 by formalizing **disciplined abductive inference, Analysis of Competing Hypotheses (ACH), causal directionality, knowledge-state extraction, and second-order falsifiable predictions** from incomplete evidence.
 
 ---
 
 ## 13. Source Conflict and Debate Map
 
-- **Active-Counter-Narrative Exposure vs. Amplification Harm (Streisand / Oxygen Dilemma):** Publicly exposing a covert influence operation informs citizens and deters operators; exposing a tiny, failing campaign with near-zero organic reach hands the adversary free mainstream publicity. **INI Integration:** Pair `I-OPS` with **Nimmo's Breakout Scale** and Report K's monitor-vs.-publish gate—track low-breakout ops silently inside monitoring logs and publish only when authentic reach or real-world harm crosses threshold.
+- **Active-Counter-Narrative Exposure vs. Amplification Harm (Streisand / Oxygen Dilemma):** Publicly exposing a covert influence operation informs citizens and deters operators; exposing a tiny, failing campaign with near-zero organic reach hands the adversary free mainstream publicity. **INI Integration:** Pair `I-OPS` with **Nimmo's Breakout Scale** and [Report K](../by-report/k-editorial-prioritization-escalation-logic-and-intervention-strategy.md)'s monitor-vs.-publish gate—track low-breakout ops silently inside monitoring logs and publish only when authentic reach or real-world harm crosses threshold.
 - **Technical Attribution Forensics vs. Behavioral / Political Attribution:** Technical indicators (domains, payment trails, hosting) are crisp when available but easily rotated; political "who benefits" (`cui bono`) reasoning catches motive alignment but creates rampant false positives. **INI Integration:** Treat `cui bono` strictly as hypothesis generation—never as proof of operational attribution without corroborating technical, documentary, or human intelligence.
 
 ---
@@ -565,7 +565,7 @@ Extrapolating from past verified cases is warranted **only** on Tier-1 structura
 | **6. Foil / Live Rival** | Maintained explicitly inside ACH to prevent confirmation bias and test diagnosticity. | Active benchmark; not advocated as leading conclusion. |
 | **7. Narratively Tempting but Weak** | High dramatic resonance with zero orthogonal trace support (*surface mystery*). | Quarantine as speculation; barred from escalation or publication. |
 
-*(Reminder from Report B: Always express probability via either **U.S. ODNI ICD 203** or **UK Professional Head of Intelligence Assessment [PHIA]** yardsticks—never "Intelligence Analysis"—and report **Analytic Confidence** [`Low`/`Moderate`/`High`] separately.)*
+*(Reminder from [Report B](../by-report/b-signal-evidence-and-confidence-architecture.md): Always express probability via either **U.S. ODNI ICD 203** or **UK Professional Head of Intelligence Assessment [PHIA]** yardsticks—never "Intelligence Analysis"—and report **Analytic Confidence** [`Low`/`Moderate`/`High`] separately.)*
 
 ---
 
@@ -629,7 +629,7 @@ Report J closes **Volume 3 (Interpretation and Adversarial Sensemaking)**. With 
 ## 12. Source Conflict and Debate Map
 
 - **Formal Bayesian Causal Graphs vs. Qualitative ACH Matrices:** Pearl-style Directed Acyclic Graphs (DAGs) and Bayesian networks yield mathematically exact counterfactuals when conditional probabilities are known; real investigative domains rarely have clean priors. **INI Integration:** Use Pearl's causal-direction rules qualitatively to avoid confounded/reversed arrows, and execute **Heuer's ACH (`J-ACH`)** with explicit disconfirming evidence and falsifiable second-order predictions for structured human/AI triage.
-- **Strict Journalism Minimalism vs. Intelligence-Style Hypothesis Testing:** Traditional newsrooms rightly forbid printing unverified inferences as fact; refusing to form structured internal hypotheses leaves investigators reactive and blind to hidden structures. **INI Integration:** Separate **internal investigative inference** (explicitly tagged `R4–R5` driving targeted records collection and FOIA queries) from **publishable findings** (requiring `R1–R3` orthogonal verification and Report K/M legal sign-off).
+- **Strict Journalism Minimalism vs. Intelligence-Style Hypothesis Testing:** Traditional newsrooms rightly forbid printing unverified inferences as fact; refusing to form structured internal hypotheses leaves investigators reactive and blind to hidden structures. **INI Integration:** Separate **internal investigative inference** (explicitly tagged `R4–R5` driving targeted records collection and FOIA queries) from **publishable findings** (requiring `R1–R3` orthogonal verification and [Report K](../by-report/k-editorial-prioritization-escalation-logic-and-intervention-strategy.md)/M legal sign-off).
 
 ---
 

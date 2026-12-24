@@ -190,7 +190,7 @@ Cross-border digital publication exposes newsrooms to the strictest accessible f
 
 ## 12. Boundary Discipline: What Report K Owns vs. Later Reports
 
-Report K owns **attention allocation, expected-value triage, portfolio balance, timing of intervention, kill logic, and pre-publication legal/right-of-reply gating** (`K-TRI`, `K-INT`). It hands directly into **Report L**, which audits the investigative apparatus itself for **hallucinated patterns, circular sourcing, calibration drift, and escalation pathology**—before **Report M** unifies all twelve layers into stateful newsroom and AI/RAG workflows.
+Report K owns **attention allocation, expected-value triage, portfolio balance, timing of intervention, kill logic, and pre-publication legal/right-of-reply gating** (`K-TRI`, `K-INT`). It hands directly into **[Report L](#l-failure-modes-hallucinated-patterns--analytical-breakdown)**, which audits the investigative apparatus itself for **hallucinated patterns, circular sourcing, calibration drift, and escalation pathology**—before **[Report M](#m-analyst-workflows-research-artifacts--publication-systems)** unifies all twelve layers into stateful newsroom and AI/RAG workflows.
 
 ---
 
@@ -414,7 +414,7 @@ Build structural immunity into workflows before errors harden:
 
 ## 12. Boundary Discipline: What Report L Owns vs. Report M
 
-Report L owns **analytical self-defense, failure-cascade diagnosis, anti-recursion provenance auditing, red-teaming, and calibration control** (`L-AUD`, `L-CAL`). It hands straight into **Report M**, which closes Volume 4 and the entire canon by uniting all 24 named artifacts from Reports A–L into one proportional, lightweight, stateful **newsroom and AI/RAG execution architecture**.
+Report L owns **analytical self-defense, failure-cascade diagnosis, anti-recursion provenance auditing, red-teaming, and calibration control** (`L-AUD`, `L-CAL`). It hands straight into **[Report M](#m-analyst-workflows-research-artifacts--publication-systems)**, which closes Volume 4 and the entire canon by uniting all 24 named artifacts from Reports A–L into one proportional, lightweight, stateful **newsroom and AI/RAG execution architecture**.
 
 ---
 
@@ -440,7 +440,7 @@ Report L owns **analytical self-defense, failure-cascade diagnosis, anti-recursi
 
 ## 15. What Report L Gives the Canon
 
-Report L provides the canon's **forensic failure-diagnosis and epistemic self-defense engine** (`L-AUD` + `L-CAL`). It protects investigative teams and AI assistants from becoming persuasive nonsense generators—ensuring that every surviving model passes provenance anti-recursion, falsifiability, and blind calibration before moving into Report M's execution and publication pipeline.
+Report L provides the canon's **forensic failure-diagnosis and epistemic self-defense engine** (`L-AUD` + `L-CAL`). It protects investigative teams and AI assistants from becoming persuasive nonsense generators—ensuring that every surviving model passes provenance anti-recursion, falsifiability, and blind calibration before moving into [Report M](#m-analyst-workflows-research-artifacts--publication-systems)'s execution and publication pipeline.
 
 ---
 
@@ -496,30 +496,30 @@ Report M consolidates all **24 operational artifacts** across Reports A through 
 
 | Canon ID | Artifact Name | Owning Report | Runtime Tier | What It Prevents |
 |---|---|---|---|---|
-| `A-ONT` | **Event-Claim-Trace Record** | Report A | Tier 1 (Custody Hook) | Event/claim collapse, claim laundering, unanchored discourse |
-| `A-MIS` | **Expected-vs.-Observed Visibility Check** | Report A | Tier 2 (Absence Lens) | Conflating non-collection or capacity gaps with cover-ups |
-| `B-JDG` | **Judgment Stack & Admiralty/ICD-203 Assessment Record** | Report B | Tier 1–2 (Core Judgment) | Prestige bias, ceiling violations, likelihood/confidence conflation |
-| `B-CLS` | **Claim Status Lifecycle & Downgrade Log** | Report B | Tier 2 (State Tracker) | Confidence ratcheting and orphaned downstream inferences |
-| `C-TOP` | **Source-Topology & Upstream Recovery Record** | Report C | Tier 1–2 (Provenance Hook) | Treating downstream rewrites as primary reporting; frame overwrite |
-| `C-LND` | **Laundering & False-Plurality Audit** | Report C | Tier 2 (Forensic Lens) | Echo-chamber inflation and shared-CDN/wire false positives |
-| `D-EMR` | **Emergence & Candidate Lead Record** | Report D | Tier 2 (Discovery Lens) | Apophenia, thin-cluster inflation, ungrounded lead escalation |
-| `D-KIL` | **De-Escalation & Kill Note** | Report D | Tier 2 (Pruning Gate) | Sunk-cost escalation drift and amnesia on recycled falsehoods |
-| `E-DIV` | **Comparative Rendering & Narrative Divergence Record** | Report E | Tier 2 (Ecosystem Lens) | Naive bias labels; missed trade-vs.-mainstream contradictions |
-| `E-GAP` | **Missingness & Follow-Up Decay Matrix** | Report E | Tier 2 (Gap Lens) | News-desert conspiracy leaps; missed retrospective corrections |
-| `F-EXP` | **Entrypoint Extraction & Next-Hop Yield Record** | Report F | Tier 2 (Pursuit Lens) | Keyword sprawl, hub chasing, aimless browsing instead of primary filings |
-| `F-EDG` | **Typed Directed Edge & Entity Resolution Record** | Report F | Tier 2 (Graph Integrity) | Untyped red-string boards, association laundering, reckless entity merges |
-| `G-CLK` | **Four-Clock & Trigger-vs.-Substrate Map** | Report G | Tier 2 (Temporal Lens) | Clock conflation, trigger-as-cause collapse, silence-as-resolution |
-| `G-PIV` | **Narrative Pivot, Repetition & Chronolocation Audit** | Report G | Tier 2 (Verification Lens) | Illusory-truth drift, uncaught archival replays, culture-war overwrite |
-| `H-ACT` | **Actor-Position, Dependency & Incentive-Stack Map** | Report H | Tier 2 (Actor Lens) | Pop-psychology motive fantasy, unitary-actor errors, false coordination |
-| `H-RSK` | **Risk-Transfer, Blame-Avoidance & Audience-Segmentation Read** | Report H | Tier 2 (Strategic Lens) | Missing subcontractor liability dumping, procedural delay, PR/10-K splits |
-| `I-OPS` | **Information Operation & Credibility Laundering Profile** | Report I | Tier 2 (Adversarial Lens) | Reactive whack-a-mole debunking, bot-panic impact inflation, C2PA misuse |
-| `I-CRD` | **Coordination vs. Swarm Safeguard Checklist** | Report I | Tier 2 (Attribution Gate) | Over-attributing organic or monetized swarming to covert command |
-| `J-IMP` | **Implied-Reality & Knowledge-State Inference Record** | Report J | Tier 2 (Inference Lens) | Hyper-competence bias, reversed causal arrows, legal scienter overreach |
-| `J-ACH` | **Rival-Explanations (ACH) & Second-Order Implication Matrix** | Report J | Tier 2 (Hypothesis Gate) | Single-model seduction and unfalsifiable Teflon hypotheses |
-| `K-TRI` | **Editorial Triage, EVSI & Portfolio Fit Matrix** | Report K | Tier 2 (Allocation Gate) | Salience capture, moral glamour bias, invisible opportunity cost |
-| `K-INT` | **Monitor-vs.-Publish, Legal-Risk & Intervention Gate** | Report K | Tier 3 (Legal / Release Gate) | Premature source burn, skipped Right-of-Reply, defamation exposure |
-| `L-AUD` | **Analytical Breakdown & Provenance Anti-Recursion Audit** | Report L | Tier 3 (Forensic Audit) | Dependency Spires, Ghost Substrates, circular reporting cascades |
-| `L-CAL` | **Pre-Publication Calibration, Red-Team & Discourse-vs.-Substrate Check** | Report L | Tier 3 (Blind Red-Team) | Escalation pathology, stripped hedges, self-grading blindness, suspicion theater |
+| `A-ONT` | **Event-Claim-Trace Record** | [Report A](../by-report/a-reality-models-event-ontology-and-public-reality-mapping.md) | Tier 1 (Custody Hook) | Event/claim collapse, claim laundering, unanchored discourse |
+| `A-MIS` | **Expected-vs.-Observed Visibility Check** | [Report A](../by-report/a-reality-models-event-ontology-and-public-reality-mapping.md) | Tier 2 (Absence Lens) | Conflating non-collection or capacity gaps with cover-ups |
+| `B-JDG` | **Judgment Stack & Admiralty/ICD-203 Assessment Record** | [Report B](../by-report/b-signal-evidence-and-confidence-architecture.md) | Tier 1–2 (Core Judgment) | Prestige bias, ceiling violations, likelihood/confidence conflation |
+| `B-CLS` | **Claim Status Lifecycle & Downgrade Log** | [Report B](../by-report/b-signal-evidence-and-confidence-architecture.md) | Tier 2 (State Tracker) | Confidence ratcheting and orphaned downstream inferences |
+| `C-TOP` | **Source-Topology & Upstream Recovery Record** | [Report C](../by-report/c-information-ecosystems-source-topologies-and-platform-behavior.md) | Tier 1–2 (Provenance Hook) | Treating downstream rewrites as primary reporting; frame overwrite |
+| `C-LND` | **Laundering & False-Plurality Audit** | [Report C](../by-report/c-information-ecosystems-source-topologies-and-platform-behavior.md) | Tier 2 (Forensic Lens) | Echo-chamber inflation and shared-CDN/wire false positives |
+| `D-EMR` | **Emergence & Candidate Lead Record** | [Report D](../by-report/d-topic-discovery-weak-signal-detection-and-story-emergence.md) | Tier 2 (Discovery Lens) | Apophenia, thin-cluster inflation, ungrounded lead escalation |
+| `D-KIL` | **De-Escalation & Kill Note** | [Report D](../by-report/d-topic-discovery-weak-signal-detection-and-story-emergence.md) | Tier 2 (Pruning Gate) | Sunk-cost escalation drift and amnesia on recycled falsehoods |
+| `E-DIV` | **Comparative Rendering & Narrative Divergence Record** | [Report E](../by-report/e-narrative-divergence-coverage-gaps-and-missingness-analysis.md) | Tier 2 (Ecosystem Lens) | Naive bias labels; missed trade-vs.-mainstream contradictions |
+| `E-GAP` | **Missingness & Follow-Up Decay Matrix** | [Report E](../by-report/e-narrative-divergence-coverage-gaps-and-missingness-analysis.md) | Tier 2 (Gap Lens) | News-desert conspiracy leaps; missed retrospective corrections |
+| `F-EXP` | **Entrypoint Extraction & Next-Hop Yield Record** | [Report F](../by-report/f-thread-following-link-expansion-and-investigative-graph-construction.md) | Tier 2 (Pursuit Lens) | Keyword sprawl, hub chasing, aimless browsing instead of primary filings |
+| `F-EDG` | **Typed Directed Edge & Entity Resolution Record** | [Report F](../by-report/f-thread-following-link-expansion-and-investigative-graph-construction.md) | Tier 2 (Graph Integrity) | Untyped red-string boards, association laundering, reckless entity merges |
+| `G-CLK` | **Four-Clock & Trigger-vs.-Substrate Map** | [Report G](../by-report/g-temporal-dynamics-trend-formation-and-story-evolution.md) | Tier 2 (Temporal Lens) | Clock conflation, trigger-as-cause collapse, silence-as-resolution |
+| `G-PIV` | **Narrative Pivot, Repetition & Chronolocation Audit** | [Report G](../by-report/g-temporal-dynamics-trend-formation-and-story-evolution.md) | Tier 2 (Verification Lens) | Illusory-truth drift, uncaught archival replays, culture-war overwrite |
+| `H-ACT` | **Actor-Position, Dependency & Incentive-Stack Map** | [Report H](../by-report/h-power-incentives-and-strategic-actor-analysis.md) | Tier 2 (Actor Lens) | Pop-psychology motive fantasy, unitary-actor errors, false coordination |
+| `H-RSK` | **Risk-Transfer, Blame-Avoidance & Audience-Segmentation Read** | [Report H](../by-report/h-power-incentives-and-strategic-actor-analysis.md) | Tier 2 (Strategic Lens) | Missing subcontractor liability dumping, procedural delay, PR/10-K splits |
+| `I-OPS` | **Information Operation & Credibility Laundering Profile** | [Report I](../by-report/i-propaganda-narrative-laundering-and-information-operations.md) | Tier 2 (Adversarial Lens) | Reactive whack-a-mole debunking, bot-panic impact inflation, C2PA misuse |
+| `I-CRD` | **Coordination vs. Swarm Safeguard Checklist** | [Report I](../by-report/i-propaganda-narrative-laundering-and-information-operations.md) | Tier 2 (Attribution Gate) | Over-attributing organic or monetized swarming to covert command |
+| `J-IMP` | **Implied-Reality & Knowledge-State Inference Record** | [Report J](../by-report/j-implied-reality-causal-inference-and-unstated-truth-extraction.md) | Tier 2 (Inference Lens) | Hyper-competence bias, reversed causal arrows, legal scienter overreach |
+| `J-ACH` | **Rival-Explanations (ACH) & Second-Order Implication Matrix** | [Report J](../by-report/j-implied-reality-causal-inference-and-unstated-truth-extraction.md) | Tier 2 (Hypothesis Gate) | Single-model seduction and unfalsifiable Teflon hypotheses |
+| `K-TRI` | **Editorial Triage, EVSI & Portfolio Fit Matrix** | [Report K](#k-editorial-prioritization-escalation-logic--intervention-strategy) | Tier 2 (Allocation Gate) | Salience capture, moral glamour bias, invisible opportunity cost |
+| `K-INT` | **Monitor-vs.-Publish, Legal-Risk & Intervention Gate** | [Report K](#k-editorial-prioritization-escalation-logic--intervention-strategy) | Tier 3 (Legal / Release Gate) | Premature source burn, skipped Right-of-Reply, defamation exposure |
+| `L-AUD` | **Analytical Breakdown & Provenance Anti-Recursion Audit** | [Report L](#l-failure-modes-hallucinated-patterns--analytical-breakdown) | Tier 3 (Forensic Audit) | Dependency Spires, Ghost Substrates, circular reporting cascades |
+| `L-CAL` | **Pre-Publication Calibration, Red-Team & Discourse-vs.-Substrate Check** | [Report L](#l-failure-modes-hallucinated-patterns--analytical-breakdown) | Tier 3 (Blind Red-Team) | Escalation pathology, stripped hedges, self-grading blindness, suspicion theater |
 
 **Anti-Bureaucracy Rule:** Never execute all 24 records on a single query. Keep Tier 1 headers tiny and activate **only the 1–3 Tier 2 lenses** directly triggered by observed evidence—escalating to Tier 3 gates only when editorial commitment, adverse naming, or publication consequence earns them.
 

@@ -1,3 +1,36 @@
+---
+type: Reference
+title: "A. Reality Models, Event Ontology & Public-Reality Mapping"
+description: "This report establishes the constitutional ontology for Stunspot's Guide to Investigative News Intelligence (INI)."
+tags:
+  - investigative-intelligence
+  - osint
+  - reality
+  - event
+  - ontology
+  - public-reality
+  - a-mis
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039246"
+    title: "Stunspot's Guide to Investigative News Intelligence (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report A (12 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Investigative News Intelligence"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "A"
+x-cd-artifact-id: "A-MIS"
+x-cd-volume: "Volume 1. A-C — Foundations of Reality, Signal, and Judgment"
+---
 # A. Reality Models, Event Ontology & Public-Reality Mapping
 
 ## 1. Abstract
@@ -153,7 +186,7 @@ Graph edges remain strictly typed (`caused_state_change`, `claimed_by`, `corrobo
 
 ### Separating Epistemic Rung, Likelihood, and Analytic Confidence
 
-A chronic failure in naive intelligence prompts is conflating **what kind of statement something is** (epistemic rung), **how probable it is** (likelihood), and **how solid the supporting evidence is** (analytic confidence). Following U.S. ODNI **ICD 203** (*Analytic Standards*) and UK **PHIA** (*Professional Head of Intelligence Assessment*) tradecraft, Report A locks epistemic rungs separately from probability and confidence (deepened in Report B):
+A chronic failure in naive intelligence prompts is conflating **what kind of statement something is** (epistemic rung), **how probable it is** (likelihood), and **how solid the supporting evidence is** (analytic confidence). Following U.S. ODNI **ICD 203** (*Analytic Standards*) and UK **PHIA** (*Professional Head of Intelligence Assessment*) tradecraft, Report A locks epistemic rungs separately from probability and confidence (deepened in [Report B](./b-signal-evidence-and-confidence-architecture.md)):
 
 | Epistemic Rung | Definition | Operational Rule | Likelihood / Confidence Treatment |
 |---|---|---|---|
@@ -248,12 +281,12 @@ Attach to any ingested item or high-stakes investigative summary:
 
 | Concept | Report A Treatment | Deepened In |
 |---|---|---|
-| Signal, Evidence Ceilings, Orthogonality & WEP/Confidence | Ontological definitions & 5-rung split | **Report B** (Signal, Evidence & Confidence Architecture) |
-| Platform Mediation, Laundering & Upstream Recovery | 7-layer projection funnel | **Report C** (Information Ecosystems & Source Topologies) |
-| Weak Signals, Baselines & Emergence | Trace & signal definitions | **Report D** (Topic Discovery & Story Emergence) |
-| Comparative Coverage Gaps & Divergence | Missingness typology preview | **Report E** (Narrative Divergence & Missingness Analysis) |
-| Typed Investigative Graphs & Entity Resolution | 4-layer graph overview | **Report F** (Thread Following & Graph Construction) |
-| Runtime Schema Custody & Publication Workflows | Inheritance rules | **Report M** (Analyst Workflows & Publication Systems) |
+| Signal, Evidence Ceilings, Orthogonality & WEP/Confidence | Ontological definitions & 5-rung split | **[Report B](./b-signal-evidence-and-confidence-architecture.md)** (Signal, Evidence & Confidence Architecture) |
+| Platform Mediation, Laundering & Upstream Recovery | 7-layer projection funnel | **[Report C](./c-information-ecosystems-source-topologies-and-platform-behavior.md)** (Information Ecosystems & Source Topologies) |
+| Weak Signals, Baselines & Emergence | Trace & signal definitions | **[Report D](./d-topic-discovery-weak-signal-detection-and-story-emergence.md)** (Topic Discovery & Story Emergence) |
+| Comparative Coverage Gaps & Divergence | Missingness typology preview | **[Report E](./e-narrative-divergence-coverage-gaps-and-missingness-analysis.md)** (Narrative Divergence & Missingness Analysis) |
+| Typed Investigative Graphs & Entity Resolution | 4-layer graph overview | **[Report F](./f-thread-following-link-expansion-and-investigative-graph-construction.md)** (Thread Following & Graph Construction) |
+| Runtime Schema Custody & Publication Workflows | Inheritance rules | **[Report M](./m-analyst-workflows-research-artifacts-and-publication-systems.md)** (Analyst Workflows & Publication Systems) |
 
 **Downstream Inheritance Contract:** Reports B–M inherit Report A's definitions of *Event*, *Claim*, *Evidence*, *Trace*, *Signal*, *Silence*, and *Reality Projection* without redefining them. No downstream module may treat viral discourse as an "event" or use platform engagement metrics as proxies for material importance.
 
