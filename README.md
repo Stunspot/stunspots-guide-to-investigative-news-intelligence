@@ -6,7 +6,8 @@
 
 **A model-facing canon for investigative news intelligence, evidence reasoning, public-reality mapping, and AI/RAG use.**
 
-![Status](https://img.shields.io/badge/status-v1.1_release-darkgreen)
+![Status](https://img.shields.io/badge/status-v1.2_release-darkgreen)
+![OKF](https://img.shields.io/badge/OKF-v0.3_conformant-teal)
 ![Source reports](https://img.shields.io/badge/source_reports-13-blue)
 ![Compiled packs](https://img.shields.io/badge/compiled_packs-4-blueviolet)
 ![Omnibus](https://img.shields.io/badge/omnibus-1-informational)
@@ -54,7 +55,7 @@ Browse the full library:
 Choose the download path that fits how you work:
 
 - **No Git required (full bundle):** Download the [Latest Release archive](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/releases/latest) and extract the `knowledge-packs/` folder.
-- **Individual Markdown packs:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) on GitHub and download only the volume `.md` files you need (`70–93 KB` each).
+- **Individual Markdown packs:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) on GitHub and download only the volume `.md` files you need (`71–95 KB` each).
 - **Git clone:** Run `git clone https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence.git` for local search, citation, or custom RAG indexing.
 
 ### 2. Choose the Upload Tier
@@ -63,9 +64,9 @@ The canonical source reports live in [`knowledge-packs/by-report/`](./knowledge-
 
 | Format | Files | Verified Size | Location | Best Use |
 |---|---:|---|---|---|
-| **Compiled packs (Recommended default)** | 4 | 331 KB total (`70–93 KB` each) | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | Default for ChatGPT Projects, Claude Projects, NotebookLM, and multi-file RAG workspaces; preserves all four volumes cleanly. |
-| **Source reports (Canonical)** | 13 | 329 KB total (`21–36 KB` each) | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Canonical A–M source units; best for granular RAG chunking, selective single-topic uploads, citation, and editing. |
-| **Omnibus** | 1 | 331 KB | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | One-file import, local archive, whole-canon grep, or long-context sessions that handle a single `331 KB` file cleanly. |
+| **Compiled packs (Recommended default)** | 4 | 336 KB total (`71–95 KB` each) | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | Default for ChatGPT Projects, Claude Projects, NotebookLM, and multi-file RAG workspaces; preserves all four volumes cleanly. |
+| **Source reports (Canonical)** | 13 | 361 KB total (`23–38 KB` each) | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Canonical A–M source units; best for granular RAG chunking, selective single-topic uploads, citation, and editing. |
+| **Omnibus** | 1 | 336 KB | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | One-file import, local archive, whole-canon grep, or long-context sessions that handle a single `336 KB` file cleanly. |
 
 Check your platform's file-size, privacy, and retention rules before uploading. Never place confidential source identities or privileged legal files into uncompartmented cloud AI tools.
 
@@ -88,7 +89,7 @@ Ask this realistic newsroom prompt immediately after loading the corpus:
 
 ### 5. Quick Recovery
 
-- **Upload rejected or truncated:** Step down from `Omnibus` (`331 KB`, 1 file) → `Compiled Packs` (`70–93 KB` each, 4 files) → `Individual Source Reports` (`21–36 KB` each) for only the volume or report you need.
+- **Upload rejected or truncated:** Step down from `Omnibus` (`336 KB`, 1 file) → `Compiled Packs` (`71–95 KB` each, 4 files) → `Individual Source Reports` (`23–38 KB` each) for only the volume or report you need.
 - **Model ignores the canon or falls back to generic advice:** Narrow the uploaded set to 1–3 relevant reports and name the specific report or Canon IDs in your prompt (for example, Report C `C-TOP`/`C-LND` for provenance laundering or Report J `J-ACH` for rival hypotheses).
 - **Output feels overly bureaucratic or dumps templates on a simple question:** Instruct the model to enforce Report M's Anti-Bureaucracy Rule—keep Tier 1 hooks terse and activate only the 1–3 Tier 2 or Tier 3 lenses triggered by real evidence.
 
@@ -98,9 +99,9 @@ Ask this realistic newsroom prompt immediately after loading the corpus:
 
 This release contains:
 
-- **13 source reports** (`A–M`, `329 KB` total) in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
-- **4 compiled packs** (`Vol. 1–4`, `331 KB` total) in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
-- **1 omnibus file** (`331 KB`) in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
+- **13 source reports** (`A–M`, `361 KB` total) in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
+- **4 compiled packs** (`Vol. 1–4`, `336 KB` total) in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
+- **1 omnibus file** (`336 KB`) in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
 
 The source-report directory contains all 13 canonical **A–M** reports. The 4 compiled packs and 1 omnibus bundle are deterministically compiled directly from the 13 canonical source reports without drift. If a derived pack and a source report ever disagree, the source report in `knowledge-packs/by-report/` is authoritative.
 
@@ -203,7 +204,7 @@ It is not optimized as a beginner news-writing guide or a consumer-facing journa
 
 This canon was constructed through AI-assisted research and synthesis using GPT and Gemini Deep Research, followed by a `v1.1` reconciliation, citation-cleaning, and unification pass. That method enables broad structured synthesis; it does not make every statement, statute reference, or case detail independently verified, current in every jurisdiction, or universally applicable.
 
-The `v1.1` release status establishes structural and packaging completeness—all 13 canonical **A–M** reports are present, unified through Report M's 24-artifact routing matrix (`A-ONT` through `L-CAL`), and deterministically compiled into the 4 volume packs and 1 omnibus without drift. It does **not** claim independently audited factual accuracy on every passage, benchmarked model improvement, comparative retrieval lift, or editorial publication readiness.
+The `v1.2` release status establishes structural and packaging completeness—all 13 canonical **A–M** reports are present, unified through Report M's 24-artifact routing matrix (`A-ONT` through `L-CAL`), and deterministically compiled into the 4 volume packs and 1 omnibus without drift. It does **not** claim independently audited factual accuracy on every passage, benchmarked model improvement, comparative retrieval lift, or editorial publication readiness.
 
 **Reality wins:** treat the Guide as a reasoning doctrine, never as a live news database or proof of any real-world fact. For consequential decisions, verify applicable claims against current primary documents, public records, and direct observations. Whenever verified reality contradicts the canon, reality wins and the canon should be corrected.
 
@@ -215,10 +216,14 @@ If you spot a factual error, stale legal or regulatory reference, broken link, o
 
 ## Release Metadata, Citation, License, and Support
 
-- **Version:** `1.1` (released `2026-12-22`; initial `v1.0` release: `2026-06-28`)
+- **Version:** `1.2` (released `2026-12-24`; v1.1 reconciliation `2026-12-22`; initial `v1.0` release: `2026-06-28`)
 - **Author:** Sam “stunspot” Walker / [Collaborative Dynamics](https://www.collaborative-dynamics.com/)
 - **Archive DOI:** [10.5281/zenodo.21039246](https://doi.org/10.5281/zenodo.21039246)
 - **Surfaces:** [GitHub Repository](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence) · [GitHub Pages Site](https://stunspot.github.io/stunspots-guide-to-investigative-news-intelligence/) · [Latest Release](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/releases/latest)
 - **Citation:** Cite this repository using [`CITATION.cff`](./CITATION.cff). For reproducible citations, record the commit SHA or release tag, DOI, and access date.
 - **License:** Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE.md). Commercial use is allowed with attribution; do not imply endorsement by Sam “stunspot” Walker or Collaborative Dynamics.
 - **Support & Governance:** See [Support](./SUPPORT.md), [Contributing](./CONTRIBUTING.md), and [Security](./SECURITY.md) for corrections, contributions, and sensitive-issue handling.
+
+## OKF v0.3 Agent Bundle
+
+`knowledge-packs/by-report/` is a self-contained **Open Knowledge Format (OKF) v0.3** knowledge bundle (`index.md`, `log.md`, and canonical source reports tagged `Reference` and `Playbook`). Compiled packs and the omnibus remain outside the bundle root and are deterministically generated via `scripts/build_and_verify.py`.

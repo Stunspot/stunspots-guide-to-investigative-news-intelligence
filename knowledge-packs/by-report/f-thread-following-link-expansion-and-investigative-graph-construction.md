@@ -1,3 +1,51 @@
+---
+type: Reference
+title: "F. Thread Following, Link Expansion, and Investigative Graph Construction"
+description: "Report F establishes the structural-pursuit and investigative-graph layer of Volume 2."
+tags:
+  - investigative-intelligence
+  - osint
+  - thread
+  - following
+  - link
+  - expansion
+  - f-edg
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mis
+    resource: "/a-reality-models-event-ontology-and-public-reality-mapping.md"
+    title: "A. Reality Models, Event Ontology & Public-Reality Mapping"
+  - id: canon-b-jdg
+    resource: "/b-signal-evidence-and-confidence-architecture.md"
+    title: "B. Signal, Evidence & Confidence Architecture"
+  - id: canon-c-lnd
+    resource: "/c-information-ecosystems-source-topologies-and-platform-behavior.md"
+    title: "C. Information Ecosystems, Source Topologies & Platform Behavior"
+  - id: canon-d-kil
+    resource: "/d-topic-discovery-weak-signal-detection-and-story-emergence.md"
+    title: "D. Topic Discovery, Weak-Signal Detection & Story Emergence"
+  - id: canon-e-div
+    resource: "/e-narrative-divergence-coverage-gaps-and-missingness-analysis.md"
+    title: "E. Narrative Divergence, Coverage Gaps & Missingness Analysis"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039246"
+    title: "Stunspot's Guide to Investigative News Intelligence (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report F (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Investigative News Intelligence"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "F"
+x-cd-artifact-id: "F-EDG"
+x-cd-volume: "Volume 2. D-G — Discovery and Thread Expansion Domains"
+---
 # F. Thread Following, Link Expansion, and Investigative Graph Construction
 
 ## 1. Abstract
@@ -8,9 +56,9 @@ Report F establishes the **structural-pursuit and investigative-graph layer** of
 
 ## 2. Inherited Foundations from Reports A–E
 
-- **From Report A (`A-ONT`):** Ground entities, informational documents, technical traces, and narrative frames occupy distinct graph layers.
-- **From Report B (`B-JDG`, `B-CLS`):** Every relationship added to a graph carries its own provenance, confidence ceiling, and lifecycle status; hypothesized links never masquerade as documented proof.
-- **From Report C (`C-TOP`, `C-LND`):** Shared multi-tenant hosting/CDNs and syndicated rewrites create false network proximity and must pass false-positive gates.
+- **From [Report A](./a-reality-models-event-ontology-and-public-reality-mapping.md) (`A-ONT`):** Ground entities, informational documents, technical traces, and narrative frames occupy distinct graph layers.
+- **From [Report B](./b-signal-evidence-and-confidence-architecture.md) (`B-JDG`, `B-CLS`):** Every relationship added to a graph carries its own provenance, confidence ceiling, and lifecycle status; hypothesized links never masquerade as documented proof.
+- **From [Report C](./c-information-ecosystems-source-topologies-and-platform-behavior.md) (`C-TOP`, `C-LND`):** Shared multi-tenant hosting/CDNs and syndicated rewrites create false network proximity and must pass false-positive gates.
 - **From Reports D & E (`D-EMR`, `E-DIV`, `E-GAP`):** Pursuit begins from validated Candidate Leads, coverage asymmetries, or high-baseline absences—not random browsing.
 
 ---
@@ -175,7 +223,7 @@ Every graph can expand infinitely via six degrees of separation; an investigatio
 
 ## 12. Boundary Discipline: What Report F Owns vs. Later Reports
 
-Report F owns **structured thread pursuit, public-records expansion, typed directed graph construction, entity-resolution hygiene, and branch stopping logic** (`F-EXP`, `F-EDG`). It hands directly into **Report G**, which animates the investigative graph across time—separating underlying event clocks, trigger events, substrates, narrative pivots, and archival chronolocation.
+Report F owns **structured thread pursuit, public-records expansion, typed directed graph construction, entity-resolution hygiene, and branch stopping logic** (`F-EXP`, `F-EDG`). It hands directly into **[Report G](./g-temporal-dynamics-trend-formation-and-story-evolution.md)**, which animates the investigative graph across time—separating underlying event clocks, trigger events, substrates, narrative pivots, and archival chronolocation.
 
 ---
 

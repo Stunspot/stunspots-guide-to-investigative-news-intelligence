@@ -17,13 +17,13 @@ For most AI/RAG systems, start with the **compiled packs** in [`knowledge-packs/
 
 | Format | Files | Verified Size | Best For | Link |
 |---|---:|---|---|---|
-| **Compiled packs (Default)** | 4 | 331 KB total (`70–93 KB` each) | Recommended default for most AI projects and RAG systems. | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/tree/main/knowledge-packs/compiled-packs) |
-| **Source reports (Canonical)** | 13 | 329 KB total (`21–36 KB` each) | Precise retrieval, selective upload, source-report citation, targeted editing. | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/tree/main/knowledge-packs/by-report) |
-| **Omnibus** | 1 | 331 KB | One-file import, local archive, whole-canon search, strong long-context/RAG systems. | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/tree/main/knowledge-packs/omnibus) |
+| **Compiled packs (Default)** | 4 | 336 KB total (`71–95 KB` each) | Recommended default for most AI projects and RAG systems. | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/tree/main/knowledge-packs/compiled-packs) |
+| **Source reports (Canonical)** | 13 | 361 KB total (`23–38 KB` each) | Precise retrieval, selective upload, source-report citation, targeted editing. | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/tree/main/knowledge-packs/by-report) |
+| **Omnibus** | 1 | 336 KB | One-file import, local archive, whole-canon search, strong long-context/RAG systems. | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/tree/main/knowledge-packs/omnibus) |
 
 ## A Reliable Use Loop
 
-1. **Choose the smallest useful unit.** Start with the 1–4 relevant compiled packs (`70–93 KB` each) or specific A–M source reports (`21–36 KB` each) rather than loading everything blindly. Load one packaging tier only; do not index both compiled packs and individual source reports together without deduplication.
+1. **Choose the smallest useful unit.** Start with the 1–4 relevant compiled packs (`71–95 KB` each) or specific A–M source reports (`23–38 KB` each) rather than loading everything blindly. Load one packaging tier only; do not index both compiled packs and individual source reports together without deduplication.
 2. **Check platform limits and OPSEC boundaries.** Verify your tool's current file-size, file-count, retention, and privacy settings before upload. The Guide itself is public, but your investigative notes, confidential source identities, and privileged attorney-client queries are not—never load confidential source identities into uncompartmented cloud AI tools.
 3. **Upload and confirm complete ingestion.** Confirm the platform accepted every uploaded file without silent truncation or indexing failure.
 4. **Frame the task with a starter instruction.** Tell the model to treat the canon as a reasoning doctrine (not a live news database) and to apply Report M's selective three-tier routing matrix (`A-ONT` through `L-CAL`) rather than dumping templates on routine lookups.
@@ -32,7 +32,7 @@ For most AI/RAG systems, start with the **compiled packs** in [`knowledge-packs/
 
 ## Troubleshooting and Recovery
 
-- **Upload rejected, timed out, or silently truncated:** Step down cleanly from **Omnibus** (`331 KB`, 1 file) → **Compiled Packs** (`70–93 KB` each, 4 files) → **Individual Source Reports** (`21–36 KB` each) for only the volume or report the task requires.
+- **Upload rejected, timed out, or silently truncated:** Step down cleanly from **Omnibus** (`336 KB`, 1 file) → **Compiled Packs** (`71–95 KB` each, 4 files) → **Individual Source Reports** (`23–38 KB` each) for only the volume or report the task requires.
 - **Model ignores the canon or gives generic summaries:** Narrow the loaded files to 1–3 reports covering the active problem and explicitly name the target report or Canon IDs in your prompt (for example, `Report C / C-LND` for laundering checks or `Report J / J-ACH` for rival hypotheses).
 - **Output becomes overly bureaucratic or dumps 24 templates on a simple question:** Instruct the model to apply Report M's Anti-Bureaucracy Rule—keep Tier 1 custody hooks (`A-ONT`, `B-JDG`, `C-TOP`) minimal and activate only the 1–3 Tier 2 or Tier 3 lenses directly triggered by evidence.
 - **Conflict between a pack and a source report:** Files in `knowledge-packs/by-report/` are the canonical source authority; if a compiled pack or omnibus ever differs, trust the source report and [open a repository issue](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/issues/new/choose).
@@ -53,11 +53,11 @@ Use Stunspot's Guide to Investigative News Intelligence as a reasoning doctrine 
 
 Use the source reports or compiled packs depending on your retrieval strategy.
 
-Choose **source reports** when you want report-level provenance and narrower chunks (`21–36 KB` each). This is best for systems that cite specific retrieved passages or route questions to particular conceptual modules (`A-ONT` through `L-CAL`).
+Choose **source reports** when you want report-level provenance and narrower chunks (`23–38 KB` each). This is best for systems that cite specific retrieved passages or route questions to particular conceptual modules (`A-ONT` through `L-CAL`).
 
-Choose **compiled packs** when you want fewer files (`4` files, `70–93 KB` each) and strong continuity across related reports. This is usually the best default for project knowledge systems, NotebookLM-style workflows, and multi-file RAG tools with moderate file-count limits.
+Choose **compiled packs** when you want fewer files (`4` files, `71–95 KB` each) and strong continuity across related reports. This is usually the best default for project knowledge systems, NotebookLM-style workflows, and multi-file RAG tools with moderate file-count limits.
 
-Choose the **omnibus** (`1` file, `331 KB`) only when your stack handles large single-file corpora well. It is useful for archival search, whole-canon embeddings, local grep-style lookup, or long-context model sessions where preserving the entire sequence matters more than file granularity.
+Choose the **omnibus** (`1` file, `336 KB`) only when your stack handles large single-file corpora well. It is useful for archival search, whole-canon embeddings, local grep-style lookup, or long-context model sessions where preserving the entire sequence matters more than file granularity.
 
 Suggested chunking policy for RAG systems:
 

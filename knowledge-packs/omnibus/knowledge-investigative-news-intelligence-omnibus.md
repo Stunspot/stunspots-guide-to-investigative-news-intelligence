@@ -184,7 +184,7 @@ Graph edges remain strictly typed (`caused_state_change`, `claimed_by`, `corrobo
 
 ### Separating Epistemic Rung, Likelihood, and Analytic Confidence
 
-A chronic failure in naive intelligence prompts is conflating **what kind of statement something is** (epistemic rung), **how probable it is** (likelihood), and **how solid the supporting evidence is** (analytic confidence). Following U.S. ODNI **ICD 203** (*Analytic Standards*) and UK **PHIA** (*Professional Head of Intelligence Assessment*) tradecraft, Report A locks epistemic rungs separately from probability and confidence (deepened in Report B):
+A chronic failure in naive intelligence prompts is conflating **what kind of statement something is** (epistemic rung), **how probable it is** (likelihood), and **how solid the supporting evidence is** (analytic confidence). Following U.S. ODNI **ICD 203** (*Analytic Standards*) and UK **PHIA** (*Professional Head of Intelligence Assessment*) tradecraft, Report A locks epistemic rungs separately from probability and confidence (deepened in [Report B](#b-signal-evidence--confidence-architecture)):
 
 | Epistemic Rung | Definition | Operational Rule | Likelihood / Confidence Treatment |
 |---|---|---|---|
@@ -279,12 +279,12 @@ Attach to any ingested item or high-stakes investigative summary:
 
 | Concept | Report A Treatment | Deepened In |
 |---|---|---|
-| Signal, Evidence Ceilings, Orthogonality & WEP/Confidence | Ontological definitions & 5-rung split | **Report B** (Signal, Evidence & Confidence Architecture) |
-| Platform Mediation, Laundering & Upstream Recovery | 7-layer projection funnel | **Report C** (Information Ecosystems & Source Topologies) |
-| Weak Signals, Baselines & Emergence | Trace & signal definitions | **Report D** (Topic Discovery & Story Emergence) |
-| Comparative Coverage Gaps & Divergence | Missingness typology preview | **Report E** (Narrative Divergence & Missingness Analysis) |
-| Typed Investigative Graphs & Entity Resolution | 4-layer graph overview | **Report F** (Thread Following & Graph Construction) |
-| Runtime Schema Custody & Publication Workflows | Inheritance rules | **Report M** (Analyst Workflows & Publication Systems) |
+| Signal, Evidence Ceilings, Orthogonality & WEP/Confidence | Ontological definitions & 5-rung split | **[Report B](#b-signal-evidence--confidence-architecture)** (Signal, Evidence & Confidence Architecture) |
+| Platform Mediation, Laundering & Upstream Recovery | 7-layer projection funnel | **[Report C](#c-information-ecosystems-source-topologies--platform-behavior)** (Information Ecosystems & Source Topologies) |
+| Weak Signals, Baselines & Emergence | Trace & signal definitions | **[Report D](#d-topic-discovery-weak-signal-detection--story-emergence)** (Topic Discovery & Story Emergence) |
+| Comparative Coverage Gaps & Divergence | Missingness typology preview | **[Report E](#e-narrative-divergence-coverage-gaps--missingness-analysis)** (Narrative Divergence & Missingness Analysis) |
+| Typed Investigative Graphs & Entity Resolution | 4-layer graph overview | **[Report F](#f-thread-following-link-expansion-and-investigative-graph-construction)** (Thread Following & Graph Construction) |
+| Runtime Schema Custody & Publication Workflows | Inheritance rules | **[Report M](#m-analyst-workflows-research-artifacts--publication-systems)** (Analyst Workflows & Publication Systems) |
 
 **Downstream Inheritance Contract:** Reports B–M inherit Report A's definitions of *Event*, *Claim*, *Evidence*, *Trace*, *Signal*, *Silence*, and *Reality Projection* without redefining them. No downstream module may treat viral discourse as an "event" or use platform engagement metrics as proxies for material importance.
 
@@ -337,7 +337,7 @@ Report A provides the **Epistemic Constitution** of the Investigative News Intel
 
 ## 1. Abstract
 
-Report B builds the **epistemic judgment engine** atop Report A's reality ontology. Where Report A separated ground reality from public projection, Report B defines how an investigative system evaluates incoming traces, weighs domain-specific evidence ceilings, verifies independent corroboration, resists circular reporting and prestige bias, tracks claims across their lifecycle, and communicates bounded uncertainty. Anchoring judgment in the **Admiralty 6×6 Source/Information Scale**, **U.S. ODNI ICD 203 Analytic Standards**, **UK PHIA Probability Yardstick**, and **Bayesian likelihood-ratio reasoning**, Report B equips assistants to decide what earns belief, what demands suspension of judgment, and what single missing piece of evidence should be collected next.
+Report B builds the **epistemic judgment engine** atop [Report A](#a-reality-models-event-ontology--public-reality-mapping)'s reality ontology. Where [Report A](#a-reality-models-event-ontology--public-reality-mapping) separated ground reality from public projection, Report B defines how an investigative system evaluates incoming traces, weighs domain-specific evidence ceilings, verifies independent corroboration, resists circular reporting and prestige bias, tracks claims across their lifecycle, and communicates bounded uncertainty. Anchoring judgment in the **Admiralty 6×6 Source/Information Scale**, **U.S. ODNI ICD 203 Analytic Standards**, **UK PHIA Probability Yardstick**, and **Bayesian likelihood-ratio reasoning**, Report B equips assistants to decide what earns belief, what demands suspension of judgment, and what single missing piece of evidence should be collected next.
 
 ---
 
@@ -588,7 +588,7 @@ Standardized state-transition record for auditable belief revision:
 
 ## 16. Boundary Discipline: What Report B Owns vs. Later Reports
 
-Report B owns **individual and multi-trace evidentiary judgment** (diagnosticity, standalone ceilings, orthogonality, Admiralty/ICD-203/PHIA calibration, and claim lifecycle updates). It hands directly into **Report C**, which maps the **macroscopic transmission network** through which claims travel, mutate, and get laundered—explaining *why* provenance trees collapse into single upstream origins across platforms and media tiers.
+Report B owns **individual and multi-trace evidentiary judgment** (diagnosticity, standalone ceilings, orthogonality, Admiralty/ICD-203/PHIA calibration, and claim lifecycle updates). It hands directly into **[Report C](#c-information-ecosystems-source-topologies--platform-behavior)**, which maps the **macroscopic transmission network** through which claims travel, mutate, and get laundered—explaining *why* provenance trees collapse into single upstream origins across platforms and media tiers.
 
 ---
 
@@ -644,8 +644,8 @@ Report C closes **Volume 1 (Foundations of Reality, Signal, and Judgment)** by e
 
 ## 2. Inherited Foundations from Reports A–B
 
-- **From Report A (`A-ONT`, `A-MIS`):** Public reality is a filtered projection; visibility is a structured output distinct from material significance.
-- **From Report B (`B-JDG`, `B-CLS`):** Corroboration requires source, incentive, and methodological independence; repetition across downstream outlets equals zero new confirmation if all outlets trace to a single upstream origin.
+- **From [Report A](#a-reality-models-event-ontology--public-reality-mapping) (`A-ONT`, `A-MIS`):** Public reality is a filtered projection; visibility is a structured output distinct from material significance.
+- **From [Report B](#b-signal-evidence--confidence-architecture) (`B-JDG`, `B-CLS`):** Corroboration requires source, incentive, and methodological independence; repetition across downstream outlets equals zero new confirmation if all outlets trace to a single upstream origin.
 
 ---
 
@@ -853,13 +853,13 @@ Whenever a claim achieves high visibility, reverse-walk the Flow Stack before re
 | `effective_independent_origins` | Number remaining after wire/relay/infrastructure collapse | True corroboration denominator |
 | `tier_indicators_observed` | Specific Tier 1 / Tier 2 / Tier 3 findings | Grounds assessment in concrete artifacts |
 | `false_positive_gate` | `passed_cdn_wire_excluded` \| `failed_shared_hosting_only` \| `failed_wire_syndication` | Blocks false coordination accusations |
-| `plurality_verdict` | `genuine_multi_origin` \| `dependent_syndication` \| `incentivized_aggregation` \| `suspected_laundromat` | Governs confidence capping in Report B & Report I |
+| `plurality_verdict` | `genuine_multi_origin` \| `dependent_syndication` \| `incentivized_aggregation` \| `suspected_laundromat` | Governs confidence capping in [Report B](#b-signal-evidence--confidence-architecture) & [Report I](#i-propaganda-narrative-laundering--information-operations) |
 
 ---
 
 ## 13. Boundary Discipline: Closing Volume 1
 
-Report C closes **Volume 1 (Foundations of Reality, Signal, and Judgment)**. With Report A's epistemic constitution (`A-ONT`, `A-MIS`), Report B's judgment stack and confidence calibration (`B-JDG`, `B-CLS`), and Report C's transmission topology and upstream recovery (`C-TOP`, `C-LND`), the canon hands a fully grounded epistemic foundation to **Volume 2 (Reports D–G)**, which operationalizes pre-narrative emergence detection, comparative coverage-gap analysis, typed graph expansion, and temporal evolution.
+Report C closes **Volume 1 (Foundations of Reality, Signal, and Judgment)**. With [Report A](#a-reality-models-event-ontology--public-reality-mapping)'s epistemic constitution (`A-ONT`, `A-MIS`), [Report B](#b-signal-evidence--confidence-architecture)'s judgment stack and confidence calibration (`B-JDG`, `B-CLS`), and Report C's transmission topology and upstream recovery (`C-TOP`, `C-LND`), the canon hands a fully grounded epistemic foundation to **Volume 2 (Reports D–G)**, which operationalizes pre-narrative emergence detection, comparative coverage-gap analysis, typed graph expansion, and temporal evolution.
 
 ---
 
@@ -916,9 +916,9 @@ Report D opens **Volume 2 (Discovery and Thread Expansion Domains)** by establis
 
 ## 2. Inherited Foundations from Volume 1 (Reports A–C)
 
-- **From Report A (`A-ONT`, `A-MIS`):** Weak signals are low-visibility traces and baseline absences, never settled events; silence must pass capacity and collection checks before indicating concealment.
-- **From Report B (`B-JDG`, `B-CLS`):** Emergence is not confirmation; early clusters stay below standalone confidence ceilings until orthogonal evidence classes converge.
-- **From Report C (`C-TOP`, `C-LND`):** High early discourse volume often reflects dependent plurality or a single upstream origin echoed across aggregators—every early cluster must pass provenance independence testing.
+- **From [Report A](#a-reality-models-event-ontology--public-reality-mapping) (`A-ONT`, `A-MIS`):** Weak signals are low-visibility traces and baseline absences, never settled events; silence must pass capacity and collection checks before indicating concealment.
+- **From [Report B](#b-signal-evidence--confidence-architecture) (`B-JDG`, `B-CLS`):** Emergence is not confirmation; early clusters stay below standalone confidence ceilings until orthogonal evidence classes converge.
+- **From [Report C](#c-information-ecosystems-source-topologies--platform-behavior) (`C-TOP`, `C-LND`):** High early discourse volume often reflects dependent plurality or a single upstream origin echoed across aggregators—every early cluster must pass provenance independence testing.
 
 ---
 
@@ -964,12 +964,12 @@ Emergence detection flips the posture: instead of asking *"what is everyone talk
 
 ## 6. The Emergence Stack and Weak-Signal Typology
 
-The **Emergence Stack** sits above raw ingestion and feeds directly into Report B's Judgment Stack:
+The **Emergence Stack** sits above raw ingestion and feeds directly into [Report B](#b-signal-evidence--confidence-architecture)'s Judgment Stack:
 
 1. **Baseline Modeling:** Establish normal operational cadences across target agencies, firms, registries, and media ecologies (expected filings, seasonal volumes, routine communications).
 2. **Fragment Isolation:** Log baseline-deviating traces independently of existing narrative labels.
 3. **Cross-Node Matrixing:** Scan for unusual co-occurrences linking disconnected domains (e.g., local complaints + industrial procurement + technical telemetry).
-4. **Independence Testing:** Run Report C's provenance checks (`C-TOP`, `C-LND`) to separate semi-independent clustering from dependent relay echoes.
+4. **Independence Testing:** Run [Report C](#c-information-ecosystems-source-topologies--platform-behavior)'s provenance checks (`C-TOP`, `C-LND`) to separate semi-independent clustering from dependent relay echoes.
 5. **Latent Story Object Formulation:** Articulate the narrowest testable hypothesis explaining the surviving cluster alongside at least one benign rival explanation.
 6. **Maturation & PIR Assignment:** Place the object in an explicit monitoring state with a domain-appropriate Maturation Window and exact missing traces required to confirm or falsify it.
 7. **Terminal Routing (`Candidate Lead` or `Kill Note`):** Escalate only when orthogonal traces arrive; execute `D-KIL` automatically when windows expire or dependency collapses.
@@ -998,7 +998,7 @@ Under **Signal Detection Theory** (Green & Swets, 1966), operating near the dete
 | **2. Monitored Anomaly** | Fragment recurs or exhibits sharp baseline departure (e.g., temporal compression, unusual entity pairing). | Marginal automated sensor watch around origin node. |
 | **3. Weak Cluster** | Multiple fragments align temporally or semantically, *but* within a single platform, subculture, or dependent relay chain. | Capped below lead status; run `C-LND` independence check; barred from escalation. |
 | **4. Structured Cluster** | Semi-independent convergence across at least two **distinct evidence classes** (e.g., local observation + documentary/procurement/physical trace). | Formulate Latent Story Object + benign rival; attach Maturation Window and PIR. |
-| **5. Candidate Lead** | Crosses predefined Escalation Threshold (orthogonality, contradiction pressure, or asymmetric consequence). | Emit `D-EMR`; route to Report F for typed thread expansion and Report K for editorial triage. |
+| **5. Candidate Lead** | Crosses predefined Escalation Threshold (orthogonality, contradiction pressure, or asymmetric consequence). | Emit `D-EMR`; route to [Report F](#f-thread-following-link-expansion-and-investigative-graph-construction) for typed thread expansion and [Report K](#k-editorial-prioritization-escalation-logic--intervention-strategy) for editorial triage. |
 
 ### Seven Recurring Emergence Archetypes
 
@@ -1113,7 +1113,7 @@ Human teams and persistent monitoring agents systematically suffer **sunk-cost e
 
 ## 13. Boundary Discipline: What Report D Owns vs. Later Reports
 
-Report D owns **pre-narrative sensing, anomaly baselines, early clustering, maturation windows, and lead kill logic** (`D-EMR`, `D-KIL`). It hands directly into **Report E** (analyzing *why* coverage diverges or stays missing across different media ecologies) and **Report F** (expanding surviving Candidate Leads into typed, directional investigative graphs).
+Report D owns **pre-narrative sensing, anomaly baselines, early clustering, maturation windows, and lead kill logic** (`D-EMR`, `D-KIL`). It hands directly into **[Report E](#e-narrative-divergence-coverage-gaps--missingness-analysis)** (analyzing *why* coverage diverges or stays missing across different media ecologies) and **[Report F](#f-thread-following-link-expansion-and-investigative-graph-construction)** (expanding surviving Candidate Leads into typed, directional investigative graphs).
 
 ---
 
@@ -1167,10 +1167,10 @@ Report E establishes the **comparative-rendering and missingness-diagnostic laye
 
 ## 2. Inherited Foundations from Reports A–D
 
-- **From Report A (`A-ONT`, `A-MIS`):** Missing data divides into MCAR technical drops, MAR capacity gaps, and MNAR structural/strategic absences; silence directs investigation without serving as standalone proof.
-- **From Report B (`B-JDG`):** Contradictory accounts are diagnostic artifacts requiring vector analysis across access, incentives, time window, and methodology.
-- **From Report C (`C-TOP`):** Local, trade, national, and partisan ecosystems occupy different topological positions and obey distinct commercial and algorithmic affordances.
-- **From Report D (`D-EMR`):** Unusual silence or steep coverage asymmetry around an active baseline deviation is itself an emergence indicator.
+- **From [Report A](#a-reality-models-event-ontology--public-reality-mapping) (`A-ONT`, `A-MIS`):** Missing data divides into MCAR technical drops, MAR capacity gaps, and MNAR structural/strategic absences; silence directs investigation without serving as standalone proof.
+- **From [Report B](#b-signal-evidence--confidence-architecture) (`B-JDG`):** Contradictory accounts are diagnostic artifacts requiring vector analysis across access, incentives, time window, and methodology.
+- **From [Report C](#c-information-ecosystems-source-topologies--platform-behavior) (`C-TOP`):** Local, trade, national, and partisan ecosystems occupy different topological positions and obey distinct commercial and algorithmic affordances.
+- **From [Report D](#d-topic-discovery-weak-signal-detection--story-emergence) (`D-EMR`):** Unusual silence or steep coverage asymmetry around an active baseline deviation is itself an emergence indicator.
 
 ---
 
@@ -1316,14 +1316,14 @@ When two ecologies both cover an event yet render incompatible realities, quanti
 
 ## 12. Boundary Discipline: What Report E Owns vs. Later Reports
 
-Report E owns **comparative rendering across ecosystems, expected-vs.-observed visibility baselines, benign-vs.-strategic missingness triage, and follow-up decay tracking** (`E-DIV`, `E-GAP`). It hands directly into **Report F** (which turns an *Absence Entrypoint* or *Trade-vs.-Mainstream Contradiction* into disciplined graph and document-trail pursuit) and **Report G** (which models multi-clock temporal evolution and delayed records-layer legibility).
+Report E owns **comparative rendering across ecosystems, expected-vs.-observed visibility baselines, benign-vs.-strategic missingness triage, and follow-up decay tracking** (`E-DIV`, `E-GAP`). It hands directly into **[Report F](#f-thread-following-link-expansion-and-investigative-graph-construction)** (which turns an *Absence Entrypoint* or *Trade-vs.-Mainstream Contradiction* into disciplined graph and document-trail pursuit) and **[Report G](#g-temporal-dynamics-trend-formation-and-story-evolution)** (which models multi-clock temporal evolution and delayed records-layer legibility).
 
 ---
 
 ## 13. Source Conflict and Debate Map
 
 - **Quantitative Media-Bias Scores vs. Structural Comparative Rendering:** Commercial outlet-rating charts reduce entire publications to single left/right scalar scores, collapsing topic-specific proximity and hiding when a partisan or trade outlet breaks an authentic records-backed story. **INI Integration:** Evaluate *specific rendering behavior on specific events* across framing axes, source proximity, and primary-record fidelity rather than relying on static outlet bias labels.
-- **Public-Right-to-Know Maximalism vs. Ethical Strategic Silence:** Radical transparency advocates argue every verifiable fact should be amplified immediately; disinformation researchers (Donovan & boyd, 2021) show uncritical amplification of extremist stunts or unverified smears serves adversary goals. **INI Integration:** Log all verifiable facts inside internal investigative records while applying Report K's editorial harm-and-value gate before public amplification.
+- **Public-Right-to-Know Maximalism vs. Ethical Strategic Silence:** Radical transparency advocates argue every verifiable fact should be amplified immediately; disinformation researchers (Donovan & boyd, 2021) show uncritical amplification of extremist stunts or unverified smears serves adversary goals. **INI Integration:** Log all verifiable facts inside internal investigative records while applying [Report K](#k-editorial-prioritization-escalation-logic--intervention-strategy)'s editorial harm-and-value gate before public amplification.
 
 ---
 
@@ -1371,9 +1371,9 @@ Report F establishes the **structural-pursuit and investigative-graph layer** of
 
 ## 2. Inherited Foundations from Reports A–E
 
-- **From Report A (`A-ONT`):** Ground entities, informational documents, technical traces, and narrative frames occupy distinct graph layers.
-- **From Report B (`B-JDG`, `B-CLS`):** Every relationship added to a graph carries its own provenance, confidence ceiling, and lifecycle status; hypothesized links never masquerade as documented proof.
-- **From Report C (`C-TOP`, `C-LND`):** Shared multi-tenant hosting/CDNs and syndicated rewrites create false network proximity and must pass false-positive gates.
+- **From [Report A](#a-reality-models-event-ontology--public-reality-mapping) (`A-ONT`):** Ground entities, informational documents, technical traces, and narrative frames occupy distinct graph layers.
+- **From [Report B](#b-signal-evidence--confidence-architecture) (`B-JDG`, `B-CLS`):** Every relationship added to a graph carries its own provenance, confidence ceiling, and lifecycle status; hypothesized links never masquerade as documented proof.
+- **From [Report C](#c-information-ecosystems-source-topologies--platform-behavior) (`C-TOP`, `C-LND`):** Shared multi-tenant hosting/CDNs and syndicated rewrites create false network proximity and must pass false-positive gates.
 - **From Reports D & E (`D-EMR`, `E-DIV`, `E-GAP`):** Pursuit begins from validated Candidate Leads, coverage asymmetries, or high-baseline absences—not random browsing.
 
 ---
@@ -1538,7 +1538,7 @@ Every graph can expand infinitely via six degrees of separation; an investigatio
 
 ## 12. Boundary Discipline: What Report F Owns vs. Later Reports
 
-Report F owns **structured thread pursuit, public-records expansion, typed directed graph construction, entity-resolution hygiene, and branch stopping logic** (`F-EXP`, `F-EDG`). It hands directly into **Report G**, which animates the investigative graph across time—separating underlying event clocks, trigger events, substrates, narrative pivots, and archival chronolocation.
+Report F owns **structured thread pursuit, public-records expansion, typed directed graph construction, entity-resolution hygiene, and branch stopping logic** (`F-EXP`, `F-EDG`). It hands directly into **[Report G](#g-temporal-dynamics-trend-formation-and-story-evolution)**, which animates the investigative graph across time—separating underlying event clocks, trigger events, substrates, narrative pivots, and archival chronolocation.
 
 ---
 
@@ -1594,9 +1594,9 @@ Report G closes **Volume 2 (Discovery and Thread Expansion Domains)** by establi
 ## 2. Inherited Foundations from Reports A–F
 
 - **From Reports A & B (`A-ONT`, `B-JDG`):** Ground events unfold continuously while public visibility arrives in punctuated bursts; lagging records routinely overwrite early high-salience guesses.
-- **From Report C (`C-TOP`):** Propagation moves through origin, pickup, amplification, stabilization, decay, and archival resurfacing.
+- **From [Report C](#c-information-ecosystems-source-topologies--platform-behavior) (`C-TOP`):** Propagation moves through origin, pickup, amplification, stabilization, decay, and archival resurfacing.
 - **From Reports D & E (`D-EMR`, `E-GAP`):** Maturation windows test whether emerging leads are tethered to reality; suspicious follow-up failure and retrospective missingness expose unresolved harms after media attention fades.
-- **From Report F (`F-EXP`, `F-EDG`):** Investigative graphs evolve over time, preserving superseded edges and parked branches rather than back-dating hypotheses.
+- **From [Report F](#f-thread-following-link-expansion-and-investigative-graph-construction) (`F-EXP`, `F-EDG`):** Investigative graphs evolve over time, preserving superseded edges and parked branches rather than back-dating hypotheses.
 
 ---
 
@@ -1998,7 +1998,7 @@ Evaluate every public threat or pledge across three independent tests: **Capabil
 
 ## 12. Boundary Discipline: What Report H Owns vs. Later Reports
 
-Report H owns **strategic actor modeling, non-unitary principal-agent dynamics, power/dependency mapping, incentive stacks, risk transfer, and alignment-vs.-coordination firewalls** (`H-ACT`, `H-RSK`). It hands directly into **Report I** (which examines deliberate adversarial narrative operations, credibility laundering, and memetic warfare) and **Report J** (which uses incentive geometry and structural constraints as causal-inference engines for unstated truths).
+Report H owns **strategic actor modeling, non-unitary principal-agent dynamics, power/dependency mapping, incentive stacks, risk transfer, and alignment-vs.-coordination firewalls** (`H-ACT`, `H-RSK`). It hands directly into **[Report I](#i-propaganda-narrative-laundering--information-operations)** (which examines deliberate adversarial narrative operations, credibility laundering, and memetic warfare) and **[Report J](#j-implied-reality-causal-inference-and-unstated-truth-extraction)** (which uses incentive geometry and structural constraints as causal-inference engines for unstated truths).
 
 ---
 
@@ -2054,7 +2054,7 @@ Report I establishes the **adversarial narrative-systems layer** of Volume 3. Co
 ## 2. Inherited Foundations from Reports A–H
 
 - **From Reports A & B (`A-ONT`, `B-JDG`):** Propaganda frequently weaponizes *partial truths* and out-of-context verified traces rather than pure fabrications; apparent volume never equals orthogonal corroboration.
-- **From Report C (`C-TOP`, `C-LND`):** Bridge nodes, cross-platform migration, and infrastructure false-positive gates govern whether apparent plurality is genuine or laundered.
+- **From [Report C](#c-information-ecosystems-source-topologies--platform-behavior) (`C-TOP`, `C-LND`):** Bridge nodes, cross-platform migration, and infrastructure false-positive gates govern whether apparent plurality is genuine or laundered.
 - **From Reports G & H (`G-PIV`, `H-ACT`):** Operations exploit temporal ambiguity windows, archival resurfacing, audience segmentation, and the Alignment-vs.-Coordination firewall.
 
 ---
@@ -2223,13 +2223,13 @@ Over-attributing organic outrage or algorithmically rewarded partisan piling-on 
 
 ## 12. Boundary Discipline: What Report I Owns vs. Later Reports
 
-Report I owns **adversarial narrative systems, operation analysis, credibility laundering, agenda manipulation, memetic insulation, and coordination-vs.-swarm attribution safeguards** (`I-OPS`, `I-CRD`). It hands directly into **Report J**, which closes Volume 3 by formalizing **disciplined abductive inference, Analysis of Competing Hypotheses (ACH), causal directionality, knowledge-state extraction, and second-order falsifiable predictions** from incomplete evidence.
+Report I owns **adversarial narrative systems, operation analysis, credibility laundering, agenda manipulation, memetic insulation, and coordination-vs.-swarm attribution safeguards** (`I-OPS`, `I-CRD`). It hands directly into **[Report J](#j-implied-reality-causal-inference-and-unstated-truth-extraction)**, which closes Volume 3 by formalizing **disciplined abductive inference, Analysis of Competing Hypotheses (ACH), causal directionality, knowledge-state extraction, and second-order falsifiable predictions** from incomplete evidence.
 
 ---
 
 ## 13. Source Conflict and Debate Map
 
-- **Active-Counter-Narrative Exposure vs. Amplification Harm (Streisand / Oxygen Dilemma):** Publicly exposing a covert influence operation informs citizens and deters operators; exposing a tiny, failing campaign with near-zero organic reach hands the adversary free mainstream publicity. **INI Integration:** Pair `I-OPS` with **Nimmo's Breakout Scale** and Report K's monitor-vs.-publish gate—track low-breakout ops silently inside monitoring logs and publish only when authentic reach or real-world harm crosses threshold.
+- **Active-Counter-Narrative Exposure vs. Amplification Harm (Streisand / Oxygen Dilemma):** Publicly exposing a covert influence operation informs citizens and deters operators; exposing a tiny, failing campaign with near-zero organic reach hands the adversary free mainstream publicity. **INI Integration:** Pair `I-OPS` with **Nimmo's Breakout Scale** and [Report K](#k-editorial-prioritization-escalation-logic--intervention-strategy)'s monitor-vs.-publish gate—track low-breakout ops silently inside monitoring logs and publish only when authentic reach or real-world harm crosses threshold.
 - **Technical Attribution Forensics vs. Behavioral / Political Attribution:** Technical indicators (domains, payment trails, hosting) are crisp when available but easily rotated; political "who benefits" (`cui bono`) reasoning catches motive alignment but creates rampant false positives. **INI Integration:** Treat `cui bono` strictly as hypothesis generation—never as proof of operational attribution without corroborating technical, documentary, or human intelligence.
 
 ---
@@ -2379,7 +2379,7 @@ Extrapolating from past verified cases is warranted **only** on Tier-1 structura
 | **6. Foil / Live Rival** | Maintained explicitly inside ACH to prevent confirmation bias and test diagnosticity. | Active benchmark; not advocated as leading conclusion. |
 | **7. Narratively Tempting but Weak** | High dramatic resonance with zero orthogonal trace support (*surface mystery*). | Quarantine as speculation; barred from escalation or publication. |
 
-*(Reminder from Report B: Always express probability via either **U.S. ODNI ICD 203** or **UK Professional Head of Intelligence Assessment [PHIA]** yardsticks—never "Intelligence Analysis"—and report **Analytic Confidence** [`Low`/`Moderate`/`High`] separately.)*
+*(Reminder from [Report B](#b-signal-evidence--confidence-architecture): Always express probability via either **U.S. ODNI ICD 203** or **UK Professional Head of Intelligence Assessment [PHIA]** yardsticks—never "Intelligence Analysis"—and report **Analytic Confidence** [`Low`/`Moderate`/`High`] separately.)*
 
 ---
 
@@ -2443,7 +2443,7 @@ Report J closes **Volume 3 (Interpretation and Adversarial Sensemaking)**. With 
 ## 12. Source Conflict and Debate Map
 
 - **Formal Bayesian Causal Graphs vs. Qualitative ACH Matrices:** Pearl-style Directed Acyclic Graphs (DAGs) and Bayesian networks yield mathematically exact counterfactuals when conditional probabilities are known; real investigative domains rarely have clean priors. **INI Integration:** Use Pearl's causal-direction rules qualitatively to avoid confounded/reversed arrows, and execute **Heuer's ACH (`J-ACH`)** with explicit disconfirming evidence and falsifiable second-order predictions for structured human/AI triage.
-- **Strict Journalism Minimalism vs. Intelligence-Style Hypothesis Testing:** Traditional newsrooms rightly forbid printing unverified inferences as fact; refusing to form structured internal hypotheses leaves investigators reactive and blind to hidden structures. **INI Integration:** Separate **internal investigative inference** (explicitly tagged `R4–R5` driving targeted records collection and FOIA queries) from **publishable findings** (requiring `R1–R3` orthogonal verification and Report K/M legal sign-off).
+- **Strict Journalism Minimalism vs. Intelligence-Style Hypothesis Testing:** Traditional newsrooms rightly forbid printing unverified inferences as fact; refusing to form structured internal hypotheses leaves investigators reactive and blind to hidden structures. **INI Integration:** Separate **internal investigative inference** (explicitly tagged `R4–R5` driving targeted records collection and FOIA queries) from **publishable findings** (requiring `R1–R3` orthogonal verification and [Report K](#k-editorial-prioritization-escalation-logic--intervention-strategy)/M legal sign-off).
 
 ---
 
@@ -2667,7 +2667,7 @@ Cross-border digital publication exposes newsrooms to the strictest accessible f
 
 ## 12. Boundary Discipline: What Report K Owns vs. Later Reports
 
-Report K owns **attention allocation, expected-value triage, portfolio balance, timing of intervention, kill logic, and pre-publication legal/right-of-reply gating** (`K-TRI`, `K-INT`). It hands directly into **Report L**, which audits the investigative apparatus itself for **hallucinated patterns, circular sourcing, calibration drift, and escalation pathology**—before **Report M** unifies all twelve layers into stateful newsroom and AI/RAG workflows.
+Report K owns **attention allocation, expected-value triage, portfolio balance, timing of intervention, kill logic, and pre-publication legal/right-of-reply gating** (`K-TRI`, `K-INT`). It hands directly into **[Report L](#l-failure-modes-hallucinated-patterns--analytical-breakdown)**, which audits the investigative apparatus itself for **hallucinated patterns, circular sourcing, calibration drift, and escalation pathology**—before **[Report M](#m-analyst-workflows-research-artifacts--publication-systems)** unifies all twelve layers into stateful newsroom and AI/RAG workflows.
 
 ---
 
@@ -2891,7 +2891,7 @@ Build structural immunity into workflows before errors harden:
 
 ## 12. Boundary Discipline: What Report L Owns vs. Report M
 
-Report L owns **analytical self-defense, failure-cascade diagnosis, anti-recursion provenance auditing, red-teaming, and calibration control** (`L-AUD`, `L-CAL`). It hands straight into **Report M**, which closes Volume 4 and the entire canon by uniting all 24 named artifacts from Reports A–L into one proportional, lightweight, stateful **newsroom and AI/RAG execution architecture**.
+Report L owns **analytical self-defense, failure-cascade diagnosis, anti-recursion provenance auditing, red-teaming, and calibration control** (`L-AUD`, `L-CAL`). It hands straight into **[Report M](#m-analyst-workflows-research-artifacts--publication-systems)**, which closes Volume 4 and the entire canon by uniting all 24 named artifacts from Reports A–L into one proportional, lightweight, stateful **newsroom and AI/RAG execution architecture**.
 
 ---
 
@@ -2917,7 +2917,7 @@ Report L owns **analytical self-defense, failure-cascade diagnosis, anti-recursi
 
 ## 15. What Report L Gives the Canon
 
-Report L provides the canon's **forensic failure-diagnosis and epistemic self-defense engine** (`L-AUD` + `L-CAL`). It protects investigative teams and AI assistants from becoming persuasive nonsense generators—ensuring that every surviving model passes provenance anti-recursion, falsifiability, and blind calibration before moving into Report M's execution and publication pipeline.
+Report L provides the canon's **forensic failure-diagnosis and epistemic self-defense engine** (`L-AUD` + `L-CAL`). It protects investigative teams and AI assistants from becoming persuasive nonsense generators—ensuring that every surviving model passes provenance anti-recursion, falsifiability, and blind calibration before moving into [Report M](#m-analyst-workflows-research-artifacts--publication-systems)'s execution and publication pipeline.
 
 ---
 
@@ -2973,30 +2973,30 @@ Report M consolidates all **24 operational artifacts** across Reports A through 
 
 | Canon ID | Artifact Name | Owning Report | Runtime Tier | What It Prevents |
 |---|---|---|---|---|
-| `A-ONT` | **Event-Claim-Trace Record** | Report A | Tier 1 (Custody Hook) | Event/claim collapse, claim laundering, unanchored discourse |
-| `A-MIS` | **Expected-vs.-Observed Visibility Check** | Report A | Tier 2 (Absence Lens) | Conflating non-collection or capacity gaps with cover-ups |
-| `B-JDG` | **Judgment Stack & Admiralty/ICD-203 Assessment Record** | Report B | Tier 1–2 (Core Judgment) | Prestige bias, ceiling violations, likelihood/confidence conflation |
-| `B-CLS` | **Claim Status Lifecycle & Downgrade Log** | Report B | Tier 2 (State Tracker) | Confidence ratcheting and orphaned downstream inferences |
-| `C-TOP` | **Source-Topology & Upstream Recovery Record** | Report C | Tier 1–2 (Provenance Hook) | Treating downstream rewrites as primary reporting; frame overwrite |
-| `C-LND` | **Laundering & False-Plurality Audit** | Report C | Tier 2 (Forensic Lens) | Echo-chamber inflation and shared-CDN/wire false positives |
-| `D-EMR` | **Emergence & Candidate Lead Record** | Report D | Tier 2 (Discovery Lens) | Apophenia, thin-cluster inflation, ungrounded lead escalation |
-| `D-KIL` | **De-Escalation & Kill Note** | Report D | Tier 2 (Pruning Gate) | Sunk-cost escalation drift and amnesia on recycled falsehoods |
-| `E-DIV` | **Comparative Rendering & Narrative Divergence Record** | Report E | Tier 2 (Ecosystem Lens) | Naive bias labels; missed trade-vs.-mainstream contradictions |
-| `E-GAP` | **Missingness & Follow-Up Decay Matrix** | Report E | Tier 2 (Gap Lens) | News-desert conspiracy leaps; missed retrospective corrections |
-| `F-EXP` | **Entrypoint Extraction & Next-Hop Yield Record** | Report F | Tier 2 (Pursuit Lens) | Keyword sprawl, hub chasing, aimless browsing instead of primary filings |
-| `F-EDG` | **Typed Directed Edge & Entity Resolution Record** | Report F | Tier 2 (Graph Integrity) | Untyped red-string boards, association laundering, reckless entity merges |
-| `G-CLK` | **Four-Clock & Trigger-vs.-Substrate Map** | Report G | Tier 2 (Temporal Lens) | Clock conflation, trigger-as-cause collapse, silence-as-resolution |
-| `G-PIV` | **Narrative Pivot, Repetition & Chronolocation Audit** | Report G | Tier 2 (Verification Lens) | Illusory-truth drift, uncaught archival replays, culture-war overwrite |
-| `H-ACT` | **Actor-Position, Dependency & Incentive-Stack Map** | Report H | Tier 2 (Actor Lens) | Pop-psychology motive fantasy, unitary-actor errors, false coordination |
-| `H-RSK` | **Risk-Transfer, Blame-Avoidance & Audience-Segmentation Read** | Report H | Tier 2 (Strategic Lens) | Missing subcontractor liability dumping, procedural delay, PR/10-K splits |
-| `I-OPS` | **Information Operation & Credibility Laundering Profile** | Report I | Tier 2 (Adversarial Lens) | Reactive whack-a-mole debunking, bot-panic impact inflation, C2PA misuse |
-| `I-CRD` | **Coordination vs. Swarm Safeguard Checklist** | Report I | Tier 2 (Attribution Gate) | Over-attributing organic or monetized swarming to covert command |
-| `J-IMP` | **Implied-Reality & Knowledge-State Inference Record** | Report J | Tier 2 (Inference Lens) | Hyper-competence bias, reversed causal arrows, legal scienter overreach |
-| `J-ACH` | **Rival-Explanations (ACH) & Second-Order Implication Matrix** | Report J | Tier 2 (Hypothesis Gate) | Single-model seduction and unfalsifiable Teflon hypotheses |
-| `K-TRI` | **Editorial Triage, EVSI & Portfolio Fit Matrix** | Report K | Tier 2 (Allocation Gate) | Salience capture, moral glamour bias, invisible opportunity cost |
-| `K-INT` | **Monitor-vs.-Publish, Legal-Risk & Intervention Gate** | Report K | Tier 3 (Legal / Release Gate) | Premature source burn, skipped Right-of-Reply, defamation exposure |
-| `L-AUD` | **Analytical Breakdown & Provenance Anti-Recursion Audit** | Report L | Tier 3 (Forensic Audit) | Dependency Spires, Ghost Substrates, circular reporting cascades |
-| `L-CAL` | **Pre-Publication Calibration, Red-Team & Discourse-vs.-Substrate Check** | Report L | Tier 3 (Blind Red-Team) | Escalation pathology, stripped hedges, self-grading blindness, suspicion theater |
+| `A-ONT` | **Event-Claim-Trace Record** | [Report A](#a-reality-models-event-ontology--public-reality-mapping) | Tier 1 (Custody Hook) | Event/claim collapse, claim laundering, unanchored discourse |
+| `A-MIS` | **Expected-vs.-Observed Visibility Check** | [Report A](#a-reality-models-event-ontology--public-reality-mapping) | Tier 2 (Absence Lens) | Conflating non-collection or capacity gaps with cover-ups |
+| `B-JDG` | **Judgment Stack & Admiralty/ICD-203 Assessment Record** | [Report B](#b-signal-evidence--confidence-architecture) | Tier 1–2 (Core Judgment) | Prestige bias, ceiling violations, likelihood/confidence conflation |
+| `B-CLS` | **Claim Status Lifecycle & Downgrade Log** | [Report B](#b-signal-evidence--confidence-architecture) | Tier 2 (State Tracker) | Confidence ratcheting and orphaned downstream inferences |
+| `C-TOP` | **Source-Topology & Upstream Recovery Record** | [Report C](#c-information-ecosystems-source-topologies--platform-behavior) | Tier 1–2 (Provenance Hook) | Treating downstream rewrites as primary reporting; frame overwrite |
+| `C-LND` | **Laundering & False-Plurality Audit** | [Report C](#c-information-ecosystems-source-topologies--platform-behavior) | Tier 2 (Forensic Lens) | Echo-chamber inflation and shared-CDN/wire false positives |
+| `D-EMR` | **Emergence & Candidate Lead Record** | [Report D](#d-topic-discovery-weak-signal-detection--story-emergence) | Tier 2 (Discovery Lens) | Apophenia, thin-cluster inflation, ungrounded lead escalation |
+| `D-KIL` | **De-Escalation & Kill Note** | [Report D](#d-topic-discovery-weak-signal-detection--story-emergence) | Tier 2 (Pruning Gate) | Sunk-cost escalation drift and amnesia on recycled falsehoods |
+| `E-DIV` | **Comparative Rendering & Narrative Divergence Record** | [Report E](#e-narrative-divergence-coverage-gaps--missingness-analysis) | Tier 2 (Ecosystem Lens) | Naive bias labels; missed trade-vs.-mainstream contradictions |
+| `E-GAP` | **Missingness & Follow-Up Decay Matrix** | [Report E](#e-narrative-divergence-coverage-gaps--missingness-analysis) | Tier 2 (Gap Lens) | News-desert conspiracy leaps; missed retrospective corrections |
+| `F-EXP` | **Entrypoint Extraction & Next-Hop Yield Record** | [Report F](#f-thread-following-link-expansion-and-investigative-graph-construction) | Tier 2 (Pursuit Lens) | Keyword sprawl, hub chasing, aimless browsing instead of primary filings |
+| `F-EDG` | **Typed Directed Edge & Entity Resolution Record** | [Report F](#f-thread-following-link-expansion-and-investigative-graph-construction) | Tier 2 (Graph Integrity) | Untyped red-string boards, association laundering, reckless entity merges |
+| `G-CLK` | **Four-Clock & Trigger-vs.-Substrate Map** | [Report G](#g-temporal-dynamics-trend-formation-and-story-evolution) | Tier 2 (Temporal Lens) | Clock conflation, trigger-as-cause collapse, silence-as-resolution |
+| `G-PIV` | **Narrative Pivot, Repetition & Chronolocation Audit** | [Report G](#g-temporal-dynamics-trend-formation-and-story-evolution) | Tier 2 (Verification Lens) | Illusory-truth drift, uncaught archival replays, culture-war overwrite |
+| `H-ACT` | **Actor-Position, Dependency & Incentive-Stack Map** | [Report H](#h-power-incentives--strategic-actor-analysis) | Tier 2 (Actor Lens) | Pop-psychology motive fantasy, unitary-actor errors, false coordination |
+| `H-RSK` | **Risk-Transfer, Blame-Avoidance & Audience-Segmentation Read** | [Report H](#h-power-incentives--strategic-actor-analysis) | Tier 2 (Strategic Lens) | Missing subcontractor liability dumping, procedural delay, PR/10-K splits |
+| `I-OPS` | **Information Operation & Credibility Laundering Profile** | [Report I](#i-propaganda-narrative-laundering--information-operations) | Tier 2 (Adversarial Lens) | Reactive whack-a-mole debunking, bot-panic impact inflation, C2PA misuse |
+| `I-CRD` | **Coordination vs. Swarm Safeguard Checklist** | [Report I](#i-propaganda-narrative-laundering--information-operations) | Tier 2 (Attribution Gate) | Over-attributing organic or monetized swarming to covert command |
+| `J-IMP` | **Implied-Reality & Knowledge-State Inference Record** | [Report J](#j-implied-reality-causal-inference-and-unstated-truth-extraction) | Tier 2 (Inference Lens) | Hyper-competence bias, reversed causal arrows, legal scienter overreach |
+| `J-ACH` | **Rival-Explanations (ACH) & Second-Order Implication Matrix** | [Report J](#j-implied-reality-causal-inference-and-unstated-truth-extraction) | Tier 2 (Hypothesis Gate) | Single-model seduction and unfalsifiable Teflon hypotheses |
+| `K-TRI` | **Editorial Triage, EVSI & Portfolio Fit Matrix** | [Report K](#k-editorial-prioritization-escalation-logic--intervention-strategy) | Tier 2 (Allocation Gate) | Salience capture, moral glamour bias, invisible opportunity cost |
+| `K-INT` | **Monitor-vs.-Publish, Legal-Risk & Intervention Gate** | [Report K](#k-editorial-prioritization-escalation-logic--intervention-strategy) | Tier 3 (Legal / Release Gate) | Premature source burn, skipped Right-of-Reply, defamation exposure |
+| `L-AUD` | **Analytical Breakdown & Provenance Anti-Recursion Audit** | [Report L](#l-failure-modes-hallucinated-patterns--analytical-breakdown) | Tier 3 (Forensic Audit) | Dependency Spires, Ghost Substrates, circular reporting cascades |
+| `L-CAL` | **Pre-Publication Calibration, Red-Team & Discourse-vs.-Substrate Check** | [Report L](#l-failure-modes-hallucinated-patterns--analytical-breakdown) | Tier 3 (Blind Red-Team) | Escalation pathology, stripped hedges, self-grading blindness, suspicion theater |
 
 **Anti-Bureaucracy Rule:** Never execute all 24 records on a single query. Keep Tier 1 headers tiny and activate **only the 1–3 Tier 2 lenses** directly triggered by observed evidence—escalating to Tier 3 gates only when editorial commitment, adverse naming, or publication consequence earns them.
 

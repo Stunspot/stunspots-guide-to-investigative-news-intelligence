@@ -1,8 +1,44 @@
+---
+type: Reference
+title: "B. Signal, Evidence & Confidence Architecture"
+description: "Report B builds the epistemic judgment engine atop Report A's reality ontology."
+tags:
+  - investigative-intelligence
+  - osint
+  - signal
+  - evidence
+  - confidence
+  - architecture
+  - b-jdg
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mis
+    resource: "/a-reality-models-event-ontology-and-public-reality-mapping.md"
+    title: "A. Reality Models, Event Ontology & Public-Reality Mapping"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039246"
+    title: "Stunspot's Guide to Investigative News Intelligence (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report B (11 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Investigative News Intelligence"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "B"
+x-cd-artifact-id: "B-JDG"
+x-cd-volume: "Volume 1. A-C — Foundations of Reality, Signal, and Judgment"
+---
 # B. Signal, Evidence & Confidence Architecture
 
 ## 1. Abstract
 
-Report B builds the **epistemic judgment engine** atop Report A's reality ontology. Where Report A separated ground reality from public projection, Report B defines how an investigative system evaluates incoming traces, weighs domain-specific evidence ceilings, verifies independent corroboration, resists circular reporting and prestige bias, tracks claims across their lifecycle, and communicates bounded uncertainty. Anchoring judgment in the **Admiralty 6×6 Source/Information Scale**, **U.S. ODNI ICD 203 Analytic Standards**, **UK PHIA Probability Yardstick**, and **Bayesian likelihood-ratio reasoning**, Report B equips assistants to decide what earns belief, what demands suspension of judgment, and what single missing piece of evidence should be collected next.
+Report B builds the **epistemic judgment engine** atop [Report A](./a-reality-models-event-ontology-and-public-reality-mapping.md)'s reality ontology. Where [Report A](./a-reality-models-event-ontology-and-public-reality-mapping.md) separated ground reality from public projection, Report B defines how an investigative system evaluates incoming traces, weighs domain-specific evidence ceilings, verifies independent corroboration, resists circular reporting and prestige bias, tracks claims across their lifecycle, and communicates bounded uncertainty. Anchoring judgment in the **Admiralty 6×6 Source/Information Scale**, **U.S. ODNI ICD 203 Analytic Standards**, **UK PHIA Probability Yardstick**, and **Bayesian likelihood-ratio reasoning**, Report B equips assistants to decide what earns belief, what demands suspension of judgment, and what single missing piece of evidence should be collected next.
 
 ---
 
@@ -253,7 +289,7 @@ Standardized state-transition record for auditable belief revision:
 
 ## 16. Boundary Discipline: What Report B Owns vs. Later Reports
 
-Report B owns **individual and multi-trace evidentiary judgment** (diagnosticity, standalone ceilings, orthogonality, Admiralty/ICD-203/PHIA calibration, and claim lifecycle updates). It hands directly into **Report C**, which maps the **macroscopic transmission network** through which claims travel, mutate, and get laundered—explaining *why* provenance trees collapse into single upstream origins across platforms and media tiers.
+Report B owns **individual and multi-trace evidentiary judgment** (diagnosticity, standalone ceilings, orthogonality, Admiralty/ICD-203/PHIA calibration, and claim lifecycle updates). It hands directly into **[Report C](./c-information-ecosystems-source-topologies-and-platform-behavior.md)**, which maps the **macroscopic transmission network** through which claims travel, mutate, and get laundered—explaining *why* provenance trees collapse into single upstream origins across platforms and media tiers.
 
 ---
 

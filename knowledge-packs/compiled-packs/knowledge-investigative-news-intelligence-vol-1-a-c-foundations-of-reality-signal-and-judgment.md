@@ -161,7 +161,7 @@ Graph edges remain strictly typed (`caused_state_change`, `claimed_by`, `corrobo
 
 ### Separating Epistemic Rung, Likelihood, and Analytic Confidence
 
-A chronic failure in naive intelligence prompts is conflating **what kind of statement something is** (epistemic rung), **how probable it is** (likelihood), and **how solid the supporting evidence is** (analytic confidence). Following U.S. ODNI **ICD 203** (*Analytic Standards*) and UK **PHIA** (*Professional Head of Intelligence Assessment*) tradecraft, Report A locks epistemic rungs separately from probability and confidence (deepened in Report B):
+A chronic failure in naive intelligence prompts is conflating **what kind of statement something is** (epistemic rung), **how probable it is** (likelihood), and **how solid the supporting evidence is** (analytic confidence). Following U.S. ODNI **ICD 203** (*Analytic Standards*) and UK **PHIA** (*Professional Head of Intelligence Assessment*) tradecraft, Report A locks epistemic rungs separately from probability and confidence (deepened in [Report B](#b-signal-evidence--confidence-architecture)):
 
 | Epistemic Rung | Definition | Operational Rule | Likelihood / Confidence Treatment |
 |---|---|---|---|
@@ -256,12 +256,12 @@ Attach to any ingested item or high-stakes investigative summary:
 
 | Concept | Report A Treatment | Deepened In |
 |---|---|---|
-| Signal, Evidence Ceilings, Orthogonality & WEP/Confidence | Ontological definitions & 5-rung split | **Report B** (Signal, Evidence & Confidence Architecture) |
-| Platform Mediation, Laundering & Upstream Recovery | 7-layer projection funnel | **Report C** (Information Ecosystems & Source Topologies) |
-| Weak Signals, Baselines & Emergence | Trace & signal definitions | **Report D** (Topic Discovery & Story Emergence) |
-| Comparative Coverage Gaps & Divergence | Missingness typology preview | **Report E** (Narrative Divergence & Missingness Analysis) |
-| Typed Investigative Graphs & Entity Resolution | 4-layer graph overview | **Report F** (Thread Following & Graph Construction) |
-| Runtime Schema Custody & Publication Workflows | Inheritance rules | **Report M** (Analyst Workflows & Publication Systems) |
+| Signal, Evidence Ceilings, Orthogonality & WEP/Confidence | Ontological definitions & 5-rung split | **[Report B](#b-signal-evidence--confidence-architecture)** (Signal, Evidence & Confidence Architecture) |
+| Platform Mediation, Laundering & Upstream Recovery | 7-layer projection funnel | **[Report C](#c-information-ecosystems-source-topologies--platform-behavior)** (Information Ecosystems & Source Topologies) |
+| Weak Signals, Baselines & Emergence | Trace & signal definitions | **[Report D](../by-report/d-topic-discovery-weak-signal-detection-and-story-emergence.md)** (Topic Discovery & Story Emergence) |
+| Comparative Coverage Gaps & Divergence | Missingness typology preview | **[Report E](../by-report/e-narrative-divergence-coverage-gaps-and-missingness-analysis.md)** (Narrative Divergence & Missingness Analysis) |
+| Typed Investigative Graphs & Entity Resolution | 4-layer graph overview | **[Report F](../by-report/f-thread-following-link-expansion-and-investigative-graph-construction.md)** (Thread Following & Graph Construction) |
+| Runtime Schema Custody & Publication Workflows | Inheritance rules | **[Report M](../by-report/m-analyst-workflows-research-artifacts-and-publication-systems.md)** (Analyst Workflows & Publication Systems) |
 
 **Downstream Inheritance Contract:** Reports B–M inherit Report A's definitions of *Event*, *Claim*, *Evidence*, *Trace*, *Signal*, *Silence*, and *Reality Projection* without redefining them. No downstream module may treat viral discourse as an "event" or use platform engagement metrics as proxies for material importance.
 
@@ -314,7 +314,7 @@ Report A provides the **Epistemic Constitution** of the Investigative News Intel
 
 ## 1. Abstract
 
-Report B builds the **epistemic judgment engine** atop Report A's reality ontology. Where Report A separated ground reality from public projection, Report B defines how an investigative system evaluates incoming traces, weighs domain-specific evidence ceilings, verifies independent corroboration, resists circular reporting and prestige bias, tracks claims across their lifecycle, and communicates bounded uncertainty. Anchoring judgment in the **Admiralty 6×6 Source/Information Scale**, **U.S. ODNI ICD 203 Analytic Standards**, **UK PHIA Probability Yardstick**, and **Bayesian likelihood-ratio reasoning**, Report B equips assistants to decide what earns belief, what demands suspension of judgment, and what single missing piece of evidence should be collected next.
+Report B builds the **epistemic judgment engine** atop [Report A](#a-reality-models-event-ontology--public-reality-mapping)'s reality ontology. Where [Report A](#a-reality-models-event-ontology--public-reality-mapping) separated ground reality from public projection, Report B defines how an investigative system evaluates incoming traces, weighs domain-specific evidence ceilings, verifies independent corroboration, resists circular reporting and prestige bias, tracks claims across their lifecycle, and communicates bounded uncertainty. Anchoring judgment in the **Admiralty 6×6 Source/Information Scale**, **U.S. ODNI ICD 203 Analytic Standards**, **UK PHIA Probability Yardstick**, and **Bayesian likelihood-ratio reasoning**, Report B equips assistants to decide what earns belief, what demands suspension of judgment, and what single missing piece of evidence should be collected next.
 
 ---
 
@@ -565,7 +565,7 @@ Standardized state-transition record for auditable belief revision:
 
 ## 16. Boundary Discipline: What Report B Owns vs. Later Reports
 
-Report B owns **individual and multi-trace evidentiary judgment** (diagnosticity, standalone ceilings, orthogonality, Admiralty/ICD-203/PHIA calibration, and claim lifecycle updates). It hands directly into **Report C**, which maps the **macroscopic transmission network** through which claims travel, mutate, and get laundered—explaining *why* provenance trees collapse into single upstream origins across platforms and media tiers.
+Report B owns **individual and multi-trace evidentiary judgment** (diagnosticity, standalone ceilings, orthogonality, Admiralty/ICD-203/PHIA calibration, and claim lifecycle updates). It hands directly into **[Report C](#c-information-ecosystems-source-topologies--platform-behavior)**, which maps the **macroscopic transmission network** through which claims travel, mutate, and get laundered—explaining *why* provenance trees collapse into single upstream origins across platforms and media tiers.
 
 ---
 
@@ -621,8 +621,8 @@ Report C closes **Volume 1 (Foundations of Reality, Signal, and Judgment)** by e
 
 ## 2. Inherited Foundations from Reports A–B
 
-- **From Report A (`A-ONT`, `A-MIS`):** Public reality is a filtered projection; visibility is a structured output distinct from material significance.
-- **From Report B (`B-JDG`, `B-CLS`):** Corroboration requires source, incentive, and methodological independence; repetition across downstream outlets equals zero new confirmation if all outlets trace to a single upstream origin.
+- **From [Report A](#a-reality-models-event-ontology--public-reality-mapping) (`A-ONT`, `A-MIS`):** Public reality is a filtered projection; visibility is a structured output distinct from material significance.
+- **From [Report B](#b-signal-evidence--confidence-architecture) (`B-JDG`, `B-CLS`):** Corroboration requires source, incentive, and methodological independence; repetition across downstream outlets equals zero new confirmation if all outlets trace to a single upstream origin.
 
 ---
 
@@ -830,13 +830,13 @@ Whenever a claim achieves high visibility, reverse-walk the Flow Stack before re
 | `effective_independent_origins` | Number remaining after wire/relay/infrastructure collapse | True corroboration denominator |
 | `tier_indicators_observed` | Specific Tier 1 / Tier 2 / Tier 3 findings | Grounds assessment in concrete artifacts |
 | `false_positive_gate` | `passed_cdn_wire_excluded` \| `failed_shared_hosting_only` \| `failed_wire_syndication` | Blocks false coordination accusations |
-| `plurality_verdict` | `genuine_multi_origin` \| `dependent_syndication` \| `incentivized_aggregation` \| `suspected_laundromat` | Governs confidence capping in Report B & Report I |
+| `plurality_verdict` | `genuine_multi_origin` \| `dependent_syndication` \| `incentivized_aggregation` \| `suspected_laundromat` | Governs confidence capping in [Report B](#b-signal-evidence--confidence-architecture) & [Report I](../by-report/i-propaganda-narrative-laundering-and-information-operations.md) |
 
 ---
 
 ## 13. Boundary Discipline: Closing Volume 1
 
-Report C closes **Volume 1 (Foundations of Reality, Signal, and Judgment)**. With Report A's epistemic constitution (`A-ONT`, `A-MIS`), Report B's judgment stack and confidence calibration (`B-JDG`, `B-CLS`), and Report C's transmission topology and upstream recovery (`C-TOP`, `C-LND`), the canon hands a fully grounded epistemic foundation to **Volume 2 (Reports D–G)**, which operationalizes pre-narrative emergence detection, comparative coverage-gap analysis, typed graph expansion, and temporal evolution.
+Report C closes **Volume 1 (Foundations of Reality, Signal, and Judgment)**. With [Report A](#a-reality-models-event-ontology--public-reality-mapping)'s epistemic constitution (`A-ONT`, `A-MIS`), [Report B](#b-signal-evidence--confidence-architecture)'s judgment stack and confidence calibration (`B-JDG`, `B-CLS`), and Report C's transmission topology and upstream recovery (`C-TOP`, `C-LND`), the canon hands a fully grounded epistemic foundation to **Volume 2 (Reports D–G)**, which operationalizes pre-narrative emergence detection, comparative coverage-gap analysis, typed graph expansion, and temporal evolution.
 
 ---
 

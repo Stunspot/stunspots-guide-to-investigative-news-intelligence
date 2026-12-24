@@ -1,3 +1,66 @@
+---
+type: Playbook
+title: "K. Editorial Prioritization, Escalation Logic & Intervention Strategy"
+description: "Report K opens Volume 4 (Editorial Control, Failure Diagnosis, and Execution) by establishing the scarce-attention and intervention-governance layer of the Investigative News Intelligence canon."
+tags:
+  - investigative-intelligence
+  - osint
+  - editorial
+  - prioritization
+  - escalation
+  - logic
+  - k-int
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mis
+    resource: "/a-reality-models-event-ontology-and-public-reality-mapping.md"
+    title: "A. Reality Models, Event Ontology & Public-Reality Mapping"
+  - id: canon-b-jdg
+    resource: "/b-signal-evidence-and-confidence-architecture.md"
+    title: "B. Signal, Evidence & Confidence Architecture"
+  - id: canon-c-lnd
+    resource: "/c-information-ecosystems-source-topologies-and-platform-behavior.md"
+    title: "C. Information Ecosystems, Source Topologies & Platform Behavior"
+  - id: canon-d-kil
+    resource: "/d-topic-discovery-weak-signal-detection-and-story-emergence.md"
+    title: "D. Topic Discovery, Weak-Signal Detection & Story Emergence"
+  - id: canon-e-div
+    resource: "/e-narrative-divergence-coverage-gaps-and-missingness-analysis.md"
+    title: "E. Narrative Divergence, Coverage Gaps & Missingness Analysis"
+  - id: canon-f-edg
+    resource: "/f-thread-following-link-expansion-and-investigative-graph-construction.md"
+    title: "F. Thread Following, Link Expansion, and Investigative Graph Construction"
+  - id: canon-g-clk
+    resource: "/g-temporal-dynamics-trend-formation-and-story-evolution.md"
+    title: "G. Temporal Dynamics, Trend Formation, and Story Evolution"
+  - id: canon-h-act
+    resource: "/h-power-incentives-and-strategic-actor-analysis.md"
+    title: "H. Power, Incentives & Strategic Actor Analysis"
+  - id: canon-i-ops
+    resource: "/i-propaganda-narrative-laundering-and-information-operations.md"
+    title: "I. Propaganda, Narrative Laundering & Information Operations"
+  - id: canon-j-imp
+    resource: "/j-implied-reality-causal-inference-and-unstated-truth-extraction.md"
+    title: "J. Implied Reality, Causal Inference, and Unstated-Truth Extraction"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039246"
+    title: "Stunspot's Guide to Investigative News Intelligence (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report K (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Investigative News Intelligence"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "K"
+x-cd-artifact-id: "K-INT"
+x-cd-volume: "Volume 4. K-M — Editorial Control, Failure Diagnosis, and Execution"
+---
 # K. Editorial Prioritization, Escalation Logic & Intervention Strategy
 
 ## 1. Abstract
@@ -182,7 +245,7 @@ Cross-border digital publication exposes newsrooms to the strictest accessible f
 
 ## 12. Boundary Discipline: What Report K Owns vs. Later Reports
 
-Report K owns **attention allocation, expected-value triage, portfolio balance, timing of intervention, kill logic, and pre-publication legal/right-of-reply gating** (`K-TRI`, `K-INT`). It hands directly into **Report L**, which audits the investigative apparatus itself for **hallucinated patterns, circular sourcing, calibration drift, and escalation pathology**—before **Report M** unifies all twelve layers into stateful newsroom and AI/RAG workflows.
+Report K owns **attention allocation, expected-value triage, portfolio balance, timing of intervention, kill logic, and pre-publication legal/right-of-reply gating** (`K-TRI`, `K-INT`). It hands directly into **[Report L](./l-failure-modes-hallucinated-patterns-and-analytical-breakdown.md)**, which audits the investigative apparatus itself for **hallucinated patterns, circular sourcing, calibration drift, and escalation pathology**—before **[Report M](./m-analyst-workflows-research-artifacts-and-publication-systems.md)** unifies all twelve layers into stateful newsroom and AI/RAG workflows.
 
 ---
 

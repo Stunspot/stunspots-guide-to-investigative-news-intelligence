@@ -1,3 +1,45 @@
+---
+type: Reference
+title: "D. Topic Discovery, Weak-Signal Detection & Story Emergence"
+description: "Report D opens Volume 2 (Discovery and Thread Expansion Domains) by establishing the emergence-sensing and lead-formation layer of the Investigative News Intelligence canon."
+tags:
+  - investigative-intelligence
+  - osint
+  - topic
+  - discovery
+  - weak-signal
+  - detection
+  - d-kil
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mis
+    resource: "/a-reality-models-event-ontology-and-public-reality-mapping.md"
+    title: "A. Reality Models, Event Ontology & Public-Reality Mapping"
+  - id: canon-b-jdg
+    resource: "/b-signal-evidence-and-confidence-architecture.md"
+    title: "B. Signal, Evidence & Confidence Architecture"
+  - id: canon-c-lnd
+    resource: "/c-information-ecosystems-source-topologies-and-platform-behavior.md"
+    title: "C. Information Ecosystems, Source Topologies & Platform Behavior"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039246"
+    title: "Stunspot's Guide to Investigative News Intelligence (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report D (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Investigative News Intelligence"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "D"
+x-cd-artifact-id: "D-KIL"
+x-cd-volume: "Volume 2. D-G — Discovery and Thread Expansion Domains"
+---
 # D. Topic Discovery, Weak-Signal Detection & Story Emergence
 
 ## 1. Abstract
@@ -8,9 +50,9 @@ Report D opens **Volume 2 (Discovery and Thread Expansion Domains)** by establis
 
 ## 2. Inherited Foundations from Volume 1 (Reports A–C)
 
-- **From Report A (`A-ONT`, `A-MIS`):** Weak signals are low-visibility traces and baseline absences, never settled events; silence must pass capacity and collection checks before indicating concealment.
-- **From Report B (`B-JDG`, `B-CLS`):** Emergence is not confirmation; early clusters stay below standalone confidence ceilings until orthogonal evidence classes converge.
-- **From Report C (`C-TOP`, `C-LND`):** High early discourse volume often reflects dependent plurality or a single upstream origin echoed across aggregators—every early cluster must pass provenance independence testing.
+- **From [Report A](./a-reality-models-event-ontology-and-public-reality-mapping.md) (`A-ONT`, `A-MIS`):** Weak signals are low-visibility traces and baseline absences, never settled events; silence must pass capacity and collection checks before indicating concealment.
+- **From [Report B](./b-signal-evidence-and-confidence-architecture.md) (`B-JDG`, `B-CLS`):** Emergence is not confirmation; early clusters stay below standalone confidence ceilings until orthogonal evidence classes converge.
+- **From [Report C](./c-information-ecosystems-source-topologies-and-platform-behavior.md) (`C-TOP`, `C-LND`):** High early discourse volume often reflects dependent plurality or a single upstream origin echoed across aggregators—every early cluster must pass provenance independence testing.
 
 ---
 
@@ -56,12 +98,12 @@ Emergence detection flips the posture: instead of asking *"what is everyone talk
 
 ## 6. The Emergence Stack and Weak-Signal Typology
 
-The **Emergence Stack** sits above raw ingestion and feeds directly into Report B's Judgment Stack:
+The **Emergence Stack** sits above raw ingestion and feeds directly into [Report B](./b-signal-evidence-and-confidence-architecture.md)'s Judgment Stack:
 
 1. **Baseline Modeling:** Establish normal operational cadences across target agencies, firms, registries, and media ecologies (expected filings, seasonal volumes, routine communications).
 2. **Fragment Isolation:** Log baseline-deviating traces independently of existing narrative labels.
 3. **Cross-Node Matrixing:** Scan for unusual co-occurrences linking disconnected domains (e.g., local complaints + industrial procurement + technical telemetry).
-4. **Independence Testing:** Run Report C's provenance checks (`C-TOP`, `C-LND`) to separate semi-independent clustering from dependent relay echoes.
+4. **Independence Testing:** Run [Report C](./c-information-ecosystems-source-topologies-and-platform-behavior.md)'s provenance checks (`C-TOP`, `C-LND`) to separate semi-independent clustering from dependent relay echoes.
 5. **Latent Story Object Formulation:** Articulate the narrowest testable hypothesis explaining the surviving cluster alongside at least one benign rival explanation.
 6. **Maturation & PIR Assignment:** Place the object in an explicit monitoring state with a domain-appropriate Maturation Window and exact missing traces required to confirm or falsify it.
 7. **Terminal Routing (`Candidate Lead` or `Kill Note`):** Escalate only when orthogonal traces arrive; execute `D-KIL` automatically when windows expire or dependency collapses.
@@ -90,7 +132,7 @@ Under **Signal Detection Theory** (Green & Swets, 1966), operating near the dete
 | **2. Monitored Anomaly** | Fragment recurs or exhibits sharp baseline departure (e.g., temporal compression, unusual entity pairing). | Marginal automated sensor watch around origin node. |
 | **3. Weak Cluster** | Multiple fragments align temporally or semantically, *but* within a single platform, subculture, or dependent relay chain. | Capped below lead status; run `C-LND` independence check; barred from escalation. |
 | **4. Structured Cluster** | Semi-independent convergence across at least two **distinct evidence classes** (e.g., local observation + documentary/procurement/physical trace). | Formulate Latent Story Object + benign rival; attach Maturation Window and PIR. |
-| **5. Candidate Lead** | Crosses predefined Escalation Threshold (orthogonality, contradiction pressure, or asymmetric consequence). | Emit `D-EMR`; route to Report F for typed thread expansion and Report K for editorial triage. |
+| **5. Candidate Lead** | Crosses predefined Escalation Threshold (orthogonality, contradiction pressure, or asymmetric consequence). | Emit `D-EMR`; route to [Report F](./f-thread-following-link-expansion-and-investigative-graph-construction.md) for typed thread expansion and [Report K](./k-editorial-prioritization-escalation-logic-and-intervention-strategy.md) for editorial triage. |
 
 ### Seven Recurring Emergence Archetypes
 
@@ -205,7 +247,7 @@ Human teams and persistent monitoring agents systematically suffer **sunk-cost e
 
 ## 13. Boundary Discipline: What Report D Owns vs. Later Reports
 
-Report D owns **pre-narrative sensing, anomaly baselines, early clustering, maturation windows, and lead kill logic** (`D-EMR`, `D-KIL`). It hands directly into **Report E** (analyzing *why* coverage diverges or stays missing across different media ecologies) and **Report F** (expanding surviving Candidate Leads into typed, directional investigative graphs).
+Report D owns **pre-narrative sensing, anomaly baselines, early clustering, maturation windows, and lead kill logic** (`D-EMR`, `D-KIL`). It hands directly into **[Report E](./e-narrative-divergence-coverage-gaps-and-missingness-analysis.md)** (analyzing *why* coverage diverges or stays missing across different media ecologies) and **[Report F](./f-thread-following-link-expansion-and-investigative-graph-construction.md)** (expanding surviving Candidate Leads into typed, directional investigative graphs).
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Home"
-description: "Model-facing investigative news intelligence canon (13 reports, 4 compiled packs, 331 KB) for evidence reasoning, source topology, narrative analysis, and bounded inference."
+description: "Model-facing investigative news intelligence canon (13 reports, 4 compiled packs, 336 KB) for evidence reasoning, source topology, narrative analysis, and bounded inference."
 ---
 
 <p align="center">
@@ -11,7 +11,7 @@ description: "Model-facing investigative news intelligence canon (13 reports, 4 
 
 **A model-facing canon for investigative news intelligence, evidence reasoning, public-reality mapping, and AI/RAG use.**
 
-*Version 1.1 (2026-12-22) · License: [CC BY 4.0](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/blob/main/LICENSE.md) · DOI: [10.5281/zenodo.21039246](https://doi.org/10.5281/zenodo.21039246)*
+*Version 1.2 (2026-12-24) · OKF v0.3 (10 Reference, 3 Playbook) · License: [CC BY 4.0](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/blob/main/LICENSE.md) · DOI: [10.5281/zenodo.21039246](https://doi.org/10.5281/zenodo.21039246)*
 
 This site is the navigation layer for the repository. The canonical individual report corpus lives in `knowledge-packs/by-report/`; the grouped upload packs live in `knowledge-packs/compiled-packs/`; the whole-corpus bundle lives in `knowledge-packs/omnibus/`.
 
@@ -27,8 +27,8 @@ The canon is built for AI/RAG ingestion first and human navigation second. It gi
 
 ## 60-Second Quickstart
 
-1. **Get the files:** Download the [Latest Release ZIP](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/releases/latest), open individual `.md` volume files in [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/tree/main/knowledge-packs/compiled-packs) (`70–93 KB` each, `331 KB` total), or clone the repository.
-2. **Upload one tier:** Start with the **4 compiled packs** (`331 KB` total) in ChatGPT Projects, Claude Projects, NotebookLM, or RAG workspaces. Avoid indexing both compiled packs and individual source reports together without deduplication.
+1. **Get the files:** Download the [Latest Release ZIP](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/releases/latest), open individual `.md` volume files in [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/tree/main/knowledge-packs/compiled-packs) (`71–95 KB` each, `336 KB` total), or clone the repository.
+2. **Upload one tier:** Start with the **4 compiled packs** (`336 KB` total) in ChatGPT Projects, Claude Projects, NotebookLM, or RAG workspaces. Avoid indexing both compiled packs and individual source reports together without deduplication.
 3. **Frame the assistant:** Instruct the model to treat the Guide as a reasoning doctrine (not a live news database) using Report M's selective routing matrix (`A-ONT` through `L-CAL`)—keeping Tier 1 hooks terse, activating only 1–3 triggered Tier 2 lenses, and enforcing Tier 3 legal/fairness and red-team gates before adverse naming or publication.
 4. **Verify it took hold:** Ask how a newsroom should handle three partisan blogs and a viral clip accusing a local hospital of illegal medical-waste dumping. A grounded answer holds publication, traces whether the three blogs launder one upstream post (`C-TOP`/`C-LND`), chronolocates the clip (`G-PIV`), pulls primary filings (`F-EXP`), and enforces Right-of-Reply and legal review (`K-INT`) rather than drafting an exposé.
 
@@ -38,9 +38,9 @@ For the full starter instruction, retrieval loop, and troubleshooting steps, see
 
 | Layer | Files | Verified Size | Repository Path | Role | Action |
 |---|---:|---|---|---|---|
-| **Compiled packs** | 4 | 331 KB total (`70–93 KB` each) | `knowledge-packs/compiled-packs/` | Recommended default upload format; deterministically compiled from all 13 A–M reports grouped by volume. | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/tree/main/knowledge-packs/compiled-packs) |
-| **Source reports** | 13 | 329 KB total (`21–36 KB` each) | `knowledge-packs/by-report/` | Canonical A–M source units for granular RAG retrieval, citation, and editing. | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/tree/main/knowledge-packs/by-report) |
-| **Omnibus** | 1 | 331 KB | `knowledge-packs/omnibus/` | Full-corpus single-file bundle for local archive, search, or strong long-context systems. | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/tree/main/knowledge-packs/omnibus) |
+| **Compiled packs** | 4 | 336 KB total (`71–95 KB` each) | `knowledge-packs/compiled-packs/` | Recommended default upload format; deterministically compiled from all 13 A–M reports grouped by volume. | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/tree/main/knowledge-packs/compiled-packs) |
+| **Source reports** | 13 | 361 KB total (`23–38 KB` each) | `knowledge-packs/by-report/` | Canonical A–M source units for granular RAG retrieval, citation, and editing. | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/tree/main/knowledge-packs/by-report) |
+| **Omnibus** | 1 | 336 KB | `knowledge-packs/omnibus/` | Full-corpus single-file bundle for local archive, search, or strong long-context systems. | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/tree/main/knowledge-packs/omnibus) |
 | **Release archive** | 1 ZIP | Full repository snapshot | GitHub Releases | Packaged snapshot for offline use and non-Git downloads. | [Download latest release](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence/releases/latest) |
 
 The `docs/` directory intentionally contains navigation and usage guidance only. It is not the source-report corpus, and this repository does not use `docs/reports/`.
@@ -51,7 +51,7 @@ Use it when a model or analyst needs to reason about contested public informatio
 
 ## Evidence, Limitations, and Scope
 
-This canon was built through AI-assisted research and synthesis using GPT and Gemini Deep Research and reconciled in `v1.1`. The `v1.1` release guarantees structural and packaging completeness across all 13 canonical A–M reports and derived packs; it is **not** a claim of independently verified accuracy on every passage, benchmarked model lift, or pre-publication clearance.
+This canon was built through AI-assisted research and synthesis using GPT and Gemini Deep Research and reconciled in `v1.1`. The `v1.2` release guarantees structural and packaging completeness across all 13 canonical A–M reports and derived packs; it is **not** a claim of independently verified accuracy on every passage, benchmarked model lift, or pre-publication clearance.
 
 This Guide is **not legal advice, defamation clearance, operational-security counseling, or a live news database**. Verify primary documents independently, protect confidential source identities outside uncompartmented cloud AI tools, execute Right-of-Reply fairness steps, and consult qualified media counsel before publishing or acting on investigative findings. When verified primary reality contradicts the canon, reality wins.
 

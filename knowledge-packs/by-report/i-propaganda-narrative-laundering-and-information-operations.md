@@ -1,3 +1,60 @@
+---
+type: Reference
+title: "I. Propaganda, Narrative Laundering & Information Operations"
+description: "Report I establishes the adversarial narrative-systems layer of Volume 3."
+tags:
+  - investigative-intelligence
+  - osint
+  - propaganda
+  - narrative
+  - laundering
+  - information
+  - i-ops
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mis
+    resource: "/a-reality-models-event-ontology-and-public-reality-mapping.md"
+    title: "A. Reality Models, Event Ontology & Public-Reality Mapping"
+  - id: canon-b-jdg
+    resource: "/b-signal-evidence-and-confidence-architecture.md"
+    title: "B. Signal, Evidence & Confidence Architecture"
+  - id: canon-c-lnd
+    resource: "/c-information-ecosystems-source-topologies-and-platform-behavior.md"
+    title: "C. Information Ecosystems, Source Topologies & Platform Behavior"
+  - id: canon-d-kil
+    resource: "/d-topic-discovery-weak-signal-detection-and-story-emergence.md"
+    title: "D. Topic Discovery, Weak-Signal Detection & Story Emergence"
+  - id: canon-e-div
+    resource: "/e-narrative-divergence-coverage-gaps-and-missingness-analysis.md"
+    title: "E. Narrative Divergence, Coverage Gaps & Missingness Analysis"
+  - id: canon-f-edg
+    resource: "/f-thread-following-link-expansion-and-investigative-graph-construction.md"
+    title: "F. Thread Following, Link Expansion, and Investigative Graph Construction"
+  - id: canon-g-clk
+    resource: "/g-temporal-dynamics-trend-formation-and-story-evolution.md"
+    title: "G. Temporal Dynamics, Trend Formation, and Story Evolution"
+  - id: canon-h-act
+    resource: "/h-power-incentives-and-strategic-actor-analysis.md"
+    title: "H. Power, Incentives & Strategic Actor Analysis"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039246"
+    title: "Stunspot's Guide to Investigative News Intelligence (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report I (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Investigative News Intelligence"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "I"
+x-cd-artifact-id: "I-OPS"
+x-cd-volume: "Volume 3. H-J — Interpretation and Adversarial Sensemaking"
+---
 # I. Propaganda, Narrative Laundering & Information Operations
 
 ## 1. Abstract
@@ -9,7 +66,7 @@ Report I establishes the **adversarial narrative-systems layer** of Volume 3. Co
 ## 2. Inherited Foundations from Reports A–H
 
 - **From Reports A & B (`A-ONT`, `B-JDG`):** Propaganda frequently weaponizes *partial truths* and out-of-context verified traces rather than pure fabrications; apparent volume never equals orthogonal corroboration.
-- **From Report C (`C-TOP`, `C-LND`):** Bridge nodes, cross-platform migration, and infrastructure false-positive gates govern whether apparent plurality is genuine or laundered.
+- **From [Report C](./c-information-ecosystems-source-topologies-and-platform-behavior.md) (`C-TOP`, `C-LND`):** Bridge nodes, cross-platform migration, and infrastructure false-positive gates govern whether apparent plurality is genuine or laundered.
 - **From Reports G & H (`G-PIV`, `H-ACT`):** Operations exploit temporal ambiguity windows, archival resurfacing, audience segmentation, and the Alignment-vs.-Coordination firewall.
 
 ---
@@ -178,13 +235,13 @@ Over-attributing organic outrage or algorithmically rewarded partisan piling-on 
 
 ## 12. Boundary Discipline: What Report I Owns vs. Later Reports
 
-Report I owns **adversarial narrative systems, operation analysis, credibility laundering, agenda manipulation, memetic insulation, and coordination-vs.-swarm attribution safeguards** (`I-OPS`, `I-CRD`). It hands directly into **Report J**, which closes Volume 3 by formalizing **disciplined abductive inference, Analysis of Competing Hypotheses (ACH), causal directionality, knowledge-state extraction, and second-order falsifiable predictions** from incomplete evidence.
+Report I owns **adversarial narrative systems, operation analysis, credibility laundering, agenda manipulation, memetic insulation, and coordination-vs.-swarm attribution safeguards** (`I-OPS`, `I-CRD`). It hands directly into **[Report J](./j-implied-reality-causal-inference-and-unstated-truth-extraction.md)**, which closes Volume 3 by formalizing **disciplined abductive inference, Analysis of Competing Hypotheses (ACH), causal directionality, knowledge-state extraction, and second-order falsifiable predictions** from incomplete evidence.
 
 ---
 
 ## 13. Source Conflict and Debate Map
 
-- **Active-Counter-Narrative Exposure vs. Amplification Harm (Streisand / Oxygen Dilemma):** Publicly exposing a covert influence operation informs citizens and deters operators; exposing a tiny, failing campaign with near-zero organic reach hands the adversary free mainstream publicity. **INI Integration:** Pair `I-OPS` with **Nimmo's Breakout Scale** and Report K's monitor-vs.-publish gate—track low-breakout ops silently inside monitoring logs and publish only when authentic reach or real-world harm crosses threshold.
+- **Active-Counter-Narrative Exposure vs. Amplification Harm (Streisand / Oxygen Dilemma):** Publicly exposing a covert influence operation informs citizens and deters operators; exposing a tiny, failing campaign with near-zero organic reach hands the adversary free mainstream publicity. **INI Integration:** Pair `I-OPS` with **Nimmo's Breakout Scale** and [Report K](./k-editorial-prioritization-escalation-logic-and-intervention-strategy.md)'s monitor-vs.-publish gate—track low-breakout ops silently inside monitoring logs and publish only when authentic reach or real-world harm crosses threshold.
 - **Technical Attribution Forensics vs. Behavioral / Political Attribution:** Technical indicators (domains, payment trails, hosting) are crisp when available but easily rotated; political "who benefits" (`cui bono`) reasoning catches motive alignment but creates rampant false positives. **INI Integration:** Treat `cui bono` strictly as hypothesis generation—never as proof of operational attribution without corroborating technical, documentary, or human intelligence.
 
 ---

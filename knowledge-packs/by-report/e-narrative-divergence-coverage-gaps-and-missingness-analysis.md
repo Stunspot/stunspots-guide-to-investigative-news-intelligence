@@ -1,3 +1,48 @@
+---
+type: Reference
+title: "E. Narrative Divergence, Coverage Gaps & Missingness Analysis"
+description: "Report E establishes the comparative-rendering and missingness-diagnostic layer of Volume 2."
+tags:
+  - investigative-intelligence
+  - osint
+  - narrative
+  - divergence
+  - coverage
+  - gaps
+  - e-div
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mis
+    resource: "/a-reality-models-event-ontology-and-public-reality-mapping.md"
+    title: "A. Reality Models, Event Ontology & Public-Reality Mapping"
+  - id: canon-b-jdg
+    resource: "/b-signal-evidence-and-confidence-architecture.md"
+    title: "B. Signal, Evidence & Confidence Architecture"
+  - id: canon-c-lnd
+    resource: "/c-information-ecosystems-source-topologies-and-platform-behavior.md"
+    title: "C. Information Ecosystems, Source Topologies & Platform Behavior"
+  - id: canon-d-kil
+    resource: "/d-topic-discovery-weak-signal-detection-and-story-emergence.md"
+    title: "D. Topic Discovery, Weak-Signal Detection & Story Emergence"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039246"
+    title: "Stunspot's Guide to Investigative News Intelligence (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report E (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Investigative News Intelligence"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "E"
+x-cd-artifact-id: "E-DIV"
+x-cd-volume: "Volume 2. D-G — Discovery and Thread Expansion Domains"
+---
 # E. Narrative Divergence, Coverage Gaps & Missingness Analysis
 
 ## 1. Abstract
@@ -8,10 +53,10 @@ Report E establishes the **comparative-rendering and missingness-diagnostic laye
 
 ## 2. Inherited Foundations from Reports A–D
 
-- **From Report A (`A-ONT`, `A-MIS`):** Missing data divides into MCAR technical drops, MAR capacity gaps, and MNAR structural/strategic absences; silence directs investigation without serving as standalone proof.
-- **From Report B (`B-JDG`):** Contradictory accounts are diagnostic artifacts requiring vector analysis across access, incentives, time window, and methodology.
-- **From Report C (`C-TOP`):** Local, trade, national, and partisan ecosystems occupy different topological positions and obey distinct commercial and algorithmic affordances.
-- **From Report D (`D-EMR`):** Unusual silence or steep coverage asymmetry around an active baseline deviation is itself an emergence indicator.
+- **From [Report A](./a-reality-models-event-ontology-and-public-reality-mapping.md) (`A-ONT`, `A-MIS`):** Missing data divides into MCAR technical drops, MAR capacity gaps, and MNAR structural/strategic absences; silence directs investigation without serving as standalone proof.
+- **From [Report B](./b-signal-evidence-and-confidence-architecture.md) (`B-JDG`):** Contradictory accounts are diagnostic artifacts requiring vector analysis across access, incentives, time window, and methodology.
+- **From [Report C](./c-information-ecosystems-source-topologies-and-platform-behavior.md) (`C-TOP`):** Local, trade, national, and partisan ecosystems occupy different topological positions and obey distinct commercial and algorithmic affordances.
+- **From [Report D](./d-topic-discovery-weak-signal-detection-and-story-emergence.md) (`D-EMR`):** Unusual silence or steep coverage asymmetry around an active baseline deviation is itself an emergence indicator.
 
 ---
 
@@ -157,14 +202,14 @@ When two ecologies both cover an event yet render incompatible realities, quanti
 
 ## 12. Boundary Discipline: What Report E Owns vs. Later Reports
 
-Report E owns **comparative rendering across ecosystems, expected-vs.-observed visibility baselines, benign-vs.-strategic missingness triage, and follow-up decay tracking** (`E-DIV`, `E-GAP`). It hands directly into **Report F** (which turns an *Absence Entrypoint* or *Trade-vs.-Mainstream Contradiction* into disciplined graph and document-trail pursuit) and **Report G** (which models multi-clock temporal evolution and delayed records-layer legibility).
+Report E owns **comparative rendering across ecosystems, expected-vs.-observed visibility baselines, benign-vs.-strategic missingness triage, and follow-up decay tracking** (`E-DIV`, `E-GAP`). It hands directly into **[Report F](./f-thread-following-link-expansion-and-investigative-graph-construction.md)** (which turns an *Absence Entrypoint* or *Trade-vs.-Mainstream Contradiction* into disciplined graph and document-trail pursuit) and **[Report G](./g-temporal-dynamics-trend-formation-and-story-evolution.md)** (which models multi-clock temporal evolution and delayed records-layer legibility).
 
 ---
 
 ## 13. Source Conflict and Debate Map
 
 - **Quantitative Media-Bias Scores vs. Structural Comparative Rendering:** Commercial outlet-rating charts reduce entire publications to single left/right scalar scores, collapsing topic-specific proximity and hiding when a partisan or trade outlet breaks an authentic records-backed story. **INI Integration:** Evaluate *specific rendering behavior on specific events* across framing axes, source proximity, and primary-record fidelity rather than relying on static outlet bias labels.
-- **Public-Right-to-Know Maximalism vs. Ethical Strategic Silence:** Radical transparency advocates argue every verifiable fact should be amplified immediately; disinformation researchers (Donovan & boyd, 2021) show uncritical amplification of extremist stunts or unverified smears serves adversary goals. **INI Integration:** Log all verifiable facts inside internal investigative records while applying Report K's editorial harm-and-value gate before public amplification.
+- **Public-Right-to-Know Maximalism vs. Ethical Strategic Silence:** Radical transparency advocates argue every verifiable fact should be amplified immediately; disinformation researchers (Donovan & boyd, 2021) show uncritical amplification of extremist stunts or unverified smears serves adversary goals. **INI Integration:** Log all verifiable facts inside internal investigative records while applying [Report K](./k-editorial-prioritization-escalation-logic-and-intervention-strategy.md)'s editorial harm-and-value gate before public amplification.
 
 ---
 

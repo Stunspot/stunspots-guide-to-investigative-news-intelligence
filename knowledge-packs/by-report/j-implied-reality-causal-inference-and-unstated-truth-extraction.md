@@ -1,3 +1,63 @@
+---
+type: Reference
+title: "J. Implied Reality, Causal Inference, and Unstated-Truth Extraction"
+description: "Report J closes Volume 3 (Interpretation and Adversarial Sensemaking) by establishing the bounded-inference and causal-extraction layer of the Investigative News Intelligence canon."
+tags:
+  - investigative-intelligence
+  - osint
+  - implied
+  - reality
+  - causal
+  - inference
+  - j-imp
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mis
+    resource: "/a-reality-models-event-ontology-and-public-reality-mapping.md"
+    title: "A. Reality Models, Event Ontology & Public-Reality Mapping"
+  - id: canon-b-jdg
+    resource: "/b-signal-evidence-and-confidence-architecture.md"
+    title: "B. Signal, Evidence & Confidence Architecture"
+  - id: canon-c-lnd
+    resource: "/c-information-ecosystems-source-topologies-and-platform-behavior.md"
+    title: "C. Information Ecosystems, Source Topologies & Platform Behavior"
+  - id: canon-d-kil
+    resource: "/d-topic-discovery-weak-signal-detection-and-story-emergence.md"
+    title: "D. Topic Discovery, Weak-Signal Detection & Story Emergence"
+  - id: canon-e-div
+    resource: "/e-narrative-divergence-coverage-gaps-and-missingness-analysis.md"
+    title: "E. Narrative Divergence, Coverage Gaps & Missingness Analysis"
+  - id: canon-f-edg
+    resource: "/f-thread-following-link-expansion-and-investigative-graph-construction.md"
+    title: "F. Thread Following, Link Expansion, and Investigative Graph Construction"
+  - id: canon-g-clk
+    resource: "/g-temporal-dynamics-trend-formation-and-story-evolution.md"
+    title: "G. Temporal Dynamics, Trend Formation, and Story Evolution"
+  - id: canon-h-act
+    resource: "/h-power-incentives-and-strategic-actor-analysis.md"
+    title: "H. Power, Incentives & Strategic Actor Analysis"
+  - id: canon-i-ops
+    resource: "/i-propaganda-narrative-laundering-and-information-operations.md"
+    title: "I. Propaganda, Narrative Laundering & Information Operations"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039246"
+    title: "Stunspot's Guide to Investigative News Intelligence (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report J (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Investigative News Intelligence"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "J"
+x-cd-artifact-id: "J-IMP"
+x-cd-volume: "Volume 3. H-J — Interpretation and Adversarial Sensemaking"
+---
 # J. Implied Reality, Causal Inference, and Unstated-Truth Extraction
 
 ## 1. Abstract
@@ -109,7 +169,7 @@ Extrapolating from past verified cases is warranted **only** on Tier-1 structura
 | **6. Foil / Live Rival** | Maintained explicitly inside ACH to prevent confirmation bias and test diagnosticity. | Active benchmark; not advocated as leading conclusion. |
 | **7. Narratively Tempting but Weak** | High dramatic resonance with zero orthogonal trace support (*surface mystery*). | Quarantine as speculation; barred from escalation or publication. |
 
-*(Reminder from Report B: Always express probability via either **U.S. ODNI ICD 203** or **UK Professional Head of Intelligence Assessment [PHIA]** yardsticks—never "Intelligence Analysis"—and report **Analytic Confidence** [`Low`/`Moderate`/`High`] separately.)*
+*(Reminder from [Report B](./b-signal-evidence-and-confidence-architecture.md): Always express probability via either **U.S. ODNI ICD 203** or **UK Professional Head of Intelligence Assessment [PHIA]** yardsticks—never "Intelligence Analysis"—and report **Analytic Confidence** [`Low`/`Moderate`/`High`] separately.)*
 
 ---
 
@@ -173,7 +233,7 @@ Report J closes **Volume 3 (Interpretation and Adversarial Sensemaking)**. With 
 ## 12. Source Conflict and Debate Map
 
 - **Formal Bayesian Causal Graphs vs. Qualitative ACH Matrices:** Pearl-style Directed Acyclic Graphs (DAGs) and Bayesian networks yield mathematically exact counterfactuals when conditional probabilities are known; real investigative domains rarely have clean priors. **INI Integration:** Use Pearl's causal-direction rules qualitatively to avoid confounded/reversed arrows, and execute **Heuer's ACH (`J-ACH`)** with explicit disconfirming evidence and falsifiable second-order predictions for structured human/AI triage.
-- **Strict Journalism Minimalism vs. Intelligence-Style Hypothesis Testing:** Traditional newsrooms rightly forbid printing unverified inferences as fact; refusing to form structured internal hypotheses leaves investigators reactive and blind to hidden structures. **INI Integration:** Separate **internal investigative inference** (explicitly tagged `R4–R5` driving targeted records collection and FOIA queries) from **publishable findings** (requiring `R1–R3` orthogonal verification and Report K/M legal sign-off).
+- **Strict Journalism Minimalism vs. Intelligence-Style Hypothesis Testing:** Traditional newsrooms rightly forbid printing unverified inferences as fact; refusing to form structured internal hypotheses leaves investigators reactive and blind to hidden structures. **INI Integration:** Separate **internal investigative inference** (explicitly tagged `R4–R5` driving targeted records collection and FOIA queries) from **publishable findings** (requiring `R1–R3` orthogonal verification and [Report K](./k-editorial-prioritization-escalation-logic-and-intervention-strategy.md)/M legal sign-off).
 
 ---
 
