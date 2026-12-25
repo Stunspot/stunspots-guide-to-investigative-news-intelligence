@@ -1,7 +1,7 @@
 ---
 type: Playbook
 title: "M. Analyst Workflows, Research Artifacts & Publication Systems"
-description: "Report M closes Volume 4 and completes Stunspot's Guide to Investigative News Intelligence (INI) by converting twelve reports of investigative ontology, signal judgment, topology, discovery, graph expansion, temporal analysis, act."
+description: "Closes Volume 4 (Report M) by converting twelve reports of investigative ontology, signal judgment, topology, discovery, actor modeling, causal inference, and failure diagnosis into unified analyst workflows and publication systems."
 tags:
   - investigative-intelligence
   - osint
