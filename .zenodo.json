@@ -1,0 +1,37 @@
+{
+  "title": "Stunspot's Guide to Investigative News Intelligence",
+  "description": "A model-facing investigative news intelligence canon for evidence reasoning, public-reality mapping, source topology, narrative-operation analysis, bounded causal inference, editorial legal gating, and unified runtime execution under partial observability.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Walker, Sam",
+      "affiliation": "Collaborative Dynamics"
+    }
+  ],
+  "keywords": [
+    "investigative-news-intelligence",
+    "investigative-journalism",
+    "osint",
+    "structured-analytic-techniques",
+    "information-operations",
+    "knowledge-systems",
+    "rag",
+    "open-knowledge-format",
+    "okf",
+    "llms-txt"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://stunspot.github.io/stunspots-guide-to-investigative-news-intelligence/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Stunspot/stunspots-guides",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}
